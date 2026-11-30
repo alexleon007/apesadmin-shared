@@ -1988,6 +1988,11 @@ export declare const languages: {
         myPlanScheduled: string;
         myPlanCancelScheduled: string;
         myPlanScheduledCancelled: string;
+        planLimitUsers: string;
+        planLimitCompanies: string;
+        myPlanUsage: string;
+        myPlanBelowUsers: string;
+        myPlanBelowCompanies: string;
         manual: string;
         manualAndScanner: string;
         manualPaymentRequired: string;
@@ -7186,6 +7191,11 @@ export declare const languages: {
         myPlanScheduled: string;
         myPlanCancelScheduled: string;
         myPlanScheduledCancelled: string;
+        planLimitUsers: string;
+        planLimitCompanies: string;
+        myPlanUsage: string;
+        myPlanBelowUsers: string;
+        myPlanBelowCompanies: string;
         manual: string;
         manualAndScanner: string;
         manualPaymentRequired: string;
@@ -12384,6 +12394,11 @@ export declare const languages: {
         myPlanScheduled: string;
         myPlanCancelScheduled: string;
         myPlanScheduledCancelled: string;
+        planLimitUsers: string;
+        planLimitCompanies: string;
+        myPlanUsage: string;
+        myPlanBelowUsers: string;
+        myPlanBelowCompanies: string;
         manual: string;
         manualAndScanner: string;
         manualPaymentRequired: string;
