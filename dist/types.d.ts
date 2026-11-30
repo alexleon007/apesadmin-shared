@@ -2813,6 +2813,8 @@ export type OrderType = {
     orxmlurl: string;
     orfiscal?: OrderFiscalStatus;
     orfiscalref?: string;
+    /** Folio de la global vigente que lo incluye, si el saldo sigue en el documento. */
+    orglobalref?: string;
     orstatusinbox?: string;
     ortags?: TagType[];
     orisassorted?: number;
@@ -2832,6 +2834,18 @@ export type OrderType = {
     orfields: ConceptFieldsValuesType[];
     ormovements?: OrderMovementType[];
     orlogs?: OrderLogType[];
+};
+export type GlobalInvoiceDocType = {
+    idor: number;
+    type: number;
+    folio: string;
+    docdate: string;
+    customer: string;
+    buyer: string;
+    currency: string;
+    total: number;
+    due: number;
+    statusname: string;
 };
 export type PartyInboxType = {
     idinbox: number;
