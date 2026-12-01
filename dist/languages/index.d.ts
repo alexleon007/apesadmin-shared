@@ -1993,6 +1993,9 @@ export declare const languages: {
         myPlanUsage: string;
         myPlanBelowUsers: string;
         myPlanBelowCompanies: string;
+        usageStampsMonth: string;
+        usageAiTokensMonth: string;
+        usageStorage: string;
         manual: string;
         manualAndScanner: string;
         manualPaymentRequired: string;
@@ -7196,6 +7199,9 @@ export declare const languages: {
         myPlanUsage: string;
         myPlanBelowUsers: string;
         myPlanBelowCompanies: string;
+        usageStampsMonth: string;
+        usageAiTokensMonth: string;
+        usageStorage: string;
         manual: string;
         manualAndScanner: string;
         manualPaymentRequired: string;
@@ -12399,6 +12405,9 @@ export declare const languages: {
         myPlanUsage: string;
         myPlanBelowUsers: string;
         myPlanBelowCompanies: string;
+        usageStampsMonth: string;
+        usageAiTokensMonth: string;
+        usageStorage: string;
         manual: string;
         manualAndScanner: string;
         manualPaymentRequired: string;
