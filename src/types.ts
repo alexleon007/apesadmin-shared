@@ -4224,6 +4224,7 @@ export type WorkflowType = {
 
 export type WorkflowRunStatus =
   | "running"
+  | "waiting"
   | "completed"
   | "partial"
   | "failed"
@@ -4233,7 +4234,7 @@ export type WorkflowRunStepType = {
   node: number;
   action: string;
   label: string;
-  status: "ok" | "error" | "skipped";
+  status: "ok" | "error" | "skipped" | "waiting";
   /** Rama que tomó un nodo de condición: ok = Sí, error = No. */
   branch?: string;
   ms?: number;
