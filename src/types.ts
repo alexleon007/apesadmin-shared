@@ -3886,7 +3886,10 @@ export type SubMenuItemType = {
   link_mm2: string;
   order_mm2: number;
   access_menu: number;
-  actions?: Record<string, { label: string; fields?: ActionFieldType[] }>;
+  actions?: Record<
+    string,
+    { label: string; fields?: ActionFieldType[]; danger?: boolean }
+  >;
   userActions?: Record<string, ActionUserValueType>;
   status_mm2: number;
 };
