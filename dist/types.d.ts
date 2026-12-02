@@ -3836,12 +3836,12 @@ export type WorkflowType = {
     /** Segundos para el próximo disparo programado; null si no tiene. */
     nextRunIn?: number | null;
 };
-export type WorkflowRunStatus = "running" | "completed" | "partial" | "failed" | "interrupted";
+export type WorkflowRunStatus = "running" | "waiting" | "completed" | "partial" | "failed" | "interrupted";
 export type WorkflowRunStepType = {
     node: number;
     action: string;
     label: string;
-    status: "ok" | "error" | "skipped";
+    status: "ok" | "error" | "skipped" | "waiting";
     /** Rama que tomó un nodo de condición: ok = Sí, error = No. */
     branch?: string;
     ms?: number;
