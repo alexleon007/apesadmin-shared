@@ -1376,6 +1376,7 @@ export declare const languages: {
         exit: string;
         exitTime: string;
         expandConcepts: string;
+        expandToImportPDF: string;
         expandToImportXML: string;
         expectedDays: string;
         expectedHours: string;
@@ -1649,6 +1650,7 @@ export declare const languages: {
         importFixedValue: string;
         importFixedValueHint: string;
         importFixedValuePlaceholder: string;
+        importFromPDF: string;
         importFromXML: string;
         importHeaderRow: string;
         importHeaderRowEmpty: string;
@@ -2187,6 +2189,7 @@ export declare const languages: {
         newPDFTemplate: string;
         newPeriod: string;
         newPrice: string;
+        createdOnGenerate: string;
         newProduct: string;
         newProductionOrder: string;
         newProfile: string;
@@ -3650,6 +3653,7 @@ export declare const languages: {
         toastWorkflowActivated: string;
         toastWorkflowPaused: string;
         toastWrongCredentials: string;
+        toastPDFError: string;
         toastXMLError: string;
         today: string;
         todayStops: string;
@@ -6599,6 +6603,7 @@ export declare const languages: {
         exit: string;
         exitTime: string;
         expandConcepts: string;
+        expandToImportPDF: string;
         expandToImportXML: string;
         expectedDays: string;
         expectedHours: string;
@@ -6872,6 +6877,7 @@ export declare const languages: {
         importFixedValue: string;
         importFixedValueHint: string;
         importFixedValuePlaceholder: string;
+        importFromPDF: string;
         importFromXML: string;
         importHeaderRow: string;
         importHeaderRowEmpty: string;
@@ -7410,6 +7416,7 @@ export declare const languages: {
         newPDFTemplate: string;
         newPeriod: string;
         newPrice: string;
+        createdOnGenerate: string;
         newProduct: string;
         newProductionOrder: string;
         newProfile: string;
@@ -8873,6 +8880,7 @@ export declare const languages: {
         toastWorkflowActivated: string;
         toastWorkflowPaused: string;
         toastWrongCredentials: string;
+        toastPDFError: string;
         toastXMLError: string;
         today: string;
         todayStops: string;
@@ -11822,6 +11830,7 @@ export declare const languages: {
         exit: string;
         exitTime: string;
         expandConcepts: string;
+        expandToImportPDF: string;
         expandToImportXML: string;
         expectedDays: string;
         expectedHours: string;
@@ -12095,6 +12104,7 @@ export declare const languages: {
         importFixedValue: string;
         importFixedValueHint: string;
         importFixedValuePlaceholder: string;
+        importFromPDF: string;
         importFromXML: string;
         importHeaderRow: string;
         importHeaderRowEmpty: string;
@@ -12633,6 +12643,7 @@ export declare const languages: {
         newPDFTemplate: string;
         newPeriod: string;
         newPrice: string;
+        createdOnGenerate: string;
         newProduct: string;
         newProductionOrder: string;
         newProfile: string;
@@ -14096,6 +14107,7 @@ export declare const languages: {
         toastWorkflowActivated: string;
         toastWorkflowPaused: string;
         toastWrongCredentials: string;
+        toastPDFError: string;
         toastXMLError: string;
         today: string;
         todayStops: string;
