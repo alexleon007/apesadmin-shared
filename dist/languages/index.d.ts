@@ -3350,6 +3350,12 @@ export declare const languages: {
         stageCreated: string;
         stageUpdated: string;
         stamp: string;
+        stampBackdate: string;
+        stampBackdateDisabled: string;
+        stampBackdateHelp: string;
+        stampBackdateHours: string;
+        stampBackdateLabel: string;
+        stampBackdateNow: string;
         stamped: string;
         stampedAmount: string;
         stampingLimitReached: string;
@@ -8622,6 +8628,12 @@ export declare const languages: {
         stageCreated: string;
         stageUpdated: string;
         stamp: string;
+        stampBackdate: string;
+        stampBackdateDisabled: string;
+        stampBackdateHelp: string;
+        stampBackdateHours: string;
+        stampBackdateLabel: string;
+        stampBackdateNow: string;
         stamped: string;
         stampedAmount: string;
         stampingLimitReached: string;
@@ -13894,6 +13906,12 @@ export declare const languages: {
         stageCreated: string;
         stageUpdated: string;
         stamp: string;
+        stampBackdate: string;
+        stampBackdateDisabled: string;
+        stampBackdateHelp: string;
+        stampBackdateHours: string;
+        stampBackdateLabel: string;
+        stampBackdateNow: string;
         stamped: string;
         stampedAmount: string;
         stampingLimitReached: string;
