@@ -4834,16 +4834,185 @@ export type VetaModulePieceInputType = {
   grain: boolean;
 };
 
+/** manual = piezas con fórmulas A/H/P/T; sketchup = módulo dinámico importado de SketchUp. */
+export type VetaModuleEngineType = "manual" | "sketchup";
+
 export type VetaModuleRecipeType = {
   category: VetaModuleCategoryType;
   width: number;
   height: number;
   depth: number;
   pieces: VetaModulePieceInputType[];
+  engine?: VetaModuleEngineType;
+  spec?: VetaModuleSpecType | null;
 };
 
-/** formula = fórmula inválida; board = tablero no ofrecido en Veta; fit = no cabe; edge = sin cubrecanto; size = medida ≤ 0. */
-export type VetaModuleIssueType = "" | "formula" | "board" | "fit" | "edge" | "size";
+export type VetaDcUnitType =
+  | "INCHES"
+  | "CENTIMETERS"
+  | "MILLIMETERS"
+  | "FEET"
+  | "METERS";
+
+/** Atributo de un componente dinámico; las longitudes van en pulgadas, como en SketchUp. */
+export type VetaDcAttrType = {
+  value: string | number | boolean | null;
+  formula?: string;
+  length?: boolean;
+  units?: VetaDcUnitType;
+  access?: "TEXTBOX" | "LIST" | "VIEW" | "NONE";
+  label?: string;
+  /** [etiqueta, valor] de las listas. */
+  options?: [string, string][];
+};
+
+/** Componente del módulo importado de SketchUp (solo lo que afecta al despiece). */
+export type VetaDcNodeType = {
+  /** Ruta estable del componente dentro del módulo ("" = el módulo). */
+  slot: string;
+  name: string;
+  dcName: string;
+  definition: string;
+  units: VetaDcUnitType;
+  material: string;
+  hidden: boolean;
+  /** Caja del componente en pulgadas (x, y, z). */
+  size: [number, number, number];
+  attrs: Record<string, VetaDcAttrType>;
+  children: VetaDcNodeType[];
+};
+
+export type VetaDcParamKindType = "length" | "number" | "list" | "text";
+
+/** Parámetro del módulo (atributo editable en SketchUp). Longitudes en mm. */
+export type VetaModuleParamType = {
+  key: string;
+  /** Etiqueta en SketchUp. */
+  label: string;
+  kind: VetaDcParamKindType;
+  /** Valor por omisión. */
+  value: number | string;
+  options?: { label: string; value: string }[];
+  /** Lo cambia el carpintero en Veta. */
+  exposed: boolean;
+  /** Nombre que ve el carpintero (vacío = la etiqueta de SketchUp). */
+  title: string;
+  min: number | null;
+  max: number | null;
+  /** Valores de la lista que puede elegir el carpintero (vacío = todos). */
+  allowed: string[];
+};
+
+/** Pieza del módulo (por su ruta) y cómo entra al despiece. */
+export type VetaModulePartConfigType = {
+  slot: string;
+  include: boolean;
+  edges: VetaEdgesType;
+  grain: boolean;
+};
+
+/** Herraje (tipo de componente) y el producto con que se cobra; 0 = no se cobra. */
+export type VetaModuleHardwareConfigType = {
+  key: string;
+  productId: number;
+  factor: number;
+};
+
+/** Color de SketchUp con su espesor → tablero de Veta. */
+export type VetaModuleColorBoardType = {
+  color: string;
+  thickness: number;
+  boardId: number;
+};
+
+export type VetaModuleSourceType = {
+  file: string;
+  model: string;
+  /** Módulo elegido dentro del archivo. */
+  root: string;
+  sketchup: string;
+  exportedAt: string;
+  importedAt: string;
+  /** % de valores iguales a los que calculó SketchUp (null = no había qué comparar). */
+  match: number | null;
+};
+
+export type VetaModuleSpecType = {
+  version: 1;
+  root: VetaDcNodeType;
+  params: VetaModuleParamType[];
+  parts: VetaModulePartConfigType[];
+  hardware: VetaModuleHardwareConfigType[];
+  colors: VetaModuleColorBoardType[];
+  source: VetaModuleSourceType;
+};
+
+export type VetaDcCheckMismatchType = {
+  path: string;
+  attr: string;
+  expected: string;
+  got: string;
+};
+
+export type VetaDcCheckBucketType = { checked: number; matched: number };
+
+/** Motor contra los valores que calculó SketchUp en la exportación. */
+export type VetaDcCheckType = {
+  dims: VetaDcCheckBucketType;
+  formulas: VetaDcCheckBucketType;
+  copies: VetaDcCheckBucketType;
+  mismatches: VetaDcCheckMismatchType[];
+  issues: number;
+};
+
+export type VetaModuleImportType = {
+  roots: { index: number; name: string; nodes: number }[];
+  root: number;
+  /** Con la configuración anterior conservada y sugerencias para lo nuevo. */
+  spec: VetaModuleSpecType;
+  check: VetaDcCheckType;
+  /** Medidas del módulo con los valores por omisión (mm). */
+  width: number;
+  height: number;
+  depth: number;
+};
+
+/** Parámetros con que se calcula un módulo de SketchUp (longitudes en mm). */
+export type VetaModuleParamValuesType = Record<string, number | string>;
+
+/**
+ * formula = fórmula inválida; board = tablero no ofrecido en Veta; fit = no cabe; edge = sin cubrecanto;
+ * size = medida ≤ 0; unmapped = color sin tablero; thickness = el tablero no tiene ese espesor.
+ */
+export type VetaModuleIssueType =
+  | ""
+  | "formula"
+  | "board"
+  | "fit"
+  | "edge"
+  | "size"
+  | "unmapped"
+  | "thickness";
+
+/** Pieza que resultó del módulo de SketchUp con ciertos parámetros (mm). */
+export type VetaModulePreviewPartType = {
+  slot: string;
+  label: string;
+  length: number;
+  width: number;
+  thickness: number;
+  quantity: number;
+  color: string;
+  boardId: number;
+  issue: VetaModuleIssueType;
+};
+
+export type VetaModulePreviewHardwareType = {
+  key: string;
+  label: string;
+  quantity: number;
+  productId: number;
+};
 
 export type VetaModulePreviewPieceType = {
   index: number;
@@ -4875,6 +5044,11 @@ export type VetaModulePreviewType = {
   ready: boolean;
   /** Hay una conexión Veta (sin ella no hay lista de precios). */
   connected: boolean;
+  /** Solo módulos de SketchUp. */
+  parts?: VetaModulePreviewPartType[];
+  hardware?: VetaModulePreviewHardwareType[];
+  /** Fórmulas que no se pudieron resolver (se usó el valor guardado). */
+  warnings?: number;
 };
 
 /** pending = por pagar, partial = con abono, paid = pagado. */
