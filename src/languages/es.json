@@ -215,6 +215,8 @@
   "auraTaskInProgress": "Ya hay una tarea de AURA en curso, espera a que termine",
   "authorize": "Autorizar",
   "authorizeApp": "Autorizar Aplicación",
+  "pendingConnectTitle": "Conectar {{service}}",
+  "pendingConnectMessage": "{{account}} instaló ApesAdmin. Conéctala con esta cuenta para empezar a sincronizar productos, inventario y pedidos.",
   "authUrlGenerated": "URL de autorización generada",
   "auto": "Automática",
   "autoHeightTicket": "Alto automático (ticket)",

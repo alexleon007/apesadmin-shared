@@ -215,6 +215,8 @@
     "auraTaskInProgress": "已有一個 AURA 任務正在進行中，請等待其完成",
     "authorize": "授權",
     "authorizeApp": "授權應用程式",
+    "pendingConnectTitle": "連接 {{service}}",
+    "pendingConnectMessage": "{{account}} 已安裝 ApesAdmin。將它連接到此帳戶，即可開始同步產品、庫存和訂單。",
     "authUrlGenerated": "已產生授權網址",
     "auto": "自動",
     "autoHeightTicket": "自動高度（收據）",

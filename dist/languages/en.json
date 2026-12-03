@@ -215,6 +215,8 @@
     "auraTaskInProgress": "An AURA task is already running, wait for it to finish",
     "authorize": "Authorize",
     "authorizeApp": "Authorize Application",
+    "pendingConnectTitle": "Connect {{service}}",
+    "pendingConnectMessage": "{{account}} installed ApesAdmin. Connect it to this account to start syncing products, inventory and orders.",
     "authUrlGenerated": "Authorization URL generated",
     "auto": "Automatic",
     "autoHeightTicket": "Automatic height (receipt)",

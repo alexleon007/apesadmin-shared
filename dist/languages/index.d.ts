@@ -219,6 +219,8 @@ export declare const languages: {
         auraTaskInProgress: string;
         authorize: string;
         authorizeApp: string;
+        pendingConnectTitle: string;
+        pendingConnectMessage: string;
         authUrlGenerated: string;
         auto: string;
         autoHeightTicket: string;
@@ -5655,6 +5657,8 @@ export declare const languages: {
         auraTaskInProgress: string;
         authorize: string;
         authorizeApp: string;
+        pendingConnectTitle: string;
+        pendingConnectMessage: string;
         authUrlGenerated: string;
         auto: string;
         autoHeightTicket: string;
@@ -11091,6 +11095,8 @@ export declare const languages: {
         auraTaskInProgress: string;
         authorize: string;
         authorizeApp: string;
+        pendingConnectTitle: string;
+        pendingConnectMessage: string;
         authUrlGenerated: string;
         auto: string;
         autoHeightTicket: string;
