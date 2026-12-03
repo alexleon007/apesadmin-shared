@@ -3936,6 +3936,7 @@ export type SystemSettingsType = {
   inventory_deduction_on_invoice: boolean;
   assign_agents_on_order: boolean;
   stamp_backdate?: boolean;
+  business_review_enabled?: boolean;
   pos_warehouse_mode: string;
   pos_company_mode?: "initial" | "open";
   pos_pricelist_mode: string;
@@ -7021,4 +7022,205 @@ export type CrmBulkRecipientType = {
   partyidcc: number;
   partyidca: number;
   partylastinboundat: string | null;
+};
+export type BusinessReviewPeriodType = "month" | "quarter" | "year";
+
+export type BusinessReviewPointType = {
+  key: string;
+  amount: number;
+  count: number;
+};
+
+export type BusinessReviewRankType = {
+  id: number;
+  name: string;
+  amount: number;
+  share: number;
+  count?: number;
+  quantity?: number;
+  unit?: string;
+};
+
+export type BusinessReviewCompareType = {
+  start: string;
+  end: string;
+  amount: number;
+  count: number;
+  avgTicket: number;
+  amountPct: number | null;
+  countPct: number | null;
+  avgTicketPct: number | null;
+};
+
+export type BusinessReviewSalesType = {
+  total: number;
+  gross: number;
+  credits: number;
+  count: number;
+  avgTicket: number;
+  monthlyAvg: number;
+  dailyAvg: number;
+  activeDays: number;
+  activeMonths: number;
+  seriesUnit: "day" | "month";
+  series: BusinessReviewPointType[];
+  quarters: BusinessReviewPointType[];
+  previous: BusinessReviewCompareType | null;
+  lastYear: BusinessReviewCompareType | null;
+};
+
+export type BusinessReviewMixType = {
+  lineTotal: number;
+  productsSold: number;
+  products80: number;
+  top10Share: number;
+  topProducts: BusinessReviewRankType[];
+  groups: BusinessReviewRankType[];
+  families: BusinessReviewRankType[];
+};
+
+export type BusinessReviewCustomersType = {
+  identifiedTotal: number;
+  identifiedShare: number;
+  customersCount: number;
+  newCustomers: number;
+  customers80: number;
+  top2Share: number;
+  top5Share: number;
+  top: BusinessReviewRankType[];
+  classes: BusinessReviewRankType[];
+};
+
+export type BusinessReviewReceivablesType = {
+  asOf: string;
+  total: number;
+  overdue: number;
+  overdueShare: number;
+  docs: number;
+  buckets: { key: "current" | "d1_30" | "d31_60" | "d61_90" | "d90"; amount: number }[];
+  topDebtors: BusinessReviewRankType[];
+};
+
+export type BusinessReviewCollectionsType = {
+  total: number;
+  count: number;
+  cashShare: number;
+  monthlyAvg: number;
+  dailyAvg: number;
+  series: BusinessReviewPointType[];
+  payforms: BusinessReviewRankType[];
+};
+
+export type BusinessReviewInputQuarterType = {
+  key: string;
+  quantity: number;
+  avgCost: number;
+  minPrice: number;
+  maxPrice: number;
+};
+
+export type BusinessReviewMainInputType = {
+  id: number;
+  name: string;
+  unit: string;
+  quantity: number;
+  amount: number;
+  share: number;
+  avgCost: number;
+  minPrice: number;
+  maxPrice: number;
+  quarters: BusinessReviewInputQuarterType[];
+};
+
+export type BusinessReviewPurchasesType = {
+  total: number;
+  count: number;
+  avg: number;
+  topSupplierShare: number;
+  monthsWithout: string[];
+  series: BusinessReviewPointType[];
+  suppliers: BusinessReviewRankType[];
+  mainInput: BusinessReviewMainInputType | null;
+};
+
+export type BusinessReviewExpensesType = {
+  total: number;
+  count: number;
+  categoryMode: "class" | "supplier" | null;
+  series: BusinessReviewPointType[];
+  categories: BusinessReviewRankType[];
+};
+
+export type BusinessReviewTeamType = {
+  mode: "agent" | "user";
+  people: BusinessReviewRankType[];
+};
+
+export type BusinessReviewHabitsType = {
+  bestDay: { date: string; amount: number; count: number } | null;
+  bestWeekday: { weekday: number; amount: number; share: number } | null;
+  weekdays: { weekday: number; amount: number; count: number }[];
+  peakHour: { hour: number; count: number; share: number } | null;
+  hours: { hour: number; count: number }[];
+  biggestSale: { folio: string; date: string; amount: number; customer: string } | null;
+  bestMonth: BusinessReviewPointType | null;
+  worstMonth: BusinessReviewPointType | null;
+};
+
+export type BusinessReviewApesType = {
+  cfdis: number;
+  documents: number;
+  activeUsers: number;
+  aiTokens: number;
+  workflowRuns: number;
+  newCustomers: number;
+  newProducts: number;
+};
+
+export type BusinessReviewDataType = {
+  version: number;
+  period: BusinessReviewPeriodType;
+  start: string;
+  end: string;
+  effectiveStart: string;
+  company: { idcmp: number; name: string; logo: string };
+  sales: BusinessReviewSalesType;
+  mix: BusinessReviewMixType | null;
+  customers: BusinessReviewCustomersType | null;
+  receivables: BusinessReviewReceivablesType | null;
+  collections: BusinessReviewCollectionsType | null;
+  purchases: BusinessReviewPurchasesType | null;
+  expenses: BusinessReviewExpensesType | null;
+  team: BusinessReviewTeamType | null;
+  habits: BusinessReviewHabitsType | null;
+  apes: BusinessReviewApesType | null;
+};
+
+export type BusinessReviewInsightType = {
+  key: string;
+  slide: string;
+  severity: "positive" | "neutral" | "warning";
+  values: Record<string, number | string>;
+};
+
+export type BusinessReviewTextsType = Record<string, string>;
+
+export type BusinessReviewItemType = {
+  idbrv: number;
+  idcmp: number;
+  cmpname: string;
+  period: BusinessReviewPeriodType;
+  startdate: string;
+  enddate: string;
+  status: number;
+  error: string;
+  total: number;
+  updatedat: string;
+};
+
+export type BusinessReviewType = BusinessReviewItemType & {
+  data: BusinessReviewDataType | null;
+  texts: BusinessReviewTextsType;
+  insights: BusinessReviewInsightType[];
+  model: string;
 };
