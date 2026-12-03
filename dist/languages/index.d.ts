@@ -5459,6 +5459,7 @@ export declare const languages: {
         vetaSkpHowTo: string;
         vetaSkpEmpty: string;
         vetaSkpSource: string;
+        vetaSkpExportedAt: string;
         vetaSkpMatch: string;
         vetaSkpMatchNone: string;
         vetaSkpMatchHelp: string;
@@ -10949,6 +10950,7 @@ export declare const languages: {
         vetaSkpHowTo: string;
         vetaSkpEmpty: string;
         vetaSkpSource: string;
+        vetaSkpExportedAt: string;
         vetaSkpMatch: string;
         vetaSkpMatchNone: string;
         vetaSkpMatchHelp: string;
@@ -16439,6 +16441,7 @@ export declare const languages: {
         vetaSkpHowTo: string;
         vetaSkpEmpty: string;
         vetaSkpSource: string;
+        vetaSkpExportedAt: string;
         vetaSkpMatch: string;
         vetaSkpMatchNone: string;
         vetaSkpMatchHelp: string;

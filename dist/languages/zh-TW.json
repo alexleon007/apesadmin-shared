@@ -5454,7 +5454,8 @@
     "vetaSkpHowToTitle": "如何從 SketchUp 匯出",
     "vetaSkpHowTo": "1) 下載腳本。2) 在 SketchUp 中選取模組。3) 開啟 Extensions > Developer > Ruby Console 並輸入 load \"C:/路徑/veta_export.rb\"（使用正斜線）。4) 在此匯入模型旁產生的 _veta.json 檔。零件會以動態元件本身的公式重新計算。",
     "vetaSkpEmpty": "匯入從 SketchUp 匯出的模組，即可依任意尺寸計算零件。",
-    "vetaSkpSource": "{{root}} · {{file}} · 匯出於 {{date}}",
+    "vetaSkpSource": "{{root}} · {{file}}",
+    "vetaSkpExportedAt": "匯出於 {{date}}",
     "vetaSkpMatch": "與 SketchUp 相符：{{pct}}%",
     "vetaSkpMatchNone": "沒有可比較的 SketchUp 數值",
     "vetaSkpMatchHelp": "Veta 以檔案中的尺寸重新計算模組，並與 SketchUp 的計算結果比較。",
@@ -5485,6 +5486,6 @@
     "vetaSkpHardwareHint": "每項五金以你選擇的產品計價，乘以係數；未選產品則不計價。",
     "vetaSkpFactor": "係數",
     "vetaSkpNoCharge": "不計價",
-    "vetaSkpWarnings": "有 {{count}} 個公式無法計算，已使用 SketchUp 的數值。",
+    "vetaSkpWarnings": "無法計算的公式（已使用 SketchUp 的數值）：{{count}}",
     "vetaSkpDims": "預設尺寸：{{width}} × {{height}} × {{depth}} mm（寬 × 高 × 深）"
 }

@@ -5454,7 +5454,8 @@
     "vetaSkpHowToTitle": "Cómo exportar de SketchUp",
     "vetaSkpHowTo": "1) Descarga el script. 2) En SketchUp selecciona el módulo. 3) Abre Extensiones > Developer > Ruby Console y escribe load \"C:/ruta/veta_export.rb\" (con diagonales normales). 4) Importa aquí el archivo _veta.json que aparece junto a tu modelo. Las piezas se recalculan con las mismas fórmulas del componente dinámico.",
     "vetaSkpEmpty": "Importa el módulo exportado de SketchUp para calcular sus piezas con cualquier medida.",
-    "vetaSkpSource": "{{root}} · {{file}} · exportado el {{date}}",
+    "vetaSkpSource": "{{root}} · {{file}}",
+    "vetaSkpExportedAt": "exportado el {{date}}",
     "vetaSkpMatch": "Coincide con SketchUp: {{pct}}%",
     "vetaSkpMatchNone": "Sin valores de SketchUp para comparar",
     "vetaSkpMatchHelp": "Veta recalculó el módulo con las medidas del archivo y lo comparó con lo que calculó SketchUp.",
@@ -5485,6 +5486,6 @@
     "vetaSkpHardwareHint": "Cada herraje se cobra con el producto que elijas, multiplicado por el factor. Sin producto no se cobra.",
     "vetaSkpFactor": "Factor",
     "vetaSkpNoCharge": "No se cobra",
-    "vetaSkpWarnings": "{{count}} fórmulas no se pudieron calcular y usaron el valor de SketchUp.",
+    "vetaSkpWarnings": "Fórmulas que no se pudieron calcular (usaron el valor de SketchUp): {{count}}",
     "vetaSkpDims": "Medida por omisión: {{width}} × {{height}} × {{depth}} mm (ancho × alto × fondo)"
 }
