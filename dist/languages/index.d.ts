@@ -219,6 +219,8 @@ export declare const languages: {
         auraTaskInProgress: string;
         authorize: string;
         authorizeApp: string;
+        pendingConnectTitle: string;
+        pendingConnectMessage: string;
         authUrlGenerated: string;
         auto: string;
         autoHeightTicket: string;
@@ -1243,6 +1245,7 @@ export declare const languages: {
         downloadCSV: string;
         downloadCSVAll: string;
         downloadCSVOnScreen: string;
+        downloadPDF: string;
         dragToReorder: string;
         dueDate: string;
         dueNext7Days: string;
@@ -1788,6 +1791,8 @@ export declare const languages: {
         invoiceLegend: string;
         invoices: string;
         invoicesManagement: string;
+        invoiceStampedTitle: string;
+        invoiceStampedMessage: string;
         invoicing: string;
         invoicingDesc: string;
         isRecurrent: string;
@@ -3223,6 +3228,7 @@ export declare const languages: {
         sellerId: string;
         sellQtyExceedsPending: string;
         send: string;
+        sendByEmail: string;
         sendAnotherTicket: string;
         sender: string;
         sendFrom: string;
@@ -5703,6 +5709,8 @@ export declare const languages: {
         auraTaskInProgress: string;
         authorize: string;
         authorizeApp: string;
+        pendingConnectTitle: string;
+        pendingConnectMessage: string;
         authUrlGenerated: string;
         auto: string;
         autoHeightTicket: string;
@@ -6727,6 +6735,7 @@ export declare const languages: {
         downloadCSV: string;
         downloadCSVAll: string;
         downloadCSVOnScreen: string;
+        downloadPDF: string;
         dragToReorder: string;
         dueDate: string;
         dueNext7Days: string;
@@ -7272,6 +7281,8 @@ export declare const languages: {
         invoiceLegend: string;
         invoices: string;
         invoicesManagement: string;
+        invoiceStampedTitle: string;
+        invoiceStampedMessage: string;
         invoicing: string;
         invoicingDesc: string;
         isRecurrent: string;
@@ -8707,6 +8718,7 @@ export declare const languages: {
         sellerId: string;
         sellQtyExceedsPending: string;
         send: string;
+        sendByEmail: string;
         sendAnotherTicket: string;
         sender: string;
         sendFrom: string;
@@ -11187,6 +11199,8 @@ export declare const languages: {
         auraTaskInProgress: string;
         authorize: string;
         authorizeApp: string;
+        pendingConnectTitle: string;
+        pendingConnectMessage: string;
         authUrlGenerated: string;
         auto: string;
         autoHeightTicket: string;
@@ -12211,6 +12225,7 @@ export declare const languages: {
         downloadCSV: string;
         downloadCSVAll: string;
         downloadCSVOnScreen: string;
+        downloadPDF: string;
         dragToReorder: string;
         dueDate: string;
         dueNext7Days: string;
@@ -12756,6 +12771,8 @@ export declare const languages: {
         invoiceLegend: string;
         invoices: string;
         invoicesManagement: string;
+        invoiceStampedTitle: string;
+        invoiceStampedMessage: string;
         invoicing: string;
         invoicingDesc: string;
         isRecurrent: string;
@@ -14191,6 +14208,7 @@ export declare const languages: {
         sellerId: string;
         sellQtyExceedsPending: string;
         send: string;
+        sendByEmail: string;
         sendAnotherTicket: string;
         sender: string;
         sendFrom: string;
