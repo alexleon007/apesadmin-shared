@@ -210,6 +210,8 @@ export const USERPARTY_AI = 3; // agentes automatizados
 // comissions.type_com: sobre qué evento del producto se calcula la comisión.
 export const COMISSION_TYPE_PAYED = "payedbyproduct";
 export const COMISSION_TYPE_SOLD = "soldbyproduct";
+export const COMISSION_SPLIT_FULL = "full";
+export const COMISSION_SPLIT_BY_AGENT = "byagent";
 export const ROLE_CUSTOMER = "customer";
 export const ROLE_SUPPLIER = "supplier";
 export const ROLE_RH = "rh";
