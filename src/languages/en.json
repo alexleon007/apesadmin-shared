@@ -4696,6 +4696,8 @@
   "vetaGrain": "Keep grain",
   "vetaModuleUnavailable": "Module {{name}} is no longer available. Remove it from the order.",
   "vetaInvalidModule": "Check module {{index}}: the quantity must be from 1 to 999.",
+  "vetaModuleParamsInvalid": "The measurements of module {{name}} are no longer valid. Check them and add it again.",
+  "vetaModuleNoteSize": "{{width}} × {{height}} × {{depth}} cm",
   "vetaOffer": "In Veta",
   "vetaOfferNone": "Not offered",
   "vetaOfferBoard": "Board",

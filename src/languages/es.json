@@ -4696,6 +4696,8 @@
   "vetaGrain": "Respeta veta",
   "vetaModuleUnavailable": "El módulo {{name}} ya no está disponible. Quítalo del pedido.",
   "vetaInvalidModule": "Revisa el módulo {{index}}: la cantidad debe ser de 1 a 999.",
+  "vetaModuleParamsInvalid": "Las medidas del módulo {{name}} ya no son válidas. Revísalas y vuelve a agregarlo.",
+  "vetaModuleNoteSize": "{{width}} × {{height}} × {{depth}} cm",
   "vetaOffer": "En Veta",
   "vetaOfferNone": "No se ofrece",
   "vetaOfferBoard": "Tablero",

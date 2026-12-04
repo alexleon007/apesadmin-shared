@@ -4774,6 +4774,8 @@ export type VetaPieceType = {
 export type VetaOrderModuleInputType = {
   moduleId: number;
   quantity: number;
+  /** Medidas que eligió el carpintero (módulos de SketchUp; longitudes en mm). */
+  params?: VetaModuleParamValuesType;
 };
 
 /** Hojas completas, sin corte. */
@@ -4818,6 +4820,40 @@ export type VetaModuleType = {
   images: string[];
   /** Precio por módulo con impuestos (material consumido, lista de la conexión Veta). */
   price: number;
+  /** Medidas que puede cambiar el carpintero; el precio de arriba es con sus valores. */
+  params?: VetaModulePublicParamType[];
+};
+
+/** Parámetro de un módulo que el carpintero cambia en Veta. Longitudes en mm. */
+export type VetaModulePublicParamType = {
+  key: string;
+  title: string;
+  kind: "length" | "number" | "list";
+  value: number | string;
+  min: number | null;
+  max: number | null;
+  /** Solo las opciones que permite la maderería. */
+  options?: { label: string; value: string }[];
+};
+
+export type VetaModuleQuoteInputType = {
+  moduleId: number;
+  params?: VetaModuleParamValuesType;
+};
+
+/** Precio de un módulo con las medidas del carpintero (lo calcula el servidor). */
+export type VetaModuleQuoteType = {
+  moduleId: number;
+  /** Por módulo con impuestos; 0 si no está disponible o no se puede fabricar. */
+  price: number;
+  ready: boolean;
+  width: number;
+  height: number;
+  depth: number;
+  /** Parámetros fuera de rango o no permitidos. */
+  invalid: string[];
+  /** Configuración como queda en la partida del pedido ("" = medidas de catálogo). */
+  note: string;
 };
 
 /**

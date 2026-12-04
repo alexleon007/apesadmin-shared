@@ -4696,6 +4696,8 @@
   "vetaGrain": "保持紋理",
   "vetaModuleUnavailable": "模組 {{name}} 已無法提供，請從訂單中移除。",
   "vetaInvalidModule": "請檢查第 {{index}} 個模組：數量須介於 1 到 999。",
+  "vetaModuleParamsInvalid": "模組 {{name}} 的尺寸已不再有效，請檢查後重新加入。",
+  "vetaModuleNoteSize": "{{width}} × {{height}} × {{depth}} cm",
   "vetaOffer": "在 Veta 中",
   "vetaOfferNone": "不提供",
   "vetaOfferBoard": "板材",
