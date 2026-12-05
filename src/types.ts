@@ -7434,3 +7434,212 @@ export type BusinessReviewType = BusinessReviewItemType & {
   insights: BusinessReviewInsightType[];
   model: string;
 };
+
+export type TreasuryScenarioType = "conservative" | "base" | "optimistic";
+
+export type TreasuryAgingKeyType = "current" | "d1_30" | "d31_60" | "d61_90" | "d90";
+
+export type TreasuryFlowSourceType =
+  | "receivables"
+  | "recurringSales"
+  | "newSales"
+  | "scheduledIn"
+  | "otherIn"
+  | "payables"
+  | "recurringExpenses"
+  | "newExpenses"
+  | "expenseRequests"
+  | "scheduledOut"
+  | "otherOut";
+
+export type TreasuryFxSourceType = "query" | "payments" | "orders" | "purchaseorders" | "none";
+
+export type TreasuryFxType = {
+  currency: string;
+  rate: number | null;
+  inferred: number | null;
+  source: TreasuryFxSourceType;
+  date: string | null;
+};
+
+export type TreasuryCompanyType = {
+  idcmp: number;
+  name: string;
+  accounting: boolean;
+};
+
+export type TreasuryAccountType = {
+  idaccount: number;
+  idcmp: number;
+  cmpname: string;
+  name: string;
+  bank: string;
+  type: string;
+  currency: string;
+  classification: string;
+  color: string;
+  balance: number;
+  balanceBase: number | null;
+  futureAmount: number;
+  mixedCurrency: number;
+};
+
+export type TreasuryGroupType = { key: string; amount: number; count: number };
+
+export type TreasuryCurrencyGroupType = {
+  currency: string;
+  amount: number;
+  amountBase: number | null;
+  count: number;
+};
+
+export type TreasuryDocType = {
+  id: number;
+  folio: string;
+  idparty: number;
+  party: string;
+  date: string;
+  amount: number;
+  overdue: number;
+};
+
+export type TreasuryAgingType = {
+  total: number;
+  overdue: number;
+  overdueShare: number;
+  docs: number;
+  parties: number;
+  dueNext7: number;
+  dueNext30: number;
+  avgDaysOverdue: number;
+  buckets: { key: TreasuryAgingKeyType; amount: number }[];
+  top: BusinessReviewRankType[];
+  upcoming: TreasuryDocType[];
+};
+
+export type TreasuryReceivablesType = TreasuryAgingType & { avgDelayDays: number };
+
+export type TreasuryBalanceSheetType = {
+  asOf: string;
+  totalAsset: number;
+  totalLiability: number;
+  totalEquity: number;
+  netResult: number;
+  fixedAssets: number;
+  longTermLiabilities: number;
+  balanced: boolean;
+  unmappedShare: number;
+  companies: number;
+};
+
+export type TreasuryRunwayType = {
+  avgInflow: number;
+  avgOutflow: number;
+  burn: number;
+  months: number | null;
+  daysCash: number | null;
+};
+
+export type TreasuryPositionType = {
+  cash: {
+    total: number;
+    byType: TreasuryGroupType[];
+    byCurrency: TreasuryCurrencyGroupType[];
+    byClassification: TreasuryGroupType[];
+    accounts: TreasuryAccountType[];
+  };
+  posCash: { amount: number; sessions: number } | null;
+  liquidity: number;
+  receivables: TreasuryReceivablesType | null;
+  payables: TreasuryAgingType | null;
+  expenseRequests: { count: number; amount: number } | null;
+  inventory: { amount: number; products: number } | null;
+  workingCapital: { amount: number; quick: number };
+  balanceSheet: TreasuryBalanceSheetType | null;
+  runway: TreasuryRunwayType;
+};
+
+export type TreasuryHistoryPointType = {
+  key: string;
+  partial: boolean;
+  inflow: number;
+  outflow: number;
+  net: number;
+  transfers: number;
+  balance: number;
+  collections: number;
+  suppliers: number;
+  expenses: number;
+  otherIn: number;
+  otherOut: number;
+};
+
+export type TreasuryForecastBucketType = {
+  key: string;
+  start: string;
+  end: string;
+  inflowCommitted: number;
+  inflowEstimated: number;
+  outflowCommitted: number;
+  outflowEstimated: number;
+  flows: Partial<Record<TreasuryFlowSourceType, number>>;
+  net: number;
+  opening: number;
+  closing: number;
+};
+
+export type TreasuryForecastScenarioDataType = {
+  weeks: TreasuryForecastBucketType[];
+  months: TreasuryForecastBucketType[];
+  minBalance: { date: string; amount: number };
+  firstNegative: { date: string; amount: number } | null;
+};
+
+export type TreasuryForecastAssumptionsType = {
+  avgDelayDays: number;
+  collectedSameWeek: number;
+  collected60: number;
+  paidSameWeek: number;
+  salesLevel: number;
+  salesGrowth: number;
+  expensesLevel: number;
+  expensesGrowth: number;
+  salesBand: number;
+  expensesBand: number;
+  seasonality: number[];
+  historyMonths: number;
+  recurrences: number;
+};
+
+export type TreasuryForecastType = {
+  startBalance: number;
+  horizonEnd: string;
+  scenarios: Record<TreasuryScenarioType, TreasuryForecastScenarioDataType>;
+  assumptions: TreasuryForecastAssumptionsType;
+};
+
+export type TreasuryWarningCodeType =
+  | "fxMissing"
+  | "mixedCurrency"
+  | "futureMovements"
+  | "unassignedAccounts"
+  | "shortHistory"
+  | "accountingUnbalanced"
+  | "negativeStock"
+  | "uncostedInventory"
+  | "baseCurrency";
+
+export type TreasuryWarningType = { code: TreasuryWarningCodeType; value?: number | string };
+
+export type TreasuryDashboardType = {
+  version: number;
+  asOf: string;
+  baseCurrency: "MXN";
+  idcmps: number[];
+  companies: TreasuryCompanyType[];
+  fx: TreasuryFxType[];
+  position: TreasuryPositionType;
+  history: TreasuryHistoryPointType[];
+  forecast: TreasuryForecastType;
+  warnings: TreasuryWarningType[];
+};
