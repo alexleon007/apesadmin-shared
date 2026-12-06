@@ -6575,6 +6575,7 @@ export type TreasuryForecastBucketType = {
 export type TreasuryForecastScenarioDataType = {
     weeks: TreasuryForecastBucketType[];
     months: TreasuryForecastBucketType[];
+    quarters: TreasuryForecastBucketType[];
     minBalance: {
         date: string;
         amount: number;
