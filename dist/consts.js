@@ -475,7 +475,7 @@ export const ATTENDANCE_REQUEST_LABEL_KEYS = {
     [ATTENDANCE_REQUEST_PERMISSION]: "permission",
     [ATTENDANCE_REQUEST_DISABILITY]: "disability",
     [ATTENDANCE_REQUEST_OVERTIME]: "overtimeRequest",
-    [ATTENDANCE_REQUEST_JUSTIFY]: "justifyRequest",
+    [ATTENDANCE_REQUEST_JUSTIFY]: "justification",
     [ATTENDANCE_REQUEST_CORRECTION]: "correctionRequest",
 };
 export const ATTENDANCE_REQUEST_PENDING = "pending";
@@ -490,9 +490,9 @@ export const ATTENDANCE_REQUEST_STATUSES = [
 ];
 export const ATTENDANCE_REQUEST_STATUS_LABEL_KEYS = {
     [ATTENDANCE_REQUEST_PENDING]: "requestPending",
-    [ATTENDANCE_REQUEST_APPROVED]: "requestApproved",
+    [ATTENDANCE_REQUEST_APPROVED]: "approvedFem",
     [ATTENDANCE_REQUEST_REJECTED]: "requestRejected",
-    [ATTENDANCE_REQUEST_CANCELLED]: "requestCancelled",
+    [ATTENDANCE_REQUEST_CANCELLED]: "cancelledFem",
 };
 export const ATTENDANCE_CALENDAR_DAY_HOLIDAY = "holiday";
 export const ATTENDANCE_CALENDAR_DAY_NONWORKING = "nonworking";
@@ -609,9 +609,9 @@ export const ACCOUNTING_ENTRY_STATUS_DRAFT = 0;
 export const ACCOUNTING_ENTRY_STATUS_POSTED = 1;
 export const ACCOUNTING_ENTRY_STATUS_CANCELLED = -2;
 export const ACCOUNTING_ENTRY_STATUS_LABEL_KEYS = {
-    [ACCOUNTING_ENTRY_STATUS_DRAFT]: "entryStatusDraft",
+    [ACCOUNTING_ENTRY_STATUS_DRAFT]: "draft",
     [ACCOUNTING_ENTRY_STATUS_POSTED]: "entryStatusPosted",
-    [ACCOUNTING_ENTRY_STATUS_CANCELLED]: "entryStatusCancelled",
+    [ACCOUNTING_ENTRY_STATUS_CANCELLED]: "cancelledFem",
 };
 export const ACCOUNTPROFILE_TYPE_PRODUCT = "product";
 export const ACCOUNTPROFILE_TYPE_EXPENSE = "expense";
@@ -889,7 +889,7 @@ export const WAPP_SCHEDULED_OVERDUE_META = {
 export const WAPP_TEMPLATE_LANGUAGES = ["es_MX", "es", "en_US", "en", "pt_BR"];
 export const WAPP_TEMPLATE_CATEGORY_KEYS = {
     utility: "templateCategoryUtility",
-    marketing: "templateCategoryMarketing",
+    marketing: "marketing",
     authentication: "templateCategoryAuthentication",
 };
 export const WAPP_TEMPLATE_CATEGORIES = Object.keys(WAPP_TEMPLATE_CATEGORY_KEYS);
@@ -901,12 +901,12 @@ export const WAPP_TEMPLATE_BUTTON_MAX = 25;
 export const WAPP_TEMPLATE_BUTTONS_MAX = 3;
 export const WAPP_TEMPLATE_STATUS_META = {
     REJECTED: { color: "#d9534f", rank: 0, labelKey: "templateStatusRejected" },
-    PENDING: { color: "#fd7e14", rank: 1, labelKey: "templateStatusPending" },
+    PENDING: { color: "#fd7e14", rank: 1, labelKey: "inReview" },
     IN_APPEAL: { color: "#fd7e14", rank: 1, labelKey: "templateStatusInAppeal" },
     PAUSED: {
         color: WAPP_NEUTRAL_COLOR,
         rank: 2,
-        labelKey: "templateStatusPaused",
+        labelKey: "paused",
     },
     DISABLED: {
         color: WAPP_NEUTRAL_COLOR,
@@ -918,12 +918,12 @@ export const WAPP_TEMPLATE_STATUS_META = {
         rank: 2,
         labelKey: "templateStatusPendingDeletion",
     },
-    APPROVED: { color: "#198754", rank: 3, labelKey: "templateStatusApproved" },
+    APPROVED: { color: "#198754", rank: 3, labelKey: "approvedFem" },
 };
 export const WAPP_TEMPLATE_STATUS_GROUPS = {
-    approved: { labelKey: "templateGroupApproved", statuses: ["APPROVED"] },
+    approved: { labelKey: "botApproved", statuses: ["APPROVED"] },
     review: {
-        labelKey: "templateGroupReview",
+        labelKey: "inReview",
         statuses: ["PENDING", "IN_APPEAL"],
     },
     rejected: { labelKey: "templateGroupRejected", statuses: ["REJECTED"] },
@@ -959,7 +959,7 @@ export const BOT_IMPLEMENTED_ACTIONS = [
     "issue_invoice",
 ];
 export const BOT_MODE_LABEL_KEYS = {
-    draft: "botModeDraft",
+    draft: "draft",
     shadow: "botModeShadow",
     autonomous: "botModeAutonomous",
 };
@@ -1027,7 +1027,7 @@ export const BOT_ACTION_LABEL_KEYS = {
 export const CHAT_PARTY_TRUST_LABEL_KEYS = {
     verified: "chatPartyTrustVerified",
     known: "chatPartyTrustKnown",
-    unknown: "chatPartyTrustUnknown",
+    unknown: "unverified",
 };
 export const CHAT_PARTY_TRUST_HINT_KEYS = {
     verified: "chatPartyTrustVerifiedHint",
