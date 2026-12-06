@@ -5575,7 +5575,6 @@
   "trsAging_d61_90": "61-90 天",
   "trsAging_d90": "超過 90 天",
   "trsAllCompanies": "所有公司",
-  "trsAllDates": "全部",
   "trsAmountDest": "入帳金額（{{currency}}）",
   "trsAvgDaysOverdue": "平均逾期 {{days}} 天",
   "trsBalanceIn": "{{count}} 週後餘額",

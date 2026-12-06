@@ -5575,7 +5575,6 @@
     "trsAging_d61_90": "61-90 days",
     "trsAging_d90": "Over 90 days",
     "trsAllCompanies": "All companies",
-    "trsAllDates": "All",
     "trsAmountDest": "Amount received ({{currency}})",
     "trsAvgDaysOverdue": "{{days}} days overdue on average",
     "trsBalanceIn": "Balance in {{count}} weeks",

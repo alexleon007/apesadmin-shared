@@ -5579,7 +5579,6 @@ export declare const languages: {
         trsAging_d61_90: string;
         trsAging_d90: string;
         trsAllCompanies: string;
-        trsAllDates: string;
         trsAmountDest: string;
         trsAvgDaysOverdue: string;
         trsBalanceIn: string;
@@ -11299,7 +11298,6 @@ export declare const languages: {
         trsAging_d61_90: string;
         trsAging_d90: string;
         trsAllCompanies: string;
-        trsAllDates: string;
         trsAmountDest: string;
         trsAvgDaysOverdue: string;
         trsBalanceIn: string;
@@ -17019,7 +17017,6 @@ export declare const languages: {
         trsAging_d61_90: string;
         trsAging_d90: string;
         trsAllCompanies: string;
-        trsAllDates: string;
         trsAmountDest: string;
         trsAvgDaysOverdue: string;
         trsBalanceIn: string;
