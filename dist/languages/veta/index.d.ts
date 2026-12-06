@@ -281,10 +281,6 @@ export declare const vetaLanguages: {
         modulesCategories: string;
         modulesCategoryEmpty: string;
         moduleCat_all: string;
-        moduleCat_kitchen: string;
-        moduleCat_closet: string;
-        moduleCat_door: string;
-        moduleCat_other: string;
         orderModuleUnavailable: string;
         orderModulesCount_one: string;
         orderModulesCount_other: string;
@@ -673,10 +669,6 @@ export declare const vetaLanguages: {
         modulesCategories: string;
         modulesCategoryEmpty: string;
         moduleCat_all: string;
-        moduleCat_kitchen: string;
-        moduleCat_closet: string;
-        moduleCat_door: string;
-        moduleCat_other: string;
         orderModuleUnavailable: string;
         orderModulesCount_one: string;
         orderModulesCount_other: string;

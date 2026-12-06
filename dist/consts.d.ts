@@ -1,4 +1,4 @@
-import type { BotAccessType, BotActionType, BotConfigType, BotConflictKindType, BotConflictSeverityType, BotContactTrustType, BotDocumentType, BotKnowledgeSourceType, BotModeType, BotPurposeType, BotStepType, BotStockModeType, ChannelScheduledStatusType, ClasifTypeKey, MailSupplierMetaType, RecurrenceErrorCode, VetaModuleCategoryType, WappLegacyPartyFieldType } from "./types";
+import type { BotAccessType, BotActionType, BotConfigType, BotConflictKindType, BotConflictSeverityType, BotContactTrustType, BotDocumentType, BotKnowledgeSourceType, BotModeType, BotPurposeType, BotStepType, BotStockModeType, ChannelScheduledStatusType, ClasifTypeKey, MailSupplierMetaType, RecurrenceErrorCode, WappLegacyPartyFieldType } from "./types";
 export declare const MODE_CREATE = "create";
 export declare const MODE_NEW = "new";
 export declare const MODE_EDIT = "edit";
@@ -123,7 +123,7 @@ export declare const MAILFOLDER_ARCHIVE = "ARCHIVE";
 export declare const CONCEPT_MAIN = "main";
 export declare const CONCEPT_FORM = "form";
 export declare const CONCEPT_PRODUCTS = "product";
-export declare const CLASIF_TYPES: readonly ["party", "product", "warehouse", "purchase"];
+export declare const CLASIF_TYPES: readonly ["party", "product", "warehouse", "purchase", "vetamodule"];
 export declare const CLASIF_TYPE_LABEL_KEYS: Record<ClasifTypeKey, string>;
 export declare const isClasifType: (type: string) => type is ClasifTypeKey;
 export declare const VIEW_BOARD = "board";
@@ -414,6 +414,4 @@ export declare const BOT_VERTICAL_PRESETS: Record<string, Partial<BotConfigType>
 export declare const BOT_PURPOSE_PRESETS: Record<BotPurposeType, Partial<BotConfigType>>;
 /** Serie (máximo 3 letras) de los pedidos que llegan desde Veta. */
 export declare const VETA_DOCCODE = "VET";
-/** Categorías de módulos en Veta, en el orden del menú. */
-export declare const VETA_MODULE_CATEGORIES: VetaModuleCategoryType[];
 //# sourceMappingURL=consts.d.ts.map

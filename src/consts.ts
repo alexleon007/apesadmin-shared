@@ -15,7 +15,6 @@ import type {
   ClasifTypeKey,
   MailSupplierMetaType,
   RecurrenceErrorCode,
-  VetaModuleCategoryType,
   WappLegacyPartyFieldType,
 } from "./types";
 
@@ -250,6 +249,7 @@ export const CLASIF_TYPES = [
   "product",
   "warehouse",
   "purchase",
+  "vetamodule",
 ] as const;
 
 export const CLASIF_TYPE_LABEL_KEYS: Record<ClasifTypeKey, string> = {
@@ -257,6 +257,7 @@ export const CLASIF_TYPE_LABEL_KEYS: Record<ClasifTypeKey, string> = {
   product: "products",
   warehouse: "warehouses",
   purchase: "purchasesAndExpenses",
+  vetamodule: "vetaModulesClasif",
 };
 
 export const isClasifType = (type: string): type is ClasifTypeKey =>
@@ -1494,11 +1495,3 @@ export const BOT_PURPOSE_PRESETS: Record<
 
 /** Serie (máximo 3 letras) de los pedidos que llegan desde Veta. */
 export const VETA_DOCCODE = "VET";
-
-/** Categorías de módulos en Veta, en el orden del menú. */
-export const VETA_MODULE_CATEGORIES: VetaModuleCategoryType[] = [
-  "kitchen",
-  "closet",
-  "door",
-  "other",
-];

@@ -187,12 +187,14 @@ export const CLASIF_TYPES = [
     "product",
     "warehouse",
     "purchase",
+    "vetamodule",
 ];
 export const CLASIF_TYPE_LABEL_KEYS = {
     party: "contacts",
     product: "products",
     warehouse: "warehouses",
     purchase: "purchasesAndExpenses",
+    vetamodule: "vetaModulesClasif",
 };
 export const isClasifType = (type) => CLASIF_TYPES.includes(type);
 export const VIEW_BOARD = "board";
@@ -1212,11 +1214,4 @@ export const BOT_PURPOSE_PRESETS = {
 };
 /** Serie (máximo 3 letras) de los pedidos que llegan desde Veta. */
 export const VETA_DOCCODE = "VET";
-/** Categorías de módulos en Veta, en el orden del menú. */
-export const VETA_MODULE_CATEGORIES = [
-    "kitchen",
-    "closet",
-    "door",
-    "other",
-];
 //# sourceMappingURL=consts.js.map

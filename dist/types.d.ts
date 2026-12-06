@@ -4326,13 +4326,13 @@ export type VetaOrderInputType = {
     /** Llave del plan optimizado que vio el carpintero. */
     planKey?: string;
 };
-export type VetaModuleCategoryType = "kitchen" | "closet" | "door" | "other";
 /** Módulo del catálogo de Veta. Medidas comerciales en mm. */
 export type VetaModuleType = {
     id: number;
     code: string;
     name: string;
-    category: VetaModuleCategoryType;
+    /** Clasificación type_clas = 'vetamodule' por nombre; "" = sin categoría. */
+    category: string;
     description: string;
     width: number;
     height: number;
@@ -4394,7 +4394,7 @@ export type VetaModulePieceInputType = {
 /** manual = piezas con fórmulas A/H/P/T; sketchup = módulo dinámico importado de SketchUp. */
 export type VetaModuleEngineType = "manual" | "sketchup";
 export type VetaModuleRecipeType = {
-    category: VetaModuleCategoryType;
+    category: string;
     width: number;
     height: number;
     depth: number;
