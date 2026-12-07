@@ -16808,5 +16808,6 @@ export declare const languages: {
 };
 export type LanguageKey = keyof typeof languages;
 export type TranslationKeys = keyof typeof es;
+export declare const catalogLanguages: Partial<Record<LanguageKey, Record<string, string>>>;
 export { es, en, zhTW };
 //# sourceMappingURL=index.d.ts.map
