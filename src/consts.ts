@@ -1,4 +1,12 @@
 import type {
+  GoalAttributionType,
+  GoalBaseType,
+  GoalDirectionType,
+  GoalMetricFamilyType,
+  GoalPeriodType,
+  GoalSplitType,
+  GoalSubjectKindType,
+  GoalVisibilityType,
   BotAccessType,
   BotActionType,
   BotConfigType,
@@ -284,6 +292,43 @@ export const COMISSION_TYPE_SOLD = "soldbyproduct";
 
 export const COMISSION_SPLIT_FULL = "full";
 export const COMISSION_SPLIT_BY_AGENT = "byagent";
+
+export const COMMISSIONSMENU_IDMM2 = 27;
+
+export const GOAL_ACTION_VIEW = "goals_view";
+export const GOAL_ACTION_MANAGE = "goals_manage";
+export const GOAL_ACTION_CAPTURE = "goals_capture";
+
+// goals.status_goal
+export const GOAL_STATUS_DELETED = 0;
+export const GOAL_STATUS_ACTIVE = 1;
+export const GOAL_STATUS_PAUSED = 2;
+
+export const GOAL_SUBJECTS: GoalSubjectKindType[] = [
+  "agent",
+  "team",
+  "company",
+  "warehouse",
+  "customer",
+];
+export const GOAL_ATTRIBUTIONS: GoalAttributionType[] = [
+  "participation",
+  "agent_field",
+  "captured_by",
+  "customer_owner",
+];
+export const GOAL_PERIODS: GoalPeriodType[] = ["week", "month", "quarter", "year", "custom"];
+export const GOAL_VISIBILITIES: GoalVisibilityType[] = ["self", "ranking", "all"];
+export const GOAL_SPLITS: GoalSplitType[] = ["full", "equal"];
+export const GOAL_BASES: GoalBaseType[] = ["subtotal", "total"];
+export const GOAL_DIRECTIONS: GoalDirectionType[] = ["min", "max"];
+export const GOAL_METRIC_FAMILIES: GoalMetricFamilyType[] = [
+  "sales",
+  "products",
+  "activity",
+  "profit",
+  "manual",
+];
 
 export const ROLE_CUSTOMER = "customer";
 export const ROLE_SUPPLIER = "supplier";

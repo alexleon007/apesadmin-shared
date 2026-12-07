@@ -1989,7 +1989,7 @@ export type DashboardConfigType = {
 export type DashboardWidgetType = {
     i: string;
     dbId?: number;
-    type: "welcome" | "quickActions" | "kpiGroup" | "report" | "attendance" | "myTickets" | "myActivities";
+    type: "welcome" | "quickActions" | "kpiGroup" | "report" | "attendance" | "myTickets" | "myActivities" | "myGoals";
     title: string;
     x: number;
     y: number;
@@ -6622,6 +6622,213 @@ export type TreasuryDashboardType = {
     history: TreasuryHistoryPointType[];
     forecast: TreasuryForecastType;
     warnings: TreasuryWarningType[];
+};
+export type GoalMetricType = "sales_amount" | "sales_count" | "avg_ticket" | "collected" | "returns_amount" | "discount_amount" | "units" | "new_customers" | "active_customers" | "activities" | "quotes_count" | "quotes_amount" | "route_visits" | "gross_profit" | "margin_pct" | "manual";
+export type GoalMetricFamilyType = "sales" | "products" | "activity" | "profit" | "manual";
+export type GoalMetricKindType = "amount" | "count" | "quantity" | "percent";
+export type GoalSubjectKindType = "agent" | "team" | "company" | "warehouse" | "customer";
+export type GoalAttributionType = "participation" | "agent_field" | "captured_by" | "customer_owner";
+export type GoalPeriodType = "week" | "month" | "quarter" | "year" | "custom";
+export type GoalVisibilityType = "self" | "ranking" | "all";
+export type GoalDirectionType = "min" | "max";
+export type GoalBaseType = "subtotal" | "total";
+export type GoalSplitType = "full" | "equal";
+export type GoalFilterModeType = "include" | "exclude";
+export type GoalStateType = "achieved" | "ontrack" | "atrisk" | "behind" | "exceeded";
+export type GoalFilterFieldType = "product" | "family" | "group" | "subgroup" | "prodclas" | "customer" | "custclas" | "zone" | "company" | "warehouse" | "doctype" | "channel" | "activity" | "outcome";
+export type GoalFilterType = {
+    field: GoalFilterFieldType;
+    mode: GoalFilterModeType;
+    value: string;
+    label?: string;
+};
+export type GoalSubjectType = {
+    idsubject: number;
+    name: string;
+    code?: string;
+    target: number;
+};
+export type GoalTargetType = {
+    idsubject: number;
+    periodstart: string;
+    target: number;
+};
+export type GoalType = {
+    idgoal: number;
+    name: string;
+    desc: string;
+    metric: GoalMetricType;
+    base: GoalBaseType;
+    netcredits: boolean;
+    direction: GoalDirectionType;
+    subject: GoalSubjectKindType;
+    attribution: GoalAttributionType;
+    split: GoalSplitType;
+    period: GoalPeriodType;
+    startdate: string;
+    enddate: string | null;
+    unit: string;
+    warnpct: number;
+    gracedays: number;
+    visibility: GoalVisibilityType;
+    notify: boolean;
+    status: number;
+    createdby?: number;
+    createdat?: string;
+    filters: GoalFilterType[];
+    subjects: GoalSubjectType[];
+    targets: GoalTargetType[];
+};
+export type GoalMetricDefType = {
+    key: GoalMetricType;
+    family: GoalMetricFamilyType;
+    kind: GoalMetricKindType;
+    aggregate: "sum" | "ratio" | "distinct";
+    subjects: GoalSubjectKindType[];
+    attributions: GoalAttributionType[];
+    filters: GoalFilterFieldType[];
+    usesBase: boolean;
+    usesCredits: boolean;
+    direction: GoalDirectionType;
+    approximate?: boolean;
+    allowsEntries: boolean;
+};
+export type GoalCatalogOptionType = {
+    value: string;
+    label: string;
+};
+export type GoalCatalogType = {
+    metrics: GoalMetricDefType[];
+    activities: GoalCatalogOptionType[];
+    outcomes: GoalCatalogOptionType[];
+    unlinkedUsers: string[];
+    permissions: {
+        view: boolean;
+        manage: boolean;
+        capture: boolean;
+    };
+};
+export type GoalPeriodInfoType = {
+    key: string;
+    start: string;
+    end: string;
+    totalDays: number;
+    elapsedDays: number;
+    remainingDays: number;
+    closed: boolean;
+    current: boolean;
+};
+export type GoalProgressType = {
+    idsubject: number;
+    name: string;
+    code: string;
+    target: number;
+    actual: number;
+    pct: number;
+    projection: number;
+    projectionPct: number;
+    remaining: number;
+    dailyNeeded: number;
+    state: GoalStateType;
+    rank: number;
+    isMe?: boolean;
+};
+export type GoalSeriesPointType = {
+    day: string;
+    actual: number | null;
+    ideal: number;
+};
+export type GoalResolvedSubjectType = {
+    code: string;
+    idsubject: number;
+    name: string;
+};
+export type GoalHistoryType = {
+    start: string;
+    end: string;
+    target: number;
+    actual: number;
+    pct: number;
+    achieved: number;
+    subjects: number;
+    closed: boolean;
+};
+export type GoalTotalsType = {
+    target: number;
+    actual: number;
+    pct: number;
+    projection: number;
+    projectionPct: number;
+    subjects: number;
+    achieved: number;
+    ontrack: number;
+    atrisk: number;
+    behind: number;
+};
+export type GoalBoardType = {
+    goal: GoalType;
+    metric: GoalMetricDefType;
+    period: GoalPeriodInfoType;
+    previous: string | null;
+    next: string | null;
+    totals: GoalTotalsType;
+    rows: GoalProgressType[];
+    series: GoalSeriesPointType[];
+    history: GoalHistoryType[];
+    hideAmounts: boolean;
+    permissions: {
+        manage: boolean;
+        capture: boolean;
+    };
+};
+export type GoalListItemType = Omit<GoalType, "filters" | "targets"> & {
+    current: GoalPeriodInfoType;
+    totals: GoalTotalsType;
+};
+export type GoalDocumentKindType = "sale" | "credit" | "quote" | "payment" | "activity" | "stop" | "entry";
+export type GoalDocumentType = {
+    kind: GoalDocumentKindType;
+    id: number;
+    date: string;
+    folio: string;
+    customer: string;
+    value: number;
+    weight: number;
+    concept: string;
+};
+export type GoalEntryType = {
+    idgent: number;
+    idgoal: number;
+    idsubject: number;
+    subjectname: string;
+    date: string;
+    value: number;
+    concept: string;
+    status: number;
+    createdbyname: string;
+    createdat: string;
+    cancelledbyname: string;
+    cancelledat: string | null;
+};
+export type MyGoalScopeType = "self" | "team" | "customers";
+export type MyGoalItemType = {
+    goal: Pick<GoalType, "idgoal" | "name" | "metric" | "unit" | "direction" | "period" | "visibility" | "subject">;
+    metric: GoalMetricDefType;
+    scope: MyGoalScopeType;
+    period: GoalPeriodInfoType;
+    me: GoalProgressType | null;
+    rows: GoalProgressType[];
+    hideAmounts: boolean;
+};
+export type MyGoalsType = {
+    self: MyGoalItemType[];
+    team: MyGoalItemType[];
+    customers: MyGoalItemType[];
+};
+export type GoalSuggestType = {
+    idsubject: number;
+    base: number;
+    target: number;
 };
 export {};
 //# sourceMappingURL=types.d.ts.map
