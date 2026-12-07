@@ -3564,7 +3564,7 @@
     "toastWorkflowActivated": "Workflow activado",
     "toastWorkflowPaused": "Workflow pausado",
     "toastWrongCredentials": "Credenciales incorrectas",
-    "toastPDFError": "No se pudo leer la factura del PDF",
+    "toastPDFError": "No se pudo leer el documento PDF",
     "toastXMLError": "No se pudo procesar el XML",
     "today": "Hoy",
     "todayStops": "Paradas de hoy",
