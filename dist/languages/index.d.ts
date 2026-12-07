@@ -1376,6 +1376,8 @@ export declare const languages: {
         fileCabinet: string;
         fileFetchError: string;
         fileTooLarge: string;
+        fileTooLargeNamed: string;
+        filesTotalTooLarge: string;
         fill: string;
         fillEmptyPeriods: string;
         filter: string;
@@ -6977,6 +6979,8 @@ export declare const languages: {
         fileCabinet: string;
         fileFetchError: string;
         fileTooLarge: string;
+        fileTooLargeNamed: string;
+        filesTotalTooLarge: string;
         fill: string;
         fillEmptyPeriods: string;
         filter: string;
@@ -12578,6 +12582,8 @@ export declare const languages: {
         fileCabinet: string;
         fileFetchError: string;
         fileTooLarge: string;
+        fileTooLargeNamed: string;
+        filesTotalTooLarge: string;
         fill: string;
         fillEmptyPeriods: string;
         filter: string;

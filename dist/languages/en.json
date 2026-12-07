@@ -1372,6 +1372,8 @@
     "fileCabinet": "File cabinet",
     "fileFetchError": "Error fetching the file: {{detail}}",
     "fileTooLarge": "File exceeds the {{max}} MB limit",
+    "fileTooLargeNamed": "“{{name}}” is {{size}} MB and the limit is {{max}} MB",
+    "filesTotalTooLarge": "The files add up to {{size}} MB and the limit per upload is {{max}} MB",
     "fill": "Fill",
     "fillEmptyPeriods": "Include empty periods",
     "filter": "Filter",
