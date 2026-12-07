@@ -3977,7 +3977,11 @@ export declare const languages: {
         workflowAiReplaceNote: string;
         workflowAiTitle: string;
         workflowAiWarnings: string;
+        workflowNodeForbidden: string;
+        workflowNodeLocked: string;
+        workflowNodeRequires: string;
         workflowNotFound: string;
+        workflowReportForbidden: string;
         workflowRunHistory: string;
         workflowRunNoSteps: string;
         workflows: string;
@@ -9580,7 +9584,11 @@ export declare const languages: {
         workflowAiReplaceNote: string;
         workflowAiTitle: string;
         workflowAiWarnings: string;
+        workflowNodeForbidden: string;
+        workflowNodeLocked: string;
+        workflowNodeRequires: string;
         workflowNotFound: string;
+        workflowReportForbidden: string;
         workflowRunHistory: string;
         workflowRunNoSteps: string;
         workflows: string;
@@ -15183,7 +15191,11 @@ export declare const languages: {
         workflowAiReplaceNote: string;
         workflowAiTitle: string;
         workflowAiWarnings: string;
+        workflowNodeForbidden: string;
+        workflowNodeLocked: string;
+        workflowNodeRequires: string;
         workflowNotFound: string;
+        workflowReportForbidden: string;
         workflowRunHistory: string;
         workflowRunNoSteps: string;
         workflows: string;

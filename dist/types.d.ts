@@ -3801,6 +3801,11 @@ export type WorkflowActionType = {
     wfActionColor: string;
     wfActionCategory: string;
     wfActionParams: any;
+    wfActionAllowed?: boolean;
+    wfActionMissing?: {
+        menu: string;
+        action: string | null;
+    }[];
 };
 export type WorkflowEdgeType = {
     wfEdgeId: number;
