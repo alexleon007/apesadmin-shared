@@ -1807,6 +1807,8 @@ export declare const languages: {
         log: string;
         loggedTime: string;
         loginBlockedTitle: string;
+        loginAccountBlockedTitle: string;
+        loginAccountLimit: string;
         loginSubtitle: string;
         logistics: string;
         logo: string;
@@ -7452,6 +7454,8 @@ export declare const languages: {
         log: string;
         loggedTime: string;
         loginBlockedTitle: string;
+        loginAccountBlockedTitle: string;
+        loginAccountLimit: string;
         loginSubtitle: string;
         logistics: string;
         logo: string;
@@ -13097,6 +13101,8 @@ export declare const languages: {
         log: string;
         loggedTime: string;
         loginBlockedTitle: string;
+        loginAccountBlockedTitle: string;
+        loginAccountLimit: string;
         loginSubtitle: string;
         logistics: string;
         logo: string;

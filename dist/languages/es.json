@@ -1803,6 +1803,8 @@
     "log": "Bitacora",
     "loggedTime": "Tiempo registrado",
     "loginBlockedTitle": "Red bloqueada temporalmente",
+    "loginAccountBlockedTitle": "Cuenta bloqueada temporalmente",
+    "loginAccountLimit": "Hubo demasiados intentos fallidos con esta cuenta. Reintenta en ~{{mins}} min o restablece tu contraseña.",
     "loginSubtitle": "Ingresa tu usuario y contraseña para poder acceder al sistema.",
     "logistics": "Logística",
     "logo": "Logo (PNG)",
