@@ -3083,6 +3083,7 @@ export type OrderType = {
   doccode: string;
   ordocnumber: string;
   ordocnumber2: string;
+  orplatformid?: string;
   idcmer: number;
   cmercode: string;
   cmername: string;

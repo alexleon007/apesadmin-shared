@@ -1427,6 +1427,7 @@ export declare const languages: {
         foldersHint: string;
         foldersTitle: string;
         folio: string;
+        externalFolio: string;
         folioCapture: string;
         folioTracking: string;
         followup: string;
@@ -7071,6 +7072,7 @@ export declare const languages: {
         foldersHint: string;
         foldersTitle: string;
         folio: string;
+        externalFolio: string;
         folioCapture: string;
         folioTracking: string;
         followup: string;
@@ -12715,6 +12717,7 @@ export declare const languages: {
         foldersHint: string;
         foldersTitle: string;
         folio: string;
+        externalFolio: string;
         folioCapture: string;
         folioTracking: string;
         followup: string;

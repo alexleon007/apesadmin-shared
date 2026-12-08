@@ -1423,6 +1423,7 @@
   "foldersHint": "對話所在之處。每則對話只能屬於一個，用來在團隊之間分配工作。",
   "foldersTitle": "檔案瀏覽器",
   "folio": "對開頁/編號",
+  "externalFolio": "外部編號",
   "folioCapture": "單號輸入",
   "folioTracking": "票據 / 追蹤",
   "followup": "跟進",
