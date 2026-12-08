@@ -1802,6 +1802,8 @@
   "log": "日誌",
   "loggedTime": "已記錄時間",
   "loginBlockedTitle": "網路暫時被封鎖",
+  "loginAccountBlockedTitle": "帳號暫時鎖定",
+  "loginAccountLimit": "此帳號登入失敗次數過多。請於約 {{mins}} 分鐘後再試，或重設密碼。",
   "loginSubtitle": "請輸入使用者名稱與密碼以登入系統。",
   "logistics": "物流",
   "logo": "標誌 (PNG)",

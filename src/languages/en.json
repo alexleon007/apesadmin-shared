@@ -1802,6 +1802,8 @@
   "log": "Log",
   "loggedTime": "Logged time",
   "loginBlockedTitle": "Network temporarily blocked",
+  "loginAccountBlockedTitle": "Account temporarily locked",
+  "loginAccountLimit": "Too many failed attempts on this account. Try again in ~{{mins}} min or reset your password.",
   "loginSubtitle": "Enter your username and password to access the system.",
   "logistics": "Logistics",
   "logo": "Logo (PNG)",
