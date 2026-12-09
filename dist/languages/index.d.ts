@@ -1483,6 +1483,7 @@ export declare const languages: {
         generated: string;
         generatedReport: string;
         generateOrder: string;
+        generatePurchaseOrders: string;
         generateReport: string;
         generateReportWithAI: string;
         generateYourCFDI: string;
@@ -1657,6 +1658,7 @@ export declare const languages: {
         initialCash: string;
         initialList: string;
         inList: string;
+        inPurchaseOrders: string;
         inRange: string;
         insert: string;
         install: string;
@@ -1779,6 +1781,7 @@ export declare const languages: {
         line: string;
         lineColor: string;
         lineWidth: string;
+        linkedPurchaseOrders: string;
         linkExpired: string;
         list: string;
         listening: string;
@@ -2250,6 +2253,7 @@ export declare const languages: {
         noGrouperSets: string;
         noGroupersYet: string;
         noHandlersRegistered: string;
+        noInventoryProducts: string;
         noLabelsYet: string;
         noLabelsYetHint: string;
         noMessagesYet: string;
@@ -2288,6 +2292,7 @@ export declare const languages: {
         noSection: string;
         noSelectionFirstFieldUsed: string;
         noServer: string;
+        noShortfallHint: string;
         noSort: string;
         noSrc: string;
         noStepsDefined: string;
@@ -2647,6 +2652,11 @@ export declare const languages: {
         pivotInactiveHint: string;
         placeholder: string;
         plan: string;
+        poFromOrderInvalidLines: string;
+        poFromOrderInvalidStatus: string;
+        poFromOrderSource: string;
+        poFromOrderSourceHelp: string;
+        poFromOrderWrongType: string;
         pointOfSale: string;
         pointsAndHeat: string;
         pointsOfSale: string;
@@ -2769,6 +2779,9 @@ export declare const languages: {
         purchaseNotFound: string;
         purchaseOrder: string;
         purchaseOrders: string;
+        purchaseOrdersCreated: string;
+        purchaseOrdersToCreate: string;
+        purchaseOrdersToCreate_one: string;
         purchases: string;
         purchasesAndExpenses: string;
         purchasesExpenses: string;
@@ -2780,6 +2793,7 @@ export declare const languages: {
         quantityAbbr: string;
         quantityAndPrice: string;
         quantityToAssort: string;
+        quantityToBuy: string;
         quantityToProduce: string;
         quantityToReturn: string;
         quantityToSell: string;
@@ -3375,6 +3389,8 @@ export declare const languages: {
         supplierAdvances: string;
         supplierCode: string;
         supplierDocuments: string;
+        supplierFromLastPurchase: string;
+        supplierFromLink: string;
         supplierName: string;
         supplierReference: string;
         supplierRFC: string;
@@ -7154,6 +7170,7 @@ export declare const languages: {
         generated: string;
         generatedReport: string;
         generateOrder: string;
+        generatePurchaseOrders: string;
         generateReport: string;
         generateReportWithAI: string;
         generateYourCFDI: string;
@@ -7328,6 +7345,7 @@ export declare const languages: {
         initialCash: string;
         initialList: string;
         inList: string;
+        inPurchaseOrders: string;
         inRange: string;
         insert: string;
         install: string;
@@ -7450,6 +7468,7 @@ export declare const languages: {
         line: string;
         lineColor: string;
         lineWidth: string;
+        linkedPurchaseOrders: string;
         linkExpired: string;
         list: string;
         listening: string;
@@ -7921,6 +7940,7 @@ export declare const languages: {
         noGrouperSets: string;
         noGroupersYet: string;
         noHandlersRegistered: string;
+        noInventoryProducts: string;
         noLabelsYet: string;
         noLabelsYetHint: string;
         noMessagesYet: string;
@@ -7959,6 +7979,7 @@ export declare const languages: {
         noSection: string;
         noSelectionFirstFieldUsed: string;
         noServer: string;
+        noShortfallHint: string;
         noSort: string;
         noSrc: string;
         noStepsDefined: string;
@@ -8318,6 +8339,11 @@ export declare const languages: {
         pivotInactiveHint: string;
         placeholder: string;
         plan: string;
+        poFromOrderInvalidLines: string;
+        poFromOrderInvalidStatus: string;
+        poFromOrderSource: string;
+        poFromOrderSourceHelp: string;
+        poFromOrderWrongType: string;
         pointOfSale: string;
         pointsAndHeat: string;
         pointsOfSale: string;
@@ -8440,6 +8466,9 @@ export declare const languages: {
         purchaseNotFound: string;
         purchaseOrder: string;
         purchaseOrders: string;
+        purchaseOrdersCreated: string;
+        purchaseOrdersToCreate: string;
+        purchaseOrdersToCreate_one: string;
         purchases: string;
         purchasesAndExpenses: string;
         purchasesExpenses: string;
@@ -8451,6 +8480,7 @@ export declare const languages: {
         quantityAbbr: string;
         quantityAndPrice: string;
         quantityToAssort: string;
+        quantityToBuy: string;
         quantityToProduce: string;
         quantityToReturn: string;
         quantityToSell: string;
@@ -9046,6 +9076,8 @@ export declare const languages: {
         supplierAdvances: string;
         supplierCode: string;
         supplierDocuments: string;
+        supplierFromLastPurchase: string;
+        supplierFromLink: string;
         supplierName: string;
         supplierReference: string;
         supplierRFC: string;
@@ -12825,6 +12857,7 @@ export declare const languages: {
         generated: string;
         generatedReport: string;
         generateOrder: string;
+        generatePurchaseOrders: string;
         generateReport: string;
         generateReportWithAI: string;
         generateYourCFDI: string;
@@ -12999,6 +13032,7 @@ export declare const languages: {
         initialCash: string;
         initialList: string;
         inList: string;
+        inPurchaseOrders: string;
         inRange: string;
         insert: string;
         install: string;
@@ -13121,6 +13155,7 @@ export declare const languages: {
         line: string;
         lineColor: string;
         lineWidth: string;
+        linkedPurchaseOrders: string;
         linkExpired: string;
         list: string;
         listening: string;
@@ -13592,6 +13627,7 @@ export declare const languages: {
         noGrouperSets: string;
         noGroupersYet: string;
         noHandlersRegistered: string;
+        noInventoryProducts: string;
         noLabelsYet: string;
         noLabelsYetHint: string;
         noMessagesYet: string;
@@ -13630,6 +13666,7 @@ export declare const languages: {
         noSection: string;
         noSelectionFirstFieldUsed: string;
         noServer: string;
+        noShortfallHint: string;
         noSort: string;
         noSrc: string;
         noStepsDefined: string;
@@ -13989,6 +14026,11 @@ export declare const languages: {
         pivotInactiveHint: string;
         placeholder: string;
         plan: string;
+        poFromOrderInvalidLines: string;
+        poFromOrderInvalidStatus: string;
+        poFromOrderSource: string;
+        poFromOrderSourceHelp: string;
+        poFromOrderWrongType: string;
         pointOfSale: string;
         pointsAndHeat: string;
         pointsOfSale: string;
@@ -14111,6 +14153,9 @@ export declare const languages: {
         purchaseNotFound: string;
         purchaseOrder: string;
         purchaseOrders: string;
+        purchaseOrdersCreated: string;
+        purchaseOrdersToCreate: string;
+        purchaseOrdersToCreate_one: string;
         purchases: string;
         purchasesAndExpenses: string;
         purchasesExpenses: string;
@@ -14122,6 +14167,7 @@ export declare const languages: {
         quantityAbbr: string;
         quantityAndPrice: string;
         quantityToAssort: string;
+        quantityToBuy: string;
         quantityToProduce: string;
         quantityToReturn: string;
         quantityToSell: string;
@@ -14717,6 +14763,8 @@ export declare const languages: {
         supplierAdvances: string;
         supplierCode: string;
         supplierDocuments: string;
+        supplierFromLastPurchase: string;
+        supplierFromLink: string;
         supplierName: string;
         supplierReference: string;
         supplierRFC: string;

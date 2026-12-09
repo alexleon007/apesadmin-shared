@@ -2848,6 +2848,20 @@ export type GlobalInvoiceDocType = {
     due: number;
     statusname: string;
 };
+export type RelatedDocKindType = "orders" | "purchaseorders" | "inventory_orders";
+export type RelatedDocType = {
+    doc: RelatedDocKindType;
+    id: number;
+    folio: string;
+    tipo: string;
+    fecha: string;
+    estatus: string;
+    parentesco: string;
+    total: string | null;
+    pendiente: string | null;
+    moneda: string | null;
+    uuid: string | null;
+};
 export type PartyInboxType = {
     idinbox: number;
     inboxname: string;
@@ -3415,6 +3429,57 @@ export type POType = {
     pofunnel: number;
     pofields: ConceptFieldsValuesType[];
 };
+export type PoFromOrderSourceType = "order" | "sale";
+export type OrderPurchasePlanLineType = {
+    idprod: number;
+    code: string;
+    name: string;
+    idunit: number;
+    unitname: string;
+    need: number;
+    onhand: number;
+    onorder: number;
+    shortfall: number;
+    idsupp: number;
+    suppname: string;
+    suppsource: "link" | "last" | "";
+    price: number;
+    fallbackprice: number;
+    supplierprices: Record<number, number>;
+};
+export type OrderPurchaseLinkedPoType = {
+    idpo: number;
+    folio: string;
+    suppname: string;
+    status: number;
+    statusname: string;
+    total: number;
+    currency: string;
+};
+export type OrderPurchasePlanType = {
+    order: {
+        idor: number;
+        folio: string;
+        type: number;
+        idcmp: number;
+        idwh: number;
+        currency: string;
+    };
+    lines: OrderPurchasePlanLineType[];
+    linkedpos: OrderPurchaseLinkedPoType[];
+};
+export type PurchaseFromOrderLineType = {
+    idprod: number;
+    quantity: number;
+    idsupp: number;
+    price: number;
+};
+export type CreatedPoFromOrderType = {
+    idpo: number;
+    folio: string;
+    suppname: string;
+    total: number;
+};
 export type CurrencyType = {
     idcur: number;
     curcode: string;
@@ -3587,6 +3652,8 @@ export type SystemSettingsType = {
     };
     project_property_managment: boolean;
     inventory_addition_on_po: boolean;
+    /** Documento que genera órdenes de compra por faltantes. Falta = order. */
+    po_from_order_source?: PoFromOrderSourceType;
     inventory_movement_on_transfer: boolean;
     inventory_assign_to_party?: boolean;
     inventory_picking_mode: string;
