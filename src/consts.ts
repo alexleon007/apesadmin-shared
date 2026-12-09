@@ -296,6 +296,9 @@ export const COMISSION_TYPE_SOLD = "soldbyproduct";
 export const COMISSION_SPLIT_FULL = "full";
 export const COMISSION_SPLIT_BY_AGENT = "byagent";
 
+export const COMISSION_MATCH_ANY = "any";
+export const COMISSION_MATCH_TEAM = "team";
+
 export const COMMISSIONSMENU_IDMM2 = 27;
 
 export const GOAL_ACTION_VIEW = "goals_view";

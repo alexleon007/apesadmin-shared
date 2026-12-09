@@ -850,6 +850,10 @@ export declare const languages: {
         commissionSplitFull: string;
         commissionSplitByAgent: string;
         commissionSplitHelp: string;
+        commissionMatch: string;
+        commissionMatchAny: string;
+        commissionMatchTeam: string;
+        commissionMatchHelp: string;
         commissionAloneShare: string;
         commissionSharedShare: string;
         commissionShare: string;
@@ -6559,6 +6563,10 @@ export declare const languages: {
         commissionSplitFull: string;
         commissionSplitByAgent: string;
         commissionSplitHelp: string;
+        commissionMatch: string;
+        commissionMatchAny: string;
+        commissionMatchTeam: string;
+        commissionMatchHelp: string;
         commissionAloneShare: string;
         commissionSharedShare: string;
         commissionShare: string;
@@ -12268,6 +12276,10 @@ export declare const languages: {
         commissionSplitFull: string;
         commissionSplitByAgent: string;
         commissionSplitHelp: string;
+        commissionMatch: string;
+        commissionMatchAny: string;
+        commissionMatchTeam: string;
+        commissionMatchHelp: string;
         commissionAloneShare: string;
         commissionSharedShare: string;
         commissionShare: string;
