@@ -240,6 +240,9 @@ export const MAILSECURITY_NONE = "none";
 export const MAILMENU_IDMM = 10;
 export const MAILMENU_IDMM2 = 25;
 
+export const TOOLS_IDMM = 11;
+export const OCR_IDMM2 = 38;
+
 export const MAILFOLDER_INBOX = "INBOX";
 export const MAILFOLDER_SENT = "SENT";
 export const MAILFOLDER_DRAFTS = "DRAFTS";
