@@ -6562,28 +6562,42 @@ export type BarcodeType = {
   barcodecreatedat: string;
 };
 
-export type OpticutterStockItemType = {
-  length: string;
-  width: string;
-  count: string;
+/** Tablero del optimizador de cortes de la caja de herramientas. Medidas en mm; count null = sin límite. */
+export type PanelCutStockType = {
+  length: number;
+  width: number;
+  count: number | null;
 };
 
-export type OpticutterRequirementItemType = {
-  length: string;
-  width: string;
-  count: string;
+export type PanelCutPieceType = {
+  length: number;
+  width: number;
+  quantity: number;
+  /** Con veta: la pieza no se gira. */
+  grain: boolean;
 };
 
-export type OpticutterLayoutResultType = {
-  index: number;
-  panels: any;
-  remainders: any;
-  svgImage: string | null;
+export type PanelCutRequestType = {
+  stocks: PanelCutStockType[];
+  pieces: PanelCutPieceType[];
+  settings: VetaCutSettingsType;
 };
 
-export type OpticutterCutResultType = {
-  requiredStocks: any;
-  layouts: OpticutterLayoutResultType[];
+export type PanelCutStockPlanType = {
+  /** Posición del tablero en la lista enviada; placement.piece es la posición de la pieza. */
+  stock: number;
+  length: number;
+  width: number;
+  boards: number;
+  usage: number;
+  sheets: VetaCutSheetType[];
+};
+
+export type PanelCutResultType = {
+  settings: VetaCutSettingsType;
+  stocks: PanelCutStockPlanType[];
+  /** Piezas que no cupieron en ningún tablero con existencia. */
+  unplaced: { piece: number; quantity: number }[];
 };
 
 /** Por qué se detuvo una recurrencia: agrupa las causas por lo que hay que corregir. */
