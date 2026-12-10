@@ -3730,6 +3730,7 @@ export type SystemSettingsType = {
     selfbilling_require_token?: boolean;
     /** Cómo busca el comprador su compra en la autofactura. Falta = folio. */
     selfbilling_search?: SelfBillingSearchType;
+    ml_invoice_link?: MlInvoiceLinkConfigType;
     open_portal?: {
         siteId: string;
         subdomain: string;
@@ -3863,6 +3864,10 @@ export type TicketDetail = {
     total: number;
 };
 export type SelfBillingSearchType = "folio" | "data" | "both";
+export type MlInvoiceLinkConfigType = {
+    link?: string;
+    text?: string;
+};
 export type TicketChoiceType = {
     idor: number;
     folio: string;
