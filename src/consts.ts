@@ -242,6 +242,9 @@ export const MAILMENU_IDMM2 = 25;
 
 export const TOOLS_IDMM = 11;
 export const OCR_IDMM2 = 38;
+export const RESTAURANT_IDMM = 12;
+export const RESTAURANT_ORDERS_IDMM2 = 39;
+export const KITCHEN_IDMM2 = 40;
 
 export const MAILFOLDER_INBOX = "INBOX";
 export const MAILFOLDER_SENT = "SENT";

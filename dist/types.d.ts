@@ -3093,8 +3093,12 @@ export type POSTicketType = {
     payform: number;
     iduser: number;
     username: string;
+    idcmer?: number;
     cmername: string;
+    pricelist?: number;
+    obs?: string;
     agentname: string;
+    idagents?: number[];
     canceluser: number;
     cancelusername: string;
     canceldate: string;
@@ -3112,15 +3116,94 @@ export type POSTicketType = {
         idtdet: number;
         idticket: number;
         idprod: number;
+        prodcode?: string;
         prodname: string;
         idunit: number;
         unitname: string;
         quantity: number;
         price: number;
+        pricelist?: number;
         taxes: TaxType[];
         subtotal: number;
         total: number;
+        obs?: string;
+        modifiers?: LineModifierType[];
     }[];
+};
+export type RestaurantStationType = {
+    idkst: number;
+    name: string;
+    color: string;
+    order: number;
+    print: boolean;
+};
+export type RestaurantCategoryType = {
+    idpcat: number;
+    name: string;
+    pos: boolean;
+    color: string;
+    order: number;
+    idkst: number;
+    products: number;
+};
+export type ModifierOptionType = {
+    idmo: number;
+    name: string;
+    price: number;
+    idprod: number;
+    prodname?: string;
+    qty: number;
+    order?: number;
+};
+export type ModifierGroupType = {
+    idmg: number;
+    name: string;
+    min: number;
+    max: number;
+    order: number;
+    products?: number;
+    options: ModifierOptionType[];
+};
+export type LineModifierType = {
+    idmo: number;
+    idmg: number;
+    name: string;
+    price: number;
+};
+export type RestaurantStatusType = {
+    orders: boolean;
+    kitchen: boolean;
+    ordersAccess: boolean;
+    kitchenAccess: boolean;
+    ordersActions: Record<string, boolean>;
+    kitchenActions: Record<string, boolean>;
+};
+export type RestaurantMenuProductType = {
+    idprod: number;
+    prodcode: string;
+    prodname: string;
+    produnit: number;
+    produnitname: string;
+    idpcat: number;
+    specsheeturl: string;
+    taxvalues: TaxType[];
+    [price: `prodprice${number}`]: number;
+};
+export type RestaurantPosMenuType = {
+    enabled: boolean;
+    categories?: {
+        idpcat: number;
+        name: string;
+        color: string;
+        order: number;
+    }[];
+    products?: RestaurantMenuProductType[];
+    groups?: ModifierGroupType[];
+    productGroups?: Record<number, number[]>;
+};
+export type RestaurantProductSettingsType = {
+    idkst: number;
+    groups: number[];
 };
 export type PriceListType = {
     idpl: number;
@@ -3159,6 +3242,7 @@ export type ProductType = {
     prodsubgroupname: string;
     prodclas?: string;
     prodsubclas?: string;
+    prodcategory?: number | string;
     prodbatch: number;
     prodexpiration: number;
     prodprice1: number;
@@ -3640,6 +3724,7 @@ export type SystemSettingsType = {
     pos_pricelist_mode: string;
     pos_blind_cash_count: boolean;
     pos_withdrawal_mode?: "self" | "validated";
+    pos_print_mode?: "tab" | "silent" | "none";
     pos_docnumber_capture: boolean;
     pos_self_billing: boolean;
     selfbilling_require_token?: boolean;
