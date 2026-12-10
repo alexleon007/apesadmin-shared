@@ -5786,7 +5786,7 @@
     "restaurantNothingToSend": "There are no new dishes to send to the kitchen.",
     "restaurantReasonRequired": "Enter the reason.",
     "restaurantInvalidTransition": "The order is not in a status that allows this action.",
-    "restaurantDriverInvalid": "The driver is not valid or lacks the driver permission.",
+    "restaurantDriverInvalid": "The driver is not a Routes operator with the operation permission.",
     "restaurantCannotDispatch": "Order #{{number}} cannot be sent out with a driver.",
     "restaurantCancelTicketFirst": "The order has already been charged. Cancel its ticket in the point of sale first.",
     "restaurantCannotCharge": "Order #{{number}} is already charged or cancelled.",
@@ -5843,13 +5843,9 @@
     "restaurantUnsent": "Not sent: {{count}}",
     "restaurantShowCancelled": "Show cancelled",
     "restaurantSelectedOrders": "Selected orders: {{count}}",
-    "restaurantNoDeliveries": "You have no pending deliveries.",
-    "restaurantDeliveredToday": "Delivered today",
     "restaurantNothingToSettle": "The driver has no orders to settle.",
-    "myDeliveries": "My deliveries",
     "restaurantSettlement": "Settlement",
-    "restaurantBoardHelp": "Orders move from Received to In kitchen, Ready, On the way and Delivered. The kitchen marks them ready from its screen and the driver marks the delivery from their phone. An order can be charged at any time, before or after delivery. Select several delivery orders to send them out together with one driver.",
-    "restaurantMyDeliveriesHelp": "Orders assigned to you. Tap Delivered when the customer receives the order; cash is handed in at the register when settling.",
+    "restaurantBoardHelp": "Each restaurant order is a sales order (it also shows in Sales → Orders with origin Restaurant). It moves from Received to In kitchen, Ready, On the way and Delivered. The kitchen marks it ready from its screen. To send it out, select one or more orders and assign them to a Routes operator: they are added as stops to the operator's route for the day, and the operator marks the delivery in Routes. An order can be charged at any time; charging turns it into a ticket of your cash session.",
     "restaurantSettleHelp": "Choose the driver to see their delivered orders that are still unpaid. Charging them creates the tickets in your cash session, each with its payment method.",
     "kitchenHelp": "Tap a dish to strike it out and Ready when the ticket is done. The timer turns yellow and then red according to the minutes in Settings → Restaurant. The chosen station is saved on this device.",
     "kitchenAllStations": "All stations",
@@ -5869,5 +5865,8 @@
     "restaurantKdsWarn": "Yellow (min)",
     "restaurantKdsLate": "Red (min)",
     "restaurantAutosend": "Send to kitchen on save",
-    "restaurantAutosendHelp": "Every time an order is saved, new dishes are sent to the kitchen without pressing Send to kitchen."
+    "restaurantAutosendHelp": "Every time an order is saved, new dishes are sent to the kitchen without pressing Send to kitchen.",
+    "restaurantDocuments": "Restaurant orders",
+    "restaurantDocumentsHelp": "Company, warehouse and series used to create restaurant orders. The warehouse is also used for delivery routes. If left empty, the first active company, the first sales warehouse and the series without prefix are used.",
+    "restaurantCollect": "To collect"
 }

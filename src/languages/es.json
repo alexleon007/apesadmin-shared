@@ -5786,7 +5786,7 @@
   "restaurantNothingToSend": "No hay platillos nuevos para enviar a cocina.",
   "restaurantReasonRequired": "Escribe el motivo.",
   "restaurantInvalidTransition": "El pedido no está en un estado que permita esta acción.",
-  "restaurantDriverInvalid": "El repartidor no es válido o no tiene el permiso de repartidor.",
+  "restaurantDriverInvalid": "El repartidor no es un operador de Rutas con permiso de operación.",
   "restaurantCannotDispatch": "El pedido #{{number}} no se puede mandar con repartidor.",
   "restaurantCancelTicketFirst": "El pedido ya está cobrado. Cancela primero su ticket en el punto de venta.",
   "restaurantCannotCharge": "El pedido #{{number}} ya está cobrado o cancelado.",
@@ -5843,13 +5843,9 @@
   "restaurantUnsent": "Sin enviar: {{count}}",
   "restaurantShowCancelled": "Ver cancelados",
   "restaurantSelectedOrders": "Pedidos seleccionados: {{count}}",
-  "restaurantNoDeliveries": "No tienes entregas pendientes.",
-  "restaurantDeliveredToday": "Entregados hoy",
   "restaurantNothingToSettle": "El repartidor no tiene pedidos por liquidar.",
-  "myDeliveries": "Mis entregas",
   "restaurantSettlement": "Liquidación",
-  "restaurantBoardHelp": "Los pedidos avanzan de Recibido a En cocina, Listo, En camino y Entregado. La cocina los marca listos desde su pantalla y el repartidor marca la entrega desde su celular. Un pedido se puede cobrar en cualquier momento, antes o después de entregarlo. Selecciona varios pedidos a domicilio para mandarlos juntos con un repartidor.",
-  "restaurantMyDeliveriesHelp": "Pedidos que te asignaron. Toca Entregado cuando el cliente reciba su pedido; el efectivo se entrega en caja al liquidar.",
+  "restaurantBoardHelp": "Cada pedido del restaurante es un pedido de venta (también aparece en Ventas → Pedidos con origen Restaurante). Avanza de Recibido a En cocina, Listo, En camino y Entregado. La cocina lo marca listo desde su pantalla. Para mandarlo a domicilio, selecciona uno o varios pedidos y asígnalos a un operador de Rutas: se agregan como paradas a su ruta del día y él marca la entrega en Rutas. Un pedido se puede cobrar en cualquier momento; al cobrarlo se convierte en ticket de tu corte de caja.",
   "restaurantSettleHelp": "Elige al repartidor para ver sus pedidos entregados que faltan por cobrar. Al cobrarlos se generan los tickets en tu corte de caja, cada uno con su forma de pago.",
   "kitchenHelp": "Toca un platillo para tacharlo y Listo cuando la comanda esté terminada. El tiempo cambia a amarillo y a rojo según los minutos de Configuración → Restaurante. La estación elegida se guarda en este equipo.",
   "kitchenAllStations": "Todas las estaciones",
@@ -5869,5 +5865,8 @@
   "restaurantKdsWarn": "Amarillo (min)",
   "restaurantKdsLate": "Rojo (min)",
   "restaurantAutosend": "Enviar a cocina al guardar",
-  "restaurantAutosendHelp": "Cada vez que se guarda un pedido, los platillos nuevos se mandan a cocina sin tener que tocar Enviar a cocina."
+  "restaurantAutosendHelp": "Cada vez que se guarda un pedido, los platillos nuevos se mandan a cocina sin tener que tocar Enviar a cocina.",
+  "restaurantDocuments": "Pedidos del restaurante",
+  "restaurantDocumentsHelp": "Empresa, almacén y serie con que se crean los pedidos del restaurante. El almacén también es el de las rutas de reparto. Si los dejas vacíos se usan la primera empresa activa, el primer almacén de venta y la serie sin prefijo.",
+  "restaurantCollect": "Por cobrar"
 }

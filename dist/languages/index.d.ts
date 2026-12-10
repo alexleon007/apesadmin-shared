@@ -5847,13 +5847,9 @@ export declare const languages: {
         restaurantUnsent: string;
         restaurantShowCancelled: string;
         restaurantSelectedOrders: string;
-        restaurantNoDeliveries: string;
-        restaurantDeliveredToday: string;
         restaurantNothingToSettle: string;
-        myDeliveries: string;
         restaurantSettlement: string;
         restaurantBoardHelp: string;
-        restaurantMyDeliveriesHelp: string;
         restaurantSettleHelp: string;
         kitchenHelp: string;
         kitchenAllStations: string;
@@ -5874,6 +5870,9 @@ export declare const languages: {
         restaurantKdsLate: string;
         restaurantAutosend: string;
         restaurantAutosendHelp: string;
+        restaurantDocuments: string;
+        restaurantDocumentsHelp: string;
+        restaurantCollect: string;
     };
     readonly en: {
         aboveMax: string;
@@ -11720,13 +11719,9 @@ export declare const languages: {
         restaurantUnsent: string;
         restaurantShowCancelled: string;
         restaurantSelectedOrders: string;
-        restaurantNoDeliveries: string;
-        restaurantDeliveredToday: string;
         restaurantNothingToSettle: string;
-        myDeliveries: string;
         restaurantSettlement: string;
         restaurantBoardHelp: string;
-        restaurantMyDeliveriesHelp: string;
         restaurantSettleHelp: string;
         kitchenHelp: string;
         kitchenAllStations: string;
@@ -11747,6 +11742,9 @@ export declare const languages: {
         restaurantKdsLate: string;
         restaurantAutosend: string;
         restaurantAutosendHelp: string;
+        restaurantDocuments: string;
+        restaurantDocumentsHelp: string;
+        restaurantCollect: string;
     };
     readonly "zh-TW": {
         aboveMax: string;
@@ -17593,13 +17591,9 @@ export declare const languages: {
         restaurantUnsent: string;
         restaurantShowCancelled: string;
         restaurantSelectedOrders: string;
-        restaurantNoDeliveries: string;
-        restaurantDeliveredToday: string;
         restaurantNothingToSettle: string;
-        myDeliveries: string;
         restaurantSettlement: string;
         restaurantBoardHelp: string;
-        restaurantMyDeliveriesHelp: string;
         restaurantSettleHelp: string;
         kitchenHelp: string;
         kitchenAllStations: string;
@@ -17620,6 +17614,9 @@ export declare const languages: {
         restaurantKdsLate: string;
         restaurantAutosend: string;
         restaurantAutosendHelp: string;
+        restaurantDocuments: string;
+        restaurantDocumentsHelp: string;
+        restaurantCollect: string;
     };
 };
 export type LanguageKey = keyof typeof languages;

@@ -5786,7 +5786,7 @@
   "restaurantNothingToSend": "沒有新的餐點需要送廚房。",
   "restaurantReasonRequired": "請輸入原因。",
   "restaurantInvalidTransition": "訂單目前的狀態不允許此操作。",
-  "restaurantDriverInvalid": "外送員無效或沒有外送員權限。",
+  "restaurantDriverInvalid": "外送員不是具有作業權限的「路線」作業員。",
   "restaurantCannotDispatch": "訂單 #{{number}} 無法交給外送員。",
   "restaurantCancelTicketFirst": "此訂單已收款，請先在 POS 取消其收據。",
   "restaurantCannotCharge": "訂單 #{{number}} 已收款或已取消。",
@@ -5843,13 +5843,9 @@
   "restaurantUnsent": "未送出：{{count}}",
   "restaurantShowCancelled": "顯示已取消",
   "restaurantSelectedOrders": "已選訂單：{{count}}",
-  "restaurantNoDeliveries": "你目前沒有待送的訂單。",
-  "restaurantDeliveredToday": "今日已送達",
   "restaurantNothingToSettle": "此外送員沒有待結算的訂單。",
-  "myDeliveries": "我的外送",
   "restaurantSettlement": "結算",
-  "restaurantBoardHelp": "訂單依序為已接單、製作中、已完成、外送中、已送達。廚房在其畫面標示完成，外送員在手機上標示送達。訂單可在送達前後任何時間收款。可勾選多筆外送訂單，一次交給同一位外送員。",
-  "restaurantMyDeliveriesHelp": "指派給你的訂單。客戶收到後點選「已送達」；現金於結算時交回收銀台。",
+  "restaurantBoardHelp": "每筆餐廳訂單都是一張銷售訂單（也會出現在「銷售 → 訂單」，來源為餐廳）。狀態依序為已接單、製作中、已完成、外送中、已送達。廚房在其畫面標示完成。外送時，勾選一或多筆訂單並指派給「路線」的作業員：訂單會成為該作業員當日路線的停靠點，由作業員在「路線」中標示送達。訂單可隨時收款，收款後會轉成你收銀班次中的收據。",
   "restaurantSettleHelp": "選擇外送員以查看其已送達但尚未收款的訂單。收款時會在你的收銀班次中建立收據，各自使用其付款方式。",
   "kitchenHelp": "點選餐點可劃掉，整張單完成後按「已完成」。計時會依「設定 → 餐廳」中的分鐘數變黃、變紅。所選工作站會儲存在此裝置。",
   "kitchenAllStations": "所有工作站",
@@ -5869,5 +5865,8 @@
   "restaurantKdsWarn": "黃色（分）",
   "restaurantKdsLate": "紅色（分）",
   "restaurantAutosend": "儲存時送廚房",
-  "restaurantAutosendHelp": "每次儲存訂單時，新的餐點會自動送廚房，不必再按「送廚房」。"
+  "restaurantAutosendHelp": "每次儲存訂單時，新的餐點會自動送廚房，不必再按「送廚房」。",
+  "restaurantDocuments": "餐廳訂單",
+  "restaurantDocumentsHelp": "建立餐廳訂單時使用的公司、倉庫與序列。倉庫也用於外送路線。若留空，則使用第一個啟用的公司、第一個銷售倉庫及無前綴的序列。",
+  "restaurantCollect": "應收"
 }

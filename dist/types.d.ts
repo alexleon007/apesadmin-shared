@@ -2404,6 +2404,17 @@ export type LogisticsRoutesType = {
             produnitname: string;
         }[];
         orfields: ConceptFieldsValuesType[];
+        restaurant?: {
+            number: number;
+            service: RestaurantServiceType;
+            name: string;
+            phone: string;
+            references: string;
+            paywith: number;
+            payform: string;
+            charged: boolean;
+            status: RestaurantOrderStatusType;
+        } | null;
     }[];
     finished: boolean;
 };
@@ -2762,6 +2773,7 @@ export type OrderType = {
     ordocnumber: string;
     ordocnumber2: string;
     orplatformid?: string;
+    ororigin?: string;
     idcmer: number;
     cmercode: string;
     cmername: string;
@@ -3216,7 +3228,7 @@ export type RestaurantChannelType = {
     partyname?: string;
 };
 export type RestaurantOrderLineType = {
-    idrol: number;
+    idord: number;
     idprod: number;
     name: string;
     qty: number;
@@ -3231,7 +3243,8 @@ export type RestaurantOrderLineType = {
     cancelreason: string;
 };
 export type RestaurantOrderType = {
-    idro: number;
+    idor: number;
+    folio: string;
     number: number;
     day: string;
     service: RestaurantServiceType;
@@ -3254,15 +3267,14 @@ export type RestaurantOrderType = {
     status: RestaurantOrderStatusType;
     iddriver: number;
     drivername: string;
-    idor: number;
-    folio: string;
+    charged: boolean;
+    ticket: string;
     cancelreason: string;
     createdat: string;
     sentat: string;
     readyat: string;
     onrouteat: string;
     deliveredat: string;
-    paidat: string;
     cancelledat: string;
     unsent: number;
     pendingtickets: number;
@@ -3270,7 +3282,7 @@ export type RestaurantOrderType = {
     lines?: RestaurantOrderLineType[];
 };
 export type RestaurantOrderInputType = {
-    idro?: number;
+    idor?: number;
     service: RestaurantServiceType;
     channel: string;
     idcmer?: number;
@@ -3287,7 +3299,7 @@ export type RestaurantOrderInputType = {
     saveCustomer?: boolean;
     send?: boolean;
     lines: {
-        idrol?: number;
+        idord?: number;
         idprod: number;
         qty: number;
         modifiers?: {
@@ -3321,7 +3333,7 @@ export type RestaurantDriverType = {
 };
 export type KitchenTicketType = {
     idkt: number;
-    idro: number;
+    idor: number;
     idkst: number;
     round: number;
     createdat: string;
@@ -3333,7 +3345,7 @@ export type KitchenTicketType = {
     promised: string;
     cancelled: boolean;
     lines: {
-        idrol: number;
+        idki: number;
         name: string;
         qty: number;
         modifiers: string;
@@ -3869,6 +3881,9 @@ export type SystemSettingsType = {
     pos_print_mode?: "tab" | "silent" | "none";
     restaurant_channels?: RestaurantChannelType[];
     restaurant_delivery_product?: number;
+    restaurant_company?: number;
+    restaurant_warehouse?: number;
+    restaurant_series?: string;
     restaurant_kds_warn_min?: number;
     restaurant_kds_late_min?: number;
     restaurant_autosend_kitchen?: boolean;
