@@ -3546,6 +3546,163 @@ export type RestaurantProductSettingsType = {
   groups: number[];
 };
 
+export type RestaurantServiceType = "delivery" | "takeout" | "counter";
+
+export type RestaurantOrderStatusType =
+  | "open"
+  | "kitchen"
+  | "ready"
+  | "onroute"
+  | "delivered"
+  | "cancelled";
+
+export type RestaurantChannelType = {
+  key: string;
+  name: string;
+  pricelist: number;
+  idparty: number;
+  credit: boolean;
+  partyname?: string;
+};
+
+export type RestaurantOrderLineType = {
+  idrol: number;
+  idprod: number;
+  name: string;
+  qty: number;
+  price: number;
+  total: number;
+  modifiers: LineModifierType[];
+  note: string;
+  idkst: number;
+  sent: boolean;
+  done: boolean;
+  status: number;
+  cancelreason: string;
+};
+
+export type RestaurantOrderType = {
+  idro: number;
+  number: number;
+  day: string;
+  service: RestaurantServiceType;
+  channel: string;
+  idcmer: number;
+  name: string;
+  phone: string;
+  idaddress: number;
+  address: string;
+  references: string;
+  latlong: string;
+  pricelist: number;
+  payform: string;
+  paywith: number;
+  promised: string;
+  obs: string;
+  subtotal: number;
+  taxes: number;
+  total: number;
+  status: RestaurantOrderStatusType;
+  iddriver: number;
+  drivername: string;
+  idor: number;
+  folio: string;
+  cancelreason: string;
+  createdat: string;
+  sentat: string;
+  readyat: string;
+  onrouteat: string;
+  deliveredat: string;
+  paidat: string;
+  cancelledat: string;
+  unsent: number;
+  pendingtickets: number;
+  items: number;
+  lines?: RestaurantOrderLineType[];
+};
+
+export type RestaurantOrderInputType = {
+  idro?: number;
+  service: RestaurantServiceType;
+  channel: string;
+  idcmer?: number;
+  idaddress?: number;
+  name?: string;
+  phone?: string;
+  address?: string;
+  references?: string;
+  latlong?: string;
+  payform?: string;
+  paywith?: number;
+  promised?: string;
+  obs?: string;
+  saveCustomer?: boolean;
+  send?: boolean;
+  lines: {
+    idrol?: number;
+    idprod: number;
+    qty: number;
+    modifiers?: { idmo: number }[];
+    note?: string;
+  }[];
+};
+
+export type RestaurantCustomerType = {
+  idparty: number;
+  name: string;
+  phone: string;
+  addresses: {
+    idaddress: number;
+    name: string;
+    address: string;
+    references: string;
+    latlong: string;
+  }[];
+};
+
+export type RestaurantQuoteLineType = {
+  name: string;
+  price: number;
+  total: number;
+  error: string;
+};
+
+export type RestaurantDriverType = {
+  iduser: number;
+  name: string;
+  onroute: number;
+};
+
+export type KitchenTicketType = {
+  idkt: number;
+  idro: number;
+  idkst: number;
+  round: number;
+  createdat: string;
+  number: number;
+  service: RestaurantServiceType;
+  name: string;
+  channel: string;
+  obs: string;
+  promised: string;
+  cancelled: boolean;
+  lines: {
+    idrol: number;
+    name: string;
+    qty: number;
+    modifiers: string;
+    note: string;
+    done: boolean;
+    cancelled: boolean;
+  }[];
+};
+
+export type KitchenBoardType = {
+  now: string;
+  recallable: boolean;
+  tickets: KitchenTicketType[];
+};
+
 export type PriceListType = {
   idpl: number;
   listnumber: number;
@@ -4106,6 +4263,11 @@ export type SystemSettingsType = {
   pos_blind_cash_count: boolean;
   pos_withdrawal_mode?: "self" | "validated";
   pos_print_mode?: "tab" | "silent" | "none";
+  restaurant_channels?: RestaurantChannelType[];
+  restaurant_delivery_product?: number;
+  restaurant_kds_warn_min?: number;
+  restaurant_kds_late_min?: number;
+  restaurant_autosend_kitchen?: boolean;
   pos_docnumber_capture: boolean;
   pos_self_billing: boolean;
   selfbilling_require_token?: boolean;
