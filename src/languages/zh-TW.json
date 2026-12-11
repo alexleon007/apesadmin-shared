@@ -4204,6 +4204,7 @@
   "helpAllGuides": "指南",
   "helpSeeAllGuides": "查看全部 {{count}} 份指南",
   "helpContactSupport": "聯絡客服",
+  "helpAskAura": "詢問 AURA",
   "helpResults": "搜尋結果({{count}})",
   "helpNoResults": "找不到與「{{query}}」相關的內容。",
   "helpTicketFromSearch": "以此問題建立工單",

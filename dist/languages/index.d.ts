@@ -4208,6 +4208,7 @@ export declare const languages: {
         helpAllGuides: string;
         helpSeeAllGuides: string;
         helpContactSupport: string;
+        helpAskAura: string;
         helpResults: string;
         helpNoResults: string;
         helpTicketFromSearch: string;
@@ -10125,6 +10126,7 @@ export declare const languages: {
         helpAllGuides: string;
         helpSeeAllGuides: string;
         helpContactSupport: string;
+        helpAskAura: string;
         helpResults: string;
         helpNoResults: string;
         helpTicketFromSearch: string;
@@ -16042,6 +16044,7 @@ export declare const languages: {
         helpAllGuides: string;
         helpSeeAllGuides: string;
         helpContactSupport: string;
+        helpAskAura: string;
         helpResults: string;
         helpNoResults: string;
         helpTicketFromSearch: string;

@@ -4204,6 +4204,7 @@
     "helpAllGuides": "Guides",
     "helpSeeAllGuides": "See all {{count}} guides",
     "helpContactSupport": "Contact support",
+    "helpAskAura": "Ask AURA",
     "helpResults": "Results ({{count}})",
     "helpNoResults": "We found nothing for “{{query}}”.",
     "helpTicketFromSearch": "Open a ticket with this question",
