@@ -2255,7 +2255,8 @@ export type DashboardWidgetType = {
     | "attendance"
     | "myTickets"
     | "myActivities"
-    | "myGoals";
+    | "myGoals"
+    | "businessReview";
   title: string;
   x: number;
   y: number;
@@ -7748,6 +7749,17 @@ export type BusinessReviewApesType = {
   newProducts: number;
 };
 
+export type BusinessReviewOutlookType = {
+  start: string;
+  end: string;
+  amount: number;
+  changePct: number | null;
+  method: "seasonal" | "trend";
+  basisAmount: number;
+  growthPct: number | null;
+  months: number;
+};
+
 export type BusinessReviewDataType = {
   version: number;
   period: BusinessReviewPeriodType;
@@ -7765,6 +7777,7 @@ export type BusinessReviewDataType = {
   team: BusinessReviewTeamType | null;
   habits: BusinessReviewHabitsType | null;
   apes: BusinessReviewApesType | null;
+  outlook?: BusinessReviewOutlookType | null;
 };
 
 export type BusinessReviewInsightType = {
@@ -7794,6 +7807,26 @@ export type BusinessReviewType = BusinessReviewItemType & {
   texts: BusinessReviewTextsType;
   insights: BusinessReviewInsightType[];
   model: string;
+};
+
+export type BusinessReviewAccessType = {
+  allowed: boolean;
+  consolidated: boolean;
+};
+
+export type BusinessReviewSummaryType = {
+  idbrv: number;
+  source: "stored" | "live";
+  idcmp: number;
+  cmpname: string;
+  period: BusinessReviewPeriodType;
+  startdate: string;
+  enddate: string;
+  closed: boolean;
+  data: BusinessReviewDataType | null;
+  texts: BusinessReviewTextsType;
+  insights: BusinessReviewInsightType[];
+  highlights?: string[];
 };
 
 export type TreasuryScenarioType = "conservative" | "base" | "optimistic";
