@@ -3,9 +3,11 @@ import type {
   GoalBaseType,
   GoalDirectionType,
   GoalMetricFamilyType,
+  GoalPayeeType,
   GoalPeriodType,
   GoalSplitType,
   GoalSubjectKindType,
+  GoalTierKindType,
   GoalVisibilityType,
   BotAccessType,
   BotActionType,
@@ -337,6 +339,15 @@ export const GOAL_METRIC_FAMILIES: GoalMetricFamilyType[] = [
   "activity",
   "profit",
   "manual",
+  "composite",
+];
+export const GOAL_PAYEES: GoalPayeeType[] = ["subject", "members_each", "members_split"];
+export const GOAL_TIER_KINDS: GoalTierKindType[] = [
+  "fixed",
+  "pct_actual",
+  "pct_excess",
+  "per_unit",
+  "commission",
 ];
 
 export const ROLE_CUSTOMER = "customer";
