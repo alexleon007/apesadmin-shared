@@ -6993,8 +6993,8 @@ export type TreasuryDashboardType = {
     forecast: TreasuryForecastType;
     warnings: TreasuryWarningType[];
 };
-export type GoalMetricType = "sales_amount" | "sales_count" | "avg_ticket" | "collected" | "returns_amount" | "discount_amount" | "units" | "new_customers" | "active_customers" | "activities" | "quotes_count" | "quotes_amount" | "route_visits" | "gross_profit" | "margin_pct" | "manual";
-export type GoalMetricFamilyType = "sales" | "products" | "activity" | "profit" | "manual";
+export type GoalMetricType = "sales_amount" | "sales_count" | "avg_ticket" | "collected" | "returns_amount" | "discount_amount" | "units" | "new_customers" | "active_customers" | "activities" | "quotes_count" | "quotes_amount" | "route_visits" | "gross_profit" | "margin_pct" | "manual" | "scorecard";
+export type GoalMetricFamilyType = "sales" | "products" | "activity" | "profit" | "manual" | "composite";
 export type GoalMetricKindType = "amount" | "count" | "quantity" | "percent";
 export type GoalSubjectKindType = "agent" | "team" | "company" | "warehouse" | "customer";
 export type GoalAttributionType = "participation" | "agent_field" | "captured_by" | "customer_owner";
@@ -7005,6 +7005,9 @@ export type GoalBaseType = "subtotal" | "total";
 export type GoalSplitType = "full" | "equal";
 export type GoalFilterModeType = "include" | "exclude";
 export type GoalStateType = "achieved" | "ontrack" | "atrisk" | "behind" | "exceeded";
+export type GoalPayeeType = "subject" | "members_each" | "members_split";
+export type GoalTierKindType = "fixed" | "pct_actual" | "pct_excess" | "per_unit" | "commission";
+export type GoalBonusStatusType = "preview" | "pending" | "applied" | "cancelled" | "mixed";
 export type GoalFilterFieldType = "product" | "family" | "group" | "subgroup" | "prodclas" | "customer" | "custclas" | "zone" | "company" | "warehouse" | "doctype" | "channel" | "activity" | "outcome";
 export type GoalFilterType = {
     field: GoalFilterFieldType;
@@ -7022,6 +7025,22 @@ export type GoalTargetType = {
     idsubject: number;
     periodstart: string;
     target: number;
+};
+export type GoalTierType = {
+    frompct: number;
+    kind: GoalTierKindType;
+    value: number;
+};
+export type GoalGateType = {
+    idref: number;
+    minpct: number;
+    name?: string;
+};
+export type GoalComponentType = {
+    idref: number;
+    weight: number;
+    cappct: number;
+    name?: string;
 };
 export type GoalType = {
     idgoal: number;
@@ -7045,9 +7064,16 @@ export type GoalType = {
     status: number;
     createdby?: number;
     createdat?: string;
+    idcom: number;
+    idcmp: number;
+    payee: GoalPayeeType;
+    bonusfrom: string | null;
     filters: GoalFilterType[];
     subjects: GoalSubjectType[];
     targets: GoalTargetType[];
+    tiers: GoalTierType[];
+    gates: GoalGateType[];
+    components: GoalComponentType[];
 };
 export type GoalMetricDefType = {
     key: GoalMetricType;
@@ -7062,15 +7088,25 @@ export type GoalMetricDefType = {
     direction: GoalDirectionType;
     approximate?: boolean;
     allowsEntries: boolean;
+    tierKinds: GoalTierKindType[];
 };
 export type GoalCatalogOptionType = {
     value: string;
     label: string;
 };
+export type GoalRefOptionType = {
+    idgoal: number;
+    name: string;
+    metric: GoalMetricType;
+    subject: GoalSubjectKindType;
+    period: GoalPeriodType;
+};
 export type GoalCatalogType = {
     metrics: GoalMetricDefType[];
     activities: GoalCatalogOptionType[];
     outcomes: GoalCatalogOptionType[];
+    commissions: GoalCatalogOptionType[];
+    goals: GoalRefOptionType[];
     unlinkedUsers: string[];
     permissions: {
         view: boolean;
@@ -7102,6 +7138,25 @@ export type GoalProgressType = {
     state: GoalStateType;
     rank: number;
     isMe?: boolean;
+    bonus?: GoalBonusInfoType;
+};
+export type GoalBonusPayeeType = {
+    idagent: number;
+    name: string;
+    amount: number;
+    status: GoalBonusStatusType;
+};
+export type GoalBonusInfoType = {
+    amount: number;
+    tier: GoalTierType | null;
+    next: {
+        tier: GoalTierType;
+        missing: number;
+    } | null;
+    gateOk: boolean;
+    gatesFailed: string[];
+    status: GoalBonusStatusType;
+    payees: GoalBonusPayeeType[];
 };
 export type GoalSeriesPointType = {
     day: string;
@@ -7134,6 +7189,7 @@ export type GoalTotalsType = {
     ontrack: number;
     atrisk: number;
     behind: number;
+    bonus: number;
 };
 export type GoalBoardType = {
     goal: GoalType;
@@ -7151,11 +7207,11 @@ export type GoalBoardType = {
         capture: boolean;
     };
 };
-export type GoalListItemType = Omit<GoalType, "filters" | "targets"> & {
+export type GoalListItemType = Omit<GoalType, "filters" | "targets" | "tiers" | "gates" | "components"> & {
     current: GoalPeriodInfoType;
     totals: GoalTotalsType;
 };
-export type GoalDocumentKindType = "sale" | "credit" | "quote" | "payment" | "activity" | "stop" | "entry";
+export type GoalDocumentKindType = "sale" | "credit" | "quote" | "payment" | "activity" | "stop" | "entry" | "component";
 export type GoalDocumentType = {
     kind: GoalDocumentKindType;
     id: number;

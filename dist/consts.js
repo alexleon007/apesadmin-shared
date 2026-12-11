@@ -253,6 +253,15 @@ export const GOAL_METRIC_FAMILIES = [
     "activity",
     "profit",
     "manual",
+    "composite",
+];
+export const GOAL_PAYEES = ["subject", "members_each", "members_split"];
+export const GOAL_TIER_KINDS = [
+    "fixed",
+    "pct_actual",
+    "pct_excess",
+    "per_unit",
+    "commission",
 ];
 export const ROLE_CUSTOMER = "customer";
 export const ROLE_SUPPLIER = "supplier";

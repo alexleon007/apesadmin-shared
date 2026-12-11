@@ -1,4 +1,4 @@
-import type { GoalAttributionType, GoalBaseType, GoalDirectionType, GoalMetricFamilyType, GoalPeriodType, GoalSplitType, GoalSubjectKindType, GoalVisibilityType, BotAccessType, BotActionType, BotConfigType, BotConflictKindType, BotConflictSeverityType, BotContactTrustType, BotDocumentType, BotKnowledgeSourceType, BotModeType, BotPurposeType, BotStepType, BotStockModeType, ChannelScheduledStatusType, ClasifTypeKey, MailSupplierMetaType, RecurrenceErrorCode, WappLegacyPartyFieldType } from "./types";
+import type { GoalAttributionType, GoalBaseType, GoalDirectionType, GoalMetricFamilyType, GoalPayeeType, GoalPeriodType, GoalSplitType, GoalSubjectKindType, GoalTierKindType, GoalVisibilityType, BotAccessType, BotActionType, BotConfigType, BotConflictKindType, BotConflictSeverityType, BotContactTrustType, BotDocumentType, BotKnowledgeSourceType, BotModeType, BotPurposeType, BotStepType, BotStockModeType, ChannelScheduledStatusType, ClasifTypeKey, MailSupplierMetaType, RecurrenceErrorCode, WappLegacyPartyFieldType } from "./types";
 export declare const MODE_CREATE = "create";
 export declare const MODE_NEW = "new";
 export declare const MODE_EDIT = "edit";
@@ -159,6 +159,8 @@ export declare const GOAL_SPLITS: GoalSplitType[];
 export declare const GOAL_BASES: GoalBaseType[];
 export declare const GOAL_DIRECTIONS: GoalDirectionType[];
 export declare const GOAL_METRIC_FAMILIES: GoalMetricFamilyType[];
+export declare const GOAL_PAYEES: GoalPayeeType[];
+export declare const GOAL_TIER_KINDS: GoalTierKindType[];
 export declare const ROLE_CUSTOMER = "customer";
 export declare const ROLE_SUPPLIER = "supplier";
 export declare const ROLE_RH = "rh";
