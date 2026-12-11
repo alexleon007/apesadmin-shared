@@ -3075,7 +3075,12 @@ export type OrderMovementType = {
   ormovtotal: number;
   ormovtotalpayment: number;
   ormovstatus: number;
+  ormovstatusname?: string;
   ormovobs: string;
+  ormovcreatedat?: string;
+  ormovuser?: string;
+  ormovidcfdi?: number;
+  ormovxmlurl?: string;
 };
 
 export type OrderFiscalStatus =
@@ -3335,6 +3340,7 @@ export type PaymentType = {
   paynumber: string;
   payreference: string;
   paydate: string;
+  createdat?: string;
   payform: string;
   paycurrency: string;
   payexchangerate: number;
