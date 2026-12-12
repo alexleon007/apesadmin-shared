@@ -2119,6 +2119,90 @@ export type CompanyType = {
   cmpfielkeyurl?: string;
   cmphasfielpass?: number;
   cmpdefaultcurrency: string;
+  cmpsatdownload?: number;
+  cmpsatdownloadfrom?: string;
+};
+
+export type SatDirectionType = "received" | "issued";
+
+export type SatRequestType = {
+  idsatd: number;
+  idcmp: number;
+  cmpname: string;
+  direction: SatDirectionType;
+  from: string;
+  to: string;
+  state: string;
+  message: string;
+  cfdicount: number;
+  imported: number;
+  automatic: boolean;
+  createdat: string;
+  checkedat: string;
+};
+
+export type SatCompanyStatusType = {
+  idcmp: number;
+  cmpname: string;
+  cmprfc: string;
+  enabled: boolean;
+  fromdate: string;
+  syncedto: string;
+  fielproblem: string;
+  fielrfc: string;
+  fielexpires: string;
+  lastreceived: SatRequestType | null;
+  lastissued: SatRequestType | null;
+  newreceived: number;
+  notinerp: number;
+  cancelled: number;
+};
+
+export type SatCfdiType = {
+  idscf: number;
+  idcmp: number;
+  cmpname: string;
+  direction: SatDirectionType;
+  uuid: string;
+  cfditype: string;
+  serie: string;
+  folio: string;
+  issuerrfc: string;
+  issuername: string;
+  receiverrfc: string;
+  receivername: string;
+  idparty: number;
+  partycode: string;
+  partyname: string;
+  cfdidate: string;
+  currency: string;
+  subtotal: number;
+  taxes: number;
+  ret: number;
+  total: number;
+  paymethod: string;
+  payform: string;
+  satstatus: string;
+  cancelledat: string;
+  state: string;
+  idpo: number;
+  podocnumber: string;
+  potype: number;
+  idcfdi: number;
+  cfdidoctype: string;
+  cfdiiddoc: number;
+  erpcancelstatus: string;
+  possibledup: boolean;
+};
+
+export type SatCfdiCandidateType = {
+  idpo: number;
+  podocnumber: string;
+  potype: number;
+  podocdate: string;
+  pototal: number;
+  pocurrency: string;
+  suppname: string;
 };
 
 export type CompanyTaxType = {
