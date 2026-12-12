@@ -2692,6 +2692,7 @@
   "taxRecalcKeepTotal": "保留總計",
   "taxRecalcKeepSubtotal": "保留小計",
   "taxRecalcHintSubtotal": "保留每一項的小計：稅額和總計會改變。空白 = 不適用此稅；0 = 零稅率。",
+  "poExchangeRateRequired": "請輸入 {{currency}} 兌 MXN 的匯率。",
   "poFromOrderWrongType": "此類單據不會產生採購單。請檢查採購設定。",
   "pointOfSale": "銷售點",
   "pointsAndHeat": "點位與熱力圖",

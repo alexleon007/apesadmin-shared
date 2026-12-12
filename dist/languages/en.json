@@ -2692,6 +2692,7 @@
     "taxRecalcKeepTotal": "Keep total",
     "taxRecalcKeepSubtotal": "Keep subtotal",
     "taxRecalcHintSubtotal": "Each line keeps its subtotal: taxes and total change. Empty = the tax does not apply; 0 = zero rate.",
+    "poExchangeRateRequired": "Enter the {{currency}} to MXN exchange rate.",
     "poFromOrderWrongType": "This document type does not generate purchase orders. Check the Purchases settings.",
     "pointOfSale": "Point of Sale",
     "pointsAndHeat": "Points and heat",

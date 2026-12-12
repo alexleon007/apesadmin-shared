@@ -2696,6 +2696,7 @@ export declare const languages: {
         taxRecalcKeepTotal: string;
         taxRecalcKeepSubtotal: string;
         taxRecalcHintSubtotal: string;
+        poExchangeRateRequired: string;
         poFromOrderWrongType: string;
         pointOfSale: string;
         pointsAndHeat: string;
@@ -8701,6 +8702,7 @@ export declare const languages: {
         taxRecalcKeepTotal: string;
         taxRecalcKeepSubtotal: string;
         taxRecalcHintSubtotal: string;
+        poExchangeRateRequired: string;
         poFromOrderWrongType: string;
         pointOfSale: string;
         pointsAndHeat: string;
@@ -14706,6 +14708,7 @@ export declare const languages: {
         taxRecalcKeepTotal: string;
         taxRecalcKeepSubtotal: string;
         taxRecalcHintSubtotal: string;
+        poExchangeRateRequired: string;
         poFromOrderWrongType: string;
         pointOfSale: string;
         pointsAndHeat: string;

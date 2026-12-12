@@ -2692,6 +2692,7 @@
   "taxRecalcKeepTotal": "Conservar total",
   "taxRecalcKeepSubtotal": "Conservar subtotal",
   "taxRecalcHintSubtotal": "Se conserva el subtotal de cada partida: cambian los impuestos y el total. Vacío = el impuesto no aplica; 0 = tasa cero.",
+  "poExchangeRateRequired": "Captura el tipo de cambio de {{currency}} a MXN.",
   "poFromOrderWrongType": "Este tipo de documento no genera órdenes de compra. Revisa la configuración de Compras.",
   "pointOfSale": "Punto Venta",
   "pointsAndHeat": "Puntos y calor",
