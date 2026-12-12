@@ -138,6 +138,7 @@ export declare const languages: {
         apesAdmin: string;
         apesAdminCustomers: string;
         apesAdminErp: string;
+        applicationDate: string;
         appliedAmount: string;
         appliesTo: string;
         apply: string;
@@ -2583,6 +2584,7 @@ export declare const languages: {
         paymentApplied: string;
         paymentCancelled: string;
         paymentCancelledDesc: string;
+        paymentComplement: string;
         paymentComplementStampError: string;
         paymentControl: string;
         paymentDate: string;
@@ -6128,6 +6130,7 @@ export declare const languages: {
         apesAdmin: string;
         apesAdminCustomers: string;
         apesAdminErp: string;
+        applicationDate: string;
         appliedAmount: string;
         appliesTo: string;
         apply: string;
@@ -8573,6 +8576,7 @@ export declare const languages: {
         paymentApplied: string;
         paymentCancelled: string;
         paymentCancelledDesc: string;
+        paymentComplement: string;
         paymentComplementStampError: string;
         paymentControl: string;
         paymentDate: string;
@@ -12118,6 +12122,7 @@ export declare const languages: {
         apesAdmin: string;
         apesAdminCustomers: string;
         apesAdminErp: string;
+        applicationDate: string;
         appliedAmount: string;
         appliesTo: string;
         apply: string;
@@ -14563,6 +14568,7 @@ export declare const languages: {
         paymentApplied: string;
         paymentCancelled: string;
         paymentCancelledDesc: string;
+        paymentComplement: string;
         paymentComplementStampError: string;
         paymentControl: string;
         paymentDate: string;

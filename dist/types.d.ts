@@ -2762,7 +2762,12 @@ export type OrderMovementType = {
     ormovtotal: number;
     ormovtotalpayment: number;
     ormovstatus: number;
+    ormovstatusname?: string;
     ormovobs: string;
+    ormovcreatedat?: string;
+    ormovuser?: string;
+    ormovidcfdi?: number;
+    ormovxmlurl?: string;
 };
 export type OrderFiscalStatus = "na" | "unbilled" | "stamped" | "billedin" | "cancelled" | "cancelpending" | "cancelrejected" | "cancelactive";
 export type OrderType = {
@@ -2999,6 +3004,7 @@ export type PaymentType = {
     paynumber: string;
     payreference: string;
     paydate: string;
+    createdat?: string;
     payform: string;
     paycurrency: string;
     payexchangerate: number;
