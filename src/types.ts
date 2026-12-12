@@ -4000,6 +4000,8 @@ export type PODetailType = {
   taxes: TaxType[];
   quantity: number;
   qtyrecived?: number;
+  qtyinvoiced?: number;
+  factor?: number;
   price: number;
   subtotal: number;
   discount?: number;
@@ -4052,6 +4054,7 @@ export type POType = {
   poaccount?: number;
   poaccountdest?: number;
   pocredit?: number;
+  poinvoiced?: boolean;
   podetail: PODetailType[];
   pofunnel: number;
   pofields: ConceptFieldsValuesType[];
@@ -4343,6 +4346,7 @@ export type SystemSettingsType = {
   f_po_field_show_deliverin: boolean;
   f_po_field_show_date: boolean;
   f_po_field_show_project: boolean;
+  f_po_field_hide_cost?: boolean;
   f_cmer_field_show_pricelist: boolean;
   f_cmer_field_value_pricelist: number;
   f_cmer_field_show_type: boolean;
