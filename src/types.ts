@@ -4024,6 +4024,7 @@ export type POType = {
   postatus: number;
   postatusname: string;
   podate: string;
+  pocreatedat?: string;
   podocdate: string;
   poduedate: string;
   podeliverydate?: string;
