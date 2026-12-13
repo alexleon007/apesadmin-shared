@@ -5369,6 +5369,10 @@ export declare const languages: {
         vetaSkpColorsHint: string;
         vetaSkpThickness: string;
         vetaSkpNoColor: string;
+        vetaSkpNotFinish: string;
+        vetaSkpNoFinishOptions: string;
+        vetaSkpAddColor: string;
+        vetaSkpColorName: string;
         vetaSkpParts: string;
         vetaSkpInclude: string;
         vetaSkpHardware: string;
@@ -11454,6 +11458,10 @@ export declare const languages: {
         vetaSkpColorsHint: string;
         vetaSkpThickness: string;
         vetaSkpNoColor: string;
+        vetaSkpNotFinish: string;
+        vetaSkpNoFinishOptions: string;
+        vetaSkpAddColor: string;
+        vetaSkpColorName: string;
         vetaSkpParts: string;
         vetaSkpInclude: string;
         vetaSkpHardware: string;
@@ -17539,6 +17547,10 @@ export declare const languages: {
         vetaSkpColorsHint: string;
         vetaSkpThickness: string;
         vetaSkpNoColor: string;
+        vetaSkpNotFinish: string;
+        vetaSkpNoFinishOptions: string;
+        vetaSkpAddColor: string;
+        vetaSkpColorName: string;
         vetaSkpParts: string;
         vetaSkpInclude: string;
         vetaSkpHardware: string;

@@ -4863,8 +4863,10 @@ export type VetaModuleParamType = {
     title: string;
     min: number | null;
     max: number | null;
-    /** Valores de la lista que puede elegir el carpintero (vacío = todos). */
+    /** Valores de la lista (o colores, en los acabados) que puede elegir el carpintero (vacío = todos). */
     allowed: string[];
+    /** Solo texto: espesores (mm) de las piezas que pinta; con ellos es un acabado. */
+    thicknesses?: number[];
 };
 /** Pieza del módulo (por su ruta) y cómo entra al despiece. */
 export type VetaModulePartConfigType = {
