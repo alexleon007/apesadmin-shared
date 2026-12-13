@@ -5368,7 +5368,7 @@
   "vetaSkpParts": "零件",
   "vetaSkpInclude": "納入",
   "vetaSkpHardware": "五金",
-  "vetaSkpHardwareHint": "每項五金以你選擇的產品計價，乘以係數；未選產品則不計價。",
+  "vetaSkpHardwareHint": "每項五金以你選擇的產品計價，乘以係數；若產品按公尺販售（如型材），則按其長度計價；未選產品則不計價。",
   "vetaSkpNoCharge": "不計價",
   "vetaSkpWarnings": "無法計算的公式（已使用 SketchUp 的數值）：{{count}}",
   "vetaSkpDims": "預設尺寸：{{width}} × {{height}} × {{depth}} mm（寬 × 高 × 深）",

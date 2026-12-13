@@ -5368,7 +5368,7 @@
   "vetaSkpParts": "Pieces",
   "vetaSkpInclude": "Include",
   "vetaSkpHardware": "Hardware",
-  "vetaSkpHardwareHint": "Each hardware item is charged with the product you choose, times the factor. Without a product it isn't charged.",
+  "vetaSkpHardwareHint": "Each hardware item is charged with the product you choose, times the factor. If the product is sold by the meter (like profiles), its length is charged. Without a product it isn't charged.",
   "vetaSkpNoCharge": "Not charged",
   "vetaSkpWarnings": "Formulas that couldn't be calculated (used the SketchUp value): {{count}}",
   "vetaSkpDims": "Default size: {{width}} × {{height}} × {{depth}} mm (width × height × depth)",

@@ -5368,7 +5368,7 @@
   "vetaSkpParts": "Piezas",
   "vetaSkpInclude": "Incluir",
   "vetaSkpHardware": "Herrajes",
-  "vetaSkpHardwareHint": "Cada herraje se cobra con el producto que elijas, multiplicado por el factor. Sin producto no se cobra.",
+  "vetaSkpHardwareHint": "Cada herraje se cobra con el producto que elijas, multiplicado por el factor. Si el producto se vende por metro (como los perfiles), se cobra su largo. Sin producto no se cobra.",
   "vetaSkpNoCharge": "No se cobra",
   "vetaSkpWarnings": "Fórmulas que no se pudieron calcular (usaron el valor de SketchUp): {{count}}",
   "vetaSkpDims": "Medida por omisión: {{width}} × {{height}} × {{depth}} mm (ancho × alto × fondo)",
