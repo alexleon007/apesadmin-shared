@@ -35,6 +35,7 @@ export declare const vetaLanguages: {
         landingNav: string;
         landingNavHow: string;
         landingNavServices: string;
+        landingNavBrands: string;
         goToWorkshop: string;
         signIn: string;
         createAccount: string;
@@ -70,6 +71,11 @@ export declare const vetaLanguages: {
         serviceEdgesText: string;
         serviceFurnitureTitle: string;
         serviceFurnitureText: string;
+        brandsKicker: string;
+        brandsTitle: string;
+        brandsLead: string;
+        brandColors_one: string;
+        brandColors_other: string;
         ctaTitle: string;
         ctaText: string;
         poweredBy: string;
@@ -416,6 +422,7 @@ export declare const vetaLanguages: {
         landingNav: string;
         landingNavHow: string;
         landingNavServices: string;
+        landingNavBrands: string;
         goToWorkshop: string;
         signIn: string;
         createAccount: string;
@@ -451,6 +458,11 @@ export declare const vetaLanguages: {
         serviceEdgesText: string;
         serviceFurnitureTitle: string;
         serviceFurnitureText: string;
+        brandsKicker: string;
+        brandsTitle: string;
+        brandsLead: string;
+        brandColors_one: string;
+        brandColors_other: string;
         ctaTitle: string;
         ctaText: string;
         poweredBy: string;

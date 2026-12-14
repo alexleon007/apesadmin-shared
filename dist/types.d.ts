@@ -1193,6 +1193,8 @@ export type ClasificationsType = {
     level: number;
     color: string;
     status: number;
+    /** Liga firmada temporal a la imagen (logo de las marcas de Veta); null = sin imagen. */
+    image?: string | null;
 };
 export type ClasifTypeKey = (typeof CLASIF_TYPES)[number];
 export type AttendanceStatusType = "idle" | "working" | "onBreak";
@@ -4638,6 +4640,16 @@ export type VetaMaterialType = {
     price: number;
     edge: VetaEdgeType | null;
     /** Ligas firmadas temporales a las fotos del tablero (portada primero): color y veta. */
+    images: string[];
+};
+/** Marca de tableros para el inicio de Veta (público, sin sesión). */
+export type VetaBrandType = {
+    name: string;
+    /** Liga firmada temporal al logo; null = sin logo. */
+    logo: string | null;
+    /** Tableros (colores y grosores) de la marca. */
+    colors: number;
+    /** Portadas de algunos tableros de la marca. */
     images: string[];
 };
 export type VetaConfigType = {
