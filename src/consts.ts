@@ -83,6 +83,10 @@ export const ORDER_ENTITY_MODE_NONE = "none";
 export const ORDER_ENTITY_MODE_DOCUMENT = "document";
 export const ORDER_ENTITY_MODE_LINE = "line";
 
+// orders_cancel_mode / po_cancel_mode: qué pasa con pagos y notas de crédito al cancelar.
+export const CANCEL_MODE_BLOCK = "block";
+export const CANCEL_MODE_CASCADE = "cascade";
+
 export const OS_ANDROID = "android";
 export const OS_IOS = "ios";
 

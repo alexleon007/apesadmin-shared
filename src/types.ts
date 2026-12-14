@@ -4356,6 +4356,9 @@ export type SystemSettingsType = {
   orders_pricelist_mode: string;
   /** none | document | line (ORDER_ENTITY_MODE_*). Falta = none. */
   orders_entity_mode?: string;
+  /** block | cascade (CANCEL_MODE_*). Falta = block. */
+  orders_cancel_mode?: string;
+  po_cancel_mode?: string;
   price_list_by_line: boolean;
   reserve_inventory_on_order: boolean;
   allow_orders_without_stock: boolean;
