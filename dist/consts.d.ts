@@ -130,7 +130,7 @@ export declare const MAILFOLDER_ARCHIVE = "ARCHIVE";
 export declare const CONCEPT_MAIN = "main";
 export declare const CONCEPT_FORM = "form";
 export declare const CONCEPT_PRODUCTS = "product";
-export declare const CLASIF_TYPES: readonly ["party", "product", "warehouse", "purchase", "vetamodule"];
+export declare const CLASIF_TYPES: readonly ["party", "product", "warehouse", "purchase", "vetamodule", "vetabrand"];
 export declare const CLASIF_TYPE_LABEL_KEYS: Record<ClasifTypeKey, string>;
 export declare const isClasifType: (type: string) => type is ClasifTypeKey;
 export declare const VIEW_BOARD = "board";

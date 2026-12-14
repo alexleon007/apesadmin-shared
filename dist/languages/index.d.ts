@@ -4818,6 +4818,9 @@ export declare const languages: {
         vetaModuleCategory: string;
         vetaModuleCategoryHint: string;
         vetaModulesClasif: string;
+        vetaBrand: string;
+        vetaBrandHint: string;
+        vetaBrandsClasif: string;
         vetaModuleFormulaHint: string;
         vetaModulePiece: string;
         vetaModuleBoard: string;
@@ -11077,6 +11080,9 @@ export declare const languages: {
         vetaModuleCategory: string;
         vetaModuleCategoryHint: string;
         vetaModulesClasif: string;
+        vetaBrand: string;
+        vetaBrandHint: string;
+        vetaBrandsClasif: string;
         vetaModuleFormulaHint: string;
         vetaModulePiece: string;
         vetaModuleBoard: string;
@@ -17336,6 +17342,9 @@ export declare const languages: {
         vetaModuleCategory: string;
         vetaModuleCategoryHint: string;
         vetaModulesClasif: string;
+        vetaBrand: string;
+        vetaBrandHint: string;
+        vetaBrandsClasif: string;
         vetaModuleFormulaHint: string;
         vetaModulePiece: string;
         vetaModuleBoard: string;

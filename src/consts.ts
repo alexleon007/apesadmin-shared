@@ -270,6 +270,7 @@ export const CLASIF_TYPES = [
   "warehouse",
   "purchase",
   "vetamodule",
+  "vetabrand",
 ] as const;
 
 export const CLASIF_TYPE_LABEL_KEYS: Record<ClasifTypeKey, string> = {
@@ -278,6 +279,7 @@ export const CLASIF_TYPE_LABEL_KEYS: Record<ClasifTypeKey, string> = {
   warehouse: "warehouses",
   purchase: "purchasesAndExpenses",
   vetamodule: "vetaModulesClasif",
+  vetabrand: "vetaBrandsClasif",
 };
 
 export const isClasifType = (type: string): type is ClasifTypeKey =>

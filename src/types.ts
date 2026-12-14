@@ -5041,6 +5041,8 @@ export type ProductEcommerceConfigType = {
   veta: boolean;
   /** Cubrecanto del tablero en Veta (idprod, 0 = sin cubrecanto). */
   vetaedge: number;
+  /** Marca del tablero en Veta: clasificación type_clas = 'vetabrand' por nombre; "" = sin marca. */
+  vetabrand: string;
   /** Se ofrece como módulo (mueble) en Veta, con su receta de piezas. Excluye a `veta`. */
   vetamodule: boolean;
   /** Cubrecanto del catálogo de Veta: se elige por lado y se vende por metro. Excluye a los otros dos. */
@@ -5123,6 +5125,8 @@ export type VetaMaterialType = {
   id: number;
   code: string;
   name: string;
+  /** Marca (clasificación de Veta); "" = sin marca. */
+  brand: string;
   length: number;
   width: number;
   thickness: number;

@@ -196,6 +196,7 @@ export const CLASIF_TYPES = [
     "warehouse",
     "purchase",
     "vetamodule",
+    "vetabrand",
 ];
 export const CLASIF_TYPE_LABEL_KEYS = {
     party: "contacts",
@@ -203,6 +204,7 @@ export const CLASIF_TYPE_LABEL_KEYS = {
     warehouse: "warehouses",
     purchase: "purchasesAndExpenses",
     vetamodule: "vetaModulesClasif",
+    vetabrand: "vetaBrandsClasif",
 };
 export const isClasifType = (type) => CLASIF_TYPES.includes(type);
 export const VIEW_BOARD = "board";
