@@ -4411,6 +4411,8 @@
   "helpTicketSent": "Ticket sent. You can follow it in My tickets.",
   "helpNoTickets": "You haven't opened any tickets yet.",
   "helpCancelTicket": "Cancel ticket",
+  "helpResolveTicket": "Mark as resolved",
+  "helpTicketClosed": "This ticket is closed. If the problem comes back, open a new ticket.",
   "helpYou": "You",
   "helpSupportTeam": "Apes support",
   "helpConversation": "Conversation",

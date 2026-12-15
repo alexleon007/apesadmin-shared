@@ -4411,6 +4411,8 @@
   "helpTicketSent": "工單已送出,您可在「我的工單」中追蹤。",
   "helpNoTickets": "您尚未建立任何工單。",
   "helpCancelTicket": "取消工單",
+  "helpResolveTicket": "標記為已解決",
+  "helpTicketClosed": "此工單已關閉。如果問題再次出現,請建立新的工單。",
   "helpYou": "您",
   "helpSupportTeam": "Apes 客服",
   "helpConversation": "對話",

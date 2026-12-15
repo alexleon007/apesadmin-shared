@@ -4411,6 +4411,8 @@
   "helpTicketSent": "Ticket enviado. Lo puedes seguir en Mis tickets.",
   "helpNoTickets": "Aún no has levantado tickets.",
   "helpCancelTicket": "Cancelar ticket",
+  "helpResolveTicket": "Marcar como resuelto",
+  "helpTicketClosed": "Este ticket está cerrado. Si el problema regresa, levanta un ticket nuevo.",
   "helpYou": "Tú",
   "helpSupportTeam": "Soporte de Apes",
   "helpConversation": "Conversación",
