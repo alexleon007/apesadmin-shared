@@ -4295,6 +4295,7 @@ export declare const languages: {
         workflowReportForbidden: string;
         workflowRunHistory: string;
         workflowRunNoSteps: string;
+        workflowIteration: string;
         workflows: string;
         workflowsManagement: string;
         working: string;
@@ -10563,6 +10564,7 @@ export declare const languages: {
         workflowReportForbidden: string;
         workflowRunHistory: string;
         workflowRunNoSteps: string;
+        workflowIteration: string;
         workflows: string;
         workflowsManagement: string;
         working: string;
@@ -16831,6 +16833,7 @@ export declare const languages: {
         workflowReportForbidden: string;
         workflowRunHistory: string;
         workflowRunNoSteps: string;
+        workflowIteration: string;
         workflows: string;
         workflowsManagement: string;
         working: string;

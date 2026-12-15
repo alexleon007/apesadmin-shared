@@ -4291,6 +4291,7 @@
     "workflowReportForbidden": "You don't have permission to send that report",
     "workflowRunHistory": "Run history",
     "workflowRunNoSteps": "This run has no per-node detail",
+    "workflowIteration": "Iteration {{n}}",
     "workflows": "Workflows",
     "workflowsManagement": "Workflow management",
     "working": "Working",
