@@ -5158,6 +5158,8 @@ export declare const languages: {
         vetaCutSheetRange: string;
         vetaCutSheetRepeat: string;
         vetaCutSheetUsage: string;
+        vetaCutSheetCuts_one: string;
+        vetaCutSheetCuts_other: string;
         withdrawals: string;
         cashWithdrawal: string;
         cashWithdrawals: string;
@@ -5327,6 +5329,7 @@ export declare const languages: {
         vetaPaymentRequired: string;
         vetaBandingHint: string;
         vetaMiterProduct: string;
+        vetaCutProduct: string;
         vetaEdgeCsv: string;
         vetaMiterCsv: string;
         billingStatus: string;
@@ -11423,6 +11426,8 @@ export declare const languages: {
         vetaCutSheetRange: string;
         vetaCutSheetRepeat: string;
         vetaCutSheetUsage: string;
+        vetaCutSheetCuts_one: string;
+        vetaCutSheetCuts_other: string;
         withdrawals: string;
         cashWithdrawal: string;
         cashWithdrawals: string;
@@ -11592,6 +11597,7 @@ export declare const languages: {
         vetaPaymentRequired: string;
         vetaBandingHint: string;
         vetaMiterProduct: string;
+        vetaCutProduct: string;
         vetaEdgeCsv: string;
         vetaMiterCsv: string;
         billingStatus: string;
@@ -17688,6 +17694,8 @@ export declare const languages: {
         vetaCutSheetRange: string;
         vetaCutSheetRepeat: string;
         vetaCutSheetUsage: string;
+        vetaCutSheetCuts_one: string;
+        vetaCutSheetCuts_other: string;
         withdrawals: string;
         cashWithdrawal: string;
         cashWithdrawals: string;
@@ -17857,6 +17865,7 @@ export declare const languages: {
         vetaPaymentRequired: string;
         vetaBandingHint: string;
         vetaMiterProduct: string;
+        vetaCutProduct: string;
         vetaEdgeCsv: string;
         vetaMiterCsv: string;
         billingStatus: string;

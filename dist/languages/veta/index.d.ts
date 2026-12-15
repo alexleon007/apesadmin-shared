@@ -323,6 +323,8 @@ export declare const vetaLanguages: {
         planSheetRange: string;
         planSheetRepeat: string;
         planSheetUsage: string;
+        planCuts_one: string;
+        planCuts_other: string;
         planOpenSheet: string;
         planPrevious: string;
         planNext: string;
@@ -378,6 +380,10 @@ export declare const vetaLanguages: {
         summarySheetsLine_one: string;
         summarySheetsLine_other: string;
         summaryMiterLine: string;
+        summaryCutLine_one: string;
+        summaryCutLine_other: string;
+        summaryCutPending: string;
+        summaryCutPendingValue: string;
         summaryRollLine: string;
         sendOrderFixExtras: string;
         payAndSend: string;
@@ -710,6 +716,8 @@ export declare const vetaLanguages: {
         planSheetRange: string;
         planSheetRepeat: string;
         planSheetUsage: string;
+        planCuts_one: string;
+        planCuts_other: string;
         planOpenSheet: string;
         planPrevious: string;
         planNext: string;
@@ -765,6 +773,10 @@ export declare const vetaLanguages: {
         summarySheetsLine_one: string;
         summarySheetsLine_other: string;
         summaryMiterLine: string;
+        summaryCutLine_one: string;
+        summaryCutLine_other: string;
+        summaryCutPending: string;
+        summaryCutPendingValue: string;
         summaryRollLine: string;
         sendOrderFixExtras: string;
         payAndSend: string;

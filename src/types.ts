@@ -5162,6 +5162,8 @@ export type VetaConfigType = {
   cutting: VetaCutSettingsType;
   /** Servicio de enchapado a 45° por metro; null = la maderería no lo ofrece. */
   miter: VetaPricedItemType | null;
+  /** Servicio de corte por pasada (cortes del plan); null = la maderería no lo cobra. */
+  cut?: VetaPricedItemType | null;
 };
 
 /** Ajustes de corte de la maderería (conexión Veta). Medidas en mm. */
@@ -5193,6 +5195,11 @@ export type VetaCutSheetType = {
   count: number;
   /** Área de piezas ÷ área de la hoja (0–1). */
   usage: number;
+  /**
+   * Pasadas de corte de una hoja, sin refilado: seccionadora = cortes de lado a
+   * lado; CNC = tramos rectos. Planes anteriores no lo traen.
+   */
+  cuts?: number;
   placements: VetaCutPlacementType[];
   remainders: VetaCutRectType[];
 };
@@ -5203,6 +5210,8 @@ export type VetaCutMaterialPlanType = {
   width: number;
   boards: number;
   usage: number;
+  /** Pasadas de corte de todas las hojas del material. */
+  cuts?: number;
   sheets: VetaCutSheetType[];
 };
 
@@ -7052,6 +7061,7 @@ export type PanelCutStockPlanType = {
   width: number;
   boards: number;
   usage: number;
+  cuts?: number;
   sheets: VetaCutSheetType[];
 };
 
