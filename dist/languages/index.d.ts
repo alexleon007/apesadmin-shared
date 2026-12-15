@@ -1599,6 +1599,7 @@ export declare const languages: {
         foldersTitle: string;
         folio: string;
         externalFolio: string;
+        platformOrders: string;
         folioCapture: string;
         folioTracking: string;
         followup: string;
@@ -8028,6 +8029,7 @@ export declare const languages: {
         foldersTitle: string;
         folio: string;
         externalFolio: string;
+        platformOrders: string;
         folioCapture: string;
         folioTracking: string;
         followup: string;
@@ -14457,6 +14459,7 @@ export declare const languages: {
         foldersTitle: string;
         folio: string;
         externalFolio: string;
+        platformOrders: string;
         folioCapture: string;
         folioTracking: string;
         followup: string;

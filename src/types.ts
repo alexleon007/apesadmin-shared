@@ -3187,6 +3187,7 @@ export type OrderType = {
   ordocnumber: string;
   ordocnumber2: string;
   orplatformid?: string;
+  orplatformrefs?: string;
   ororigin?: string;
   idcmer: number;
   cmercode: string;
