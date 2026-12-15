@@ -30,22 +30,26 @@ apesadmin-shared/src/languages/  — traducciones JSON
 
 > Si el tipo ya existía con otro nombre en algún repo consumidor, hay que renombrarlo en ese repo también.
 
-### 2. Compilar
+### 2. Revisar que compile
 
 ```bash
 cd apesadmin-shared
 npm run build
 ```
 
+Opcional: el `dist/` que genera es solo para tu máquina (está en `.gitignore`).
+
 ### 3. Commit y push
 
 ```bash
-git add src/ dist/
+git add src/
 git commit -m "feat: descripcion del cambio"
 git push
 ```
 
-> El `dist/` debe commitearse — es lo que npm descarga al instalar desde GitHub.
+> `dist/` ya no se commitea. Al instalar desde GitHub, npm clona el commit, corre el script `prepare` (`tsc`) y empaca el `dist/` recién compilado. Si `src` no compila, la instalación falla con el error de TypeScript.
+>
+> Requisito: nunca instalar shared con `--ignore-scripts` (sin `prepare` el paquete llega sin `dist/`). Los consumidores declaran `"allowScripts": { "github:alexleon007/apesadmin-shared": true }` en su `package.json` para que npm siga corriendo `prepare` cuando bloquee scripts por omisión.
 
 ### 4. Actualizar la dependencia en los repos consumidores
 
