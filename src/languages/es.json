@@ -4291,6 +4291,7 @@
   "workflowReportForbidden": "No tienes permiso para enviar ese reporte",
   "workflowRunHistory": "Historial de ejecuciones",
   "workflowRunNoSteps": "Esta corrida no guardó detalle por nodo",
+  "workflowIteration": "Vuelta {{n}}",
   "workflows": "Workflows",
   "workflowsManagement": "Gestión de Workflows",
   "working": "En jornada",

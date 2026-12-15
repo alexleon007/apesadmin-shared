@@ -4291,6 +4291,7 @@
   "workflowReportForbidden": "您沒有權限寄送此報表",
   "workflowRunHistory": "執行紀錄",
   "workflowRunNoSteps": "此次執行沒有節點明細",
+  "workflowIteration": "第 {{n}} 輪",
   "workflows": "工作流程",
   "workflowsManagement": "工作流程管理",
   "working": "工作中",

@@ -4686,8 +4686,11 @@ export type WorkflowRunStepType = {
   action: string;
   label: string;
   status: "ok" | "error" | "skipped" | "waiting";
-  /** Rama que tomó un nodo de condición: ok = Sí, error = No. */
+  /** Rama que tomó el nodo: ok/error o una rama con nombre (each, done, case1...). */
   branch?: string;
+  branchLabel?: string;
+  /** Vuelta de un "Para cada" en la que corrió el paso. */
+  iteration?: number;
   ms?: number;
   error?: string;
   output?: string;
