@@ -5174,7 +5174,7 @@ export type VetaConfigType = {
 export type VetaCutSettingsType = {
   /** Grosor del corte (disco o fresa). */
   kerf: number;
-  /** Refilado de cada orilla del tablero. */
+  /** Perfilado: se quita en una orilla a lo largo y una a lo ancho; 0 = sin perfilar. */
   trim: number;
   /** true = solo cortes de lado a lado (seccionadora); false = cortes interiores (CNC). */
   guillotine: boolean;
