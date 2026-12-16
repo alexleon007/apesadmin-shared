@@ -5566,6 +5566,12 @@ export declare const languages: {
         vetaSkpNoCharge: string;
         vetaSkpWarnings: string;
         vetaSkpDims: string;
+        vetaSkpPositions: string;
+        vetaSkpView: string;
+        vetaSkpViewImage: string;
+        vetaSkpViewRender: string;
+        vetaSkpViewHelp: string;
+        vetaSkpViewNoPositions: string;
         mcpOAuthEnabled: string;
         oauthConnectTitle: string;
         oauthConnectSubtitle: string;
@@ -11999,6 +12005,12 @@ export declare const languages: {
         vetaSkpNoCharge: string;
         vetaSkpWarnings: string;
         vetaSkpDims: string;
+        vetaSkpPositions: string;
+        vetaSkpView: string;
+        vetaSkpViewImage: string;
+        vetaSkpViewRender: string;
+        vetaSkpViewHelp: string;
+        vetaSkpViewNoPositions: string;
         mcpOAuthEnabled: string;
         oauthConnectTitle: string;
         oauthConnectSubtitle: string;
@@ -18432,6 +18444,12 @@ export declare const languages: {
         vetaSkpNoCharge: string;
         vetaSkpWarnings: string;
         vetaSkpDims: string;
+        vetaSkpPositions: string;
+        vetaSkpView: string;
+        vetaSkpViewImage: string;
+        vetaSkpViewRender: string;
+        vetaSkpViewHelp: string;
+        vetaSkpViewNoPositions: string;
         mcpOAuthEnabled: string;
         oauthConnectTitle: string;
         oauthConnectSubtitle: string;

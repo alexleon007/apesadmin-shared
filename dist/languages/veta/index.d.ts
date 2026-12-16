@@ -308,6 +308,11 @@ export declare const vetaLanguages: {
         imagePrevious: string;
         imageNext: string;
         imageCount: string;
+        moduleRenderOpen: string;
+        moduleRenderLoading: string;
+        moduleRenderError: string;
+        moduleRenderHint: string;
+        moduleRenderReset: string;
         summaryTotalEstimated: string;
         summaryPriceHintPlan: string;
         optimize: string;
@@ -702,6 +707,11 @@ export declare const vetaLanguages: {
         imagePrevious: string;
         imageNext: string;
         imageCount: string;
+        moduleRenderOpen: string;
+        moduleRenderLoading: string;
+        moduleRenderError: string;
+        moduleRenderHint: string;
+        moduleRenderReset: string;
         summaryTotalEstimated: string;
         summaryPriceHintPlan: string;
         optimize: string;

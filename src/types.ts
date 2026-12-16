@@ -5304,6 +5304,29 @@ export type VetaModuleType = {
   price: number;
   /** Medidas que puede cambiar el carpintero; el precio de arriba es con sus valores. */
   params?: VetaModulePublicParamType[];
+  /** "render" = se muestra el render 3D en lugar de las fotos. */
+  view?: VetaModuleViewType;
+};
+
+/** Pieza o herraje del render 3D: caja de size (mm) en sus ejes, colocada con matrix. */
+export type VetaModuleSceneBoxType = {
+  kind: "part" | "hardware";
+  /** mm a lo largo de los ejes x, y, z de la pieza. */
+  size: [number, number, number];
+  /** Matriz 4×4 por columnas (mm), de la pieza al módulo; z hacia arriba como en SketchUp. */
+  matrix: number[];
+  /** Tablero cuya foto pinta la pieza (0 = color plano). */
+  boardId: number;
+  /** Color de respaldo "#rrggbb". */
+  color: string;
+};
+
+export type VetaModuleSceneType = {
+  moduleId: number;
+  width: number;
+  height: number;
+  depth: number;
+  boxes: VetaModuleSceneBoxType[];
 };
 
 /** Parámetro de un módulo que el carpintero cambia en Veta. Longitudes en mm. */
@@ -5396,6 +5419,12 @@ export type VetaDcNodeType = {
   hidden: boolean;
   /** Caja del componente en pulgadas (x, y, z). */
   size: [number, number, number];
+  /** Posición en el padre (pulgadas) al exportar; sin ella no hay render 3D. */
+  origin?: [number, number, number];
+  /** Ejes x, y, z del componente en el padre, sin escala (9 números). */
+  axes?: number[];
+  /** Esquina mínima de la geometría como fracción de size. */
+  offset?: [number, number, number];
   attrs: Record<string, VetaDcAttrType>;
   children: VetaDcNodeType[];
 };
@@ -5457,6 +5486,9 @@ export type VetaModuleSourceType = {
   match: number | null;
 };
 
+/** Qué ve el carpintero en Veta: las fotos del producto o el render 3D del módulo. */
+export type VetaModuleViewType = "image" | "render";
+
 export type VetaModuleSpecType = {
   version: 1;
   root: VetaDcNodeType;
@@ -5465,6 +5497,9 @@ export type VetaModuleSpecType = {
   hardware: VetaModuleHardwareConfigType[];
   colors: VetaModuleColorBoardType[];
   source: VetaModuleSourceType;
+  view?: VetaModuleViewType;
+  /** Color RGB de cada material de SketchUp que usa el módulo. */
+  materials?: Record<string, [number, number, number]>;
 };
 
 export type VetaDcCheckMismatchType = {
@@ -5481,6 +5516,8 @@ export type VetaDcCheckType = {
   dims: VetaDcCheckBucketType;
   formulas: VetaDcCheckBucketType;
   copies: VetaDcCheckBucketType;
+  /** Posición de cada componente contra la de SketchUp (vacío en exportaciones sin posiciones). */
+  positions?: VetaDcCheckBucketType;
   mismatches: VetaDcCheckMismatchType[];
   issues: number;
 };
