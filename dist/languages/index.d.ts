@@ -6440,6 +6440,14 @@ export declare const languages: {
         setupLaterPermissions: string;
         setupWaitingTitle: string;
         setupWaitingBody: string;
+        paySourceDocument: string;
+        paySourceUpload: string;
+        paySourceImport: string;
+        paySourceOnline: string;
+        paySourceNotPos: string;
+        paySeriesCollections: string;
+        paySeriesSupplierPayments: string;
+        paymentSeriesInvalid: string;
     };
     readonly en: {
         aboveMax: string;
@@ -12879,6 +12887,14 @@ export declare const languages: {
         setupLaterPermissions: string;
         setupWaitingTitle: string;
         setupWaitingBody: string;
+        paySourceDocument: string;
+        paySourceUpload: string;
+        paySourceImport: string;
+        paySourceOnline: string;
+        paySourceNotPos: string;
+        paySeriesCollections: string;
+        paySeriesSupplierPayments: string;
+        paymentSeriesInvalid: string;
     };
     readonly "zh-TW": {
         aboveMax: string;
@@ -19318,6 +19334,14 @@ export declare const languages: {
         setupLaterPermissions: string;
         setupWaitingTitle: string;
         setupWaitingBody: string;
+        paySourceDocument: string;
+        paySourceUpload: string;
+        paySourceImport: string;
+        paySourceOnline: string;
+        paySourceNotPos: string;
+        paySeriesCollections: string;
+        paySeriesSupplierPayments: string;
+        paymentSeriesInvalid: string;
     };
 };
 export type LanguageKey = keyof typeof languages;

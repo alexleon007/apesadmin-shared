@@ -3083,6 +3083,8 @@ export type PaymentType = {
     idtarget: number;
     targetname: string;
     idpos?: number;
+    payfolio?: string;
+    paysource?: string;
     paynumber: string;
     payreference: string;
     paydate: string;

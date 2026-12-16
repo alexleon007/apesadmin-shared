@@ -6435,5 +6435,13 @@
     "setupLaterMail": "Conectar tu correo en Corporativo → Cuentas de Correo.",
     "setupLaterPermissions": "Afinar los permisos de cada persona en Usuarios.",
     "setupWaitingTitle": "Tu administrador está terminando de configurar ApesAdmin",
-    "setupWaitingBody": "Cuando termine vas a poder entrar. Vuelve a intentar en unos minutos."
+    "setupWaitingBody": "Cuando termine vas a poder entrar. Vuelve a intentar en unos minutos.",
+    "paySourceDocument": "De contado",
+    "paySourceUpload": "Carga masiva",
+    "paySourceImport": "Importación",
+    "paySourceOnline": "Pago en línea",
+    "paySourceNotPos": "Sin punto de venta",
+    "paySeriesCollections": "Cobros",
+    "paySeriesSupplierPayments": "Pagos a proveedores",
+    "paymentSeriesInvalid": "La serie {{code}} no aplica para este pago."
 }

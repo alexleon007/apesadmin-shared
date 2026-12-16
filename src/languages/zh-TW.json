@@ -6435,5 +6435,13 @@
   "setupLaterMail": "在 企業 → 郵件帳戶 連接你的電子郵件。",
   "setupLaterPermissions": "在 使用者 中微調每個人的權限。",
   "setupWaitingTitle": "你的管理員正在完成 ApesAdmin 的設定",
-  "setupWaitingBody": "設定完成後你就能登入。請幾分鐘後再試。"
+  "setupWaitingBody": "設定完成後你就能登入。請幾分鐘後再試。",
+  "paySourceDocument": "單據現結",
+  "paySourceUpload": "批次匯入",
+  "paySourceImport": "匯入",
+  "paySourceOnline": "線上付款",
+  "paySourceNotPos": "不含銷售點",
+  "paySeriesCollections": "客戶收款",
+  "paySeriesSupplierPayments": "供應商付款",
+  "paymentSeriesInvalid": "序列 {{code}} 不適用於此付款。"
 }

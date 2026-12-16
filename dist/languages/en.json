@@ -6435,5 +6435,13 @@
     "setupLaterMail": "Connect your email in Corporate → Mail Accounts.",
     "setupLaterPermissions": "Fine-tune each person's permissions in Users.",
     "setupWaitingTitle": "Your administrator is finishing setting up ApesAdmin",
-    "setupWaitingBody": "You will be able to sign in once they finish. Try again in a few minutes."
+    "setupWaitingBody": "You will be able to sign in once they finish. Try again in a few minutes.",
+    "paySourceDocument": "Paid on document",
+    "paySourceUpload": "Bulk upload",
+    "paySourceImport": "Import",
+    "paySourceOnline": "Online payment",
+    "paySourceNotPos": "Without point of sale",
+    "paySeriesCollections": "Customer payments",
+    "paySeriesSupplierPayments": "Supplier payments",
+    "paymentSeriesInvalid": "Series {{code}} does not apply to this payment."
 }
