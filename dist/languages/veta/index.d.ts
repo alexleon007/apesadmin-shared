@@ -319,6 +319,7 @@ export declare const vetaLanguages: {
         planSummary_one: string;
         planSummary_other: string;
         planSettings: string;
+        planSettingsNoProfile: string;
         planSheet: string;
         planSheetRange: string;
         planSheetRepeat: string;
@@ -712,6 +713,7 @@ export declare const vetaLanguages: {
         planSummary_one: string;
         planSummary_other: string;
         planSettings: string;
+        planSettingsNoProfile: string;
         planSheet: string;
         planSheetRange: string;
         planSheetRepeat: string;

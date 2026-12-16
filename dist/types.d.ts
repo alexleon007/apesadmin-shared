@@ -3228,6 +3228,7 @@ export type POSTicketType = {
         total: number;
         obs?: string;
         modifiers?: LineModifierType[];
+        prodbatch?: number;
     }[];
 };
 export type RestaurantStationType = {
@@ -3707,6 +3708,11 @@ export type PODetailType = {
     subtotal: number;
     discount?: number;
     total: number;
+    prodbatch?: number;
+    prodexpiration?: number;
+    /** Lote y caducidad de entrada cuando la factura mete inventario directo. */
+    batchname?: string;
+    expiration?: string;
 };
 export type POType = {
     idpo: number;
@@ -4674,7 +4680,7 @@ export type VetaConfigType = {
 export type VetaCutSettingsType = {
     /** Grosor del corte (disco o fresa). */
     kerf: number;
-    /** Refilado de cada orilla del tablero. */
+    /** Perfilado: se quita en una orilla a lo largo y una a lo ancho; 0 = sin perfilar. */
     trim: number;
     /** true = solo cortes de lado a lado (seccionadora); false = cortes interiores (CNC). */
     guillotine: boolean;

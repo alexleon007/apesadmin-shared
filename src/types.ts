@@ -3570,6 +3570,7 @@ export type POSTicketType = {
     total: number;
     obs?: string;
     modifiers?: LineModifierType[];
+    prodbatch?: number;
   }[];
 };
 
@@ -4093,6 +4094,11 @@ export type PODetailType = {
   subtotal: number;
   discount?: number;
   total: number;
+  prodbatch?: number;
+  prodexpiration?: number;
+  /** Lote y caducidad de entrada cuando la factura mete inventario directo. */
+  batchname?: string;
+  expiration?: string;
 };
 
 export type POType = {

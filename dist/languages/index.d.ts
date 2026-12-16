@@ -243,6 +243,7 @@ export declare const languages: {
         barcodes: string;
         batch: string;
         batchColumnHint: string;
+        batchEntryRequiredForProduct: string;
         batchLabel: string;
         batchRequiredForProduct: string;
         belowMin: string;
@@ -1352,6 +1353,7 @@ export declare const languages: {
         expensesBySubclass: string;
         expensesNotEditable: string;
         expiration: string;
+        expirationRequiredForProduct: string;
         expiredBatches: string;
         expires: string;
         expiringBatches: string;
@@ -5151,6 +5153,7 @@ export declare const languages: {
         vetaPlanTooLarge: string;
         vetaPlanOutdated: string;
         vetaKerf: string;
+        vetaProfile: string;
         vetaTrim: string;
         vetaGuillotine: string;
         vetaCutPlan: string;
@@ -6673,6 +6676,7 @@ export declare const languages: {
         barcodes: string;
         batch: string;
         batchColumnHint: string;
+        batchEntryRequiredForProduct: string;
         batchLabel: string;
         batchRequiredForProduct: string;
         belowMin: string;
@@ -7782,6 +7786,7 @@ export declare const languages: {
         expensesBySubclass: string;
         expensesNotEditable: string;
         expiration: string;
+        expirationRequiredForProduct: string;
         expiredBatches: string;
         expires: string;
         expiringBatches: string;
@@ -11581,6 +11586,7 @@ export declare const languages: {
         vetaPlanTooLarge: string;
         vetaPlanOutdated: string;
         vetaKerf: string;
+        vetaProfile: string;
         vetaTrim: string;
         vetaGuillotine: string;
         vetaCutPlan: string;
@@ -13103,6 +13109,7 @@ export declare const languages: {
         barcodes: string;
         batch: string;
         batchColumnHint: string;
+        batchEntryRequiredForProduct: string;
         batchLabel: string;
         batchRequiredForProduct: string;
         belowMin: string;
@@ -14212,6 +14219,7 @@ export declare const languages: {
         expensesBySubclass: string;
         expensesNotEditable: string;
         expiration: string;
+        expirationRequiredForProduct: string;
         expiredBatches: string;
         expires: string;
         expiringBatches: string;
@@ -18011,6 +18019,7 @@ export declare const languages: {
         vetaPlanTooLarge: string;
         vetaPlanOutdated: string;
         vetaKerf: string;
+        vetaProfile: string;
         vetaTrim: string;
         vetaGuillotine: string;
         vetaCutPlan: string;
