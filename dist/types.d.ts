@@ -3595,7 +3595,7 @@ export interface ReceptionType {
     recepdetail: any[];
     selectedDocs: any[];
 }
-export type ReceptionLineFieldType = "code" | "name" | "unit" | "quantity" | "packing" | "packingParent" | "batch" | "expiration";
+export type ReceptionLineFieldType = "code" | "name" | "unit" | "quantity" | "packing" | "batch" | "expiration";
 export type ReceptionPdfTableType = {
     headers: string[];
     rows: string[][];
@@ -3615,7 +3615,6 @@ export type ReceptionDocLineType = {
     unit: string;
     quantity: number;
     packing: string;
-    packingParent: string;
     batch: string;
     expiration: string;
 };
@@ -3633,7 +3632,12 @@ export type ReceptionColumnsConfigType = {
 export type ReceptionPdfTemplateType = {
     idtemplate: number;
     name: string;
-    config: ReceptionColumnsConfigType;
+    config: ReceptionColumnsConfigType & {
+        sampleHeaders?: {
+            main: string[];
+            concepts: string[];
+        };
+    };
 };
 export type ReceptionPreviewLineType = ReceptionMatchLineType & {
     key: number;
@@ -3650,7 +3654,6 @@ export type ReceptionImportRowType = {
     quantity: number;
     batchName: string;
     packingName: string;
-    packingParentName: string;
     expirationDate: string;
     doclink: string;
 };
@@ -3670,8 +3673,8 @@ export type ReceptionPdfReadOptionsType<F, S> = {
     readPage: (page: F, headers: string[]) => Promise<ReceptionPageReadResultType>;
     onProgress: (progress: ReceptionPdfProgressType) => void;
 };
-export type ReceptionImportStepType = "upload" | "reading" | "mapping" | "preview";
-export type ReceptionBulkFieldType = "product" | "unit" | "quantity" | "packing" | "packingParent" | "batch" | "expiration";
+export type ReceptionImportStepType = "upload" | "template" | "reading" | "mapping" | "preview";
+export type ReceptionBulkFieldType = "product" | "unit" | "quantity" | "packing" | "batch" | "expiration";
 export type ReceptionDocImportPropsType = {
     show: boolean;
     darkMode?: boolean;
@@ -3687,9 +3690,37 @@ export type ReceptionPdfMapperPropsType = {
     initial: ReceptionColumnsConfigType;
     templates: ReceptionPdfTemplateType[];
     templateId: number;
+    notice?: string;
     onSave: (name: string, config: ReceptionColumnsConfigType) => Promise<void>;
     onConfirm: (config: ReceptionColumnsConfigType, templateId: number) => void;
     onCancel: () => void;
+};
+export type ReceptionColumnsTablePropsType = {
+    darkMode?: boolean;
+    headers: string[];
+    config: ReceptionColumnsConfigType;
+    sample?: ReceptionPdfTableType | null;
+    onChange: (config: ReceptionColumnsConfigType) => void;
+};
+export type ReceptionPdfTemplateEditorPropsType<F> = {
+    darkMode?: boolean;
+    template: ReceptionPdfTemplateType | null;
+    readSample: (file: F) => Promise<ReceptionPdfTableType | null>;
+    onSave: (name: string, config: ReceptionColumnsConfigType, headers: string[], idtemplate: number) => Promise<boolean>;
+    onCancel: () => void;
+};
+export type ImportTemplatePickerPropsType = {
+    darkMode?: boolean;
+    templates: {
+        idtemplate: number;
+        name: string;
+    }[];
+    value: number;
+    systemLabel: string;
+    onChange: (idtemplate: number) => void;
+    onNew: () => void;
+    onEdit: () => void;
+    onDeleted: (idtemplate: number) => void;
 };
 export type ReceptionDocPreviewPropsType = {
     darkMode?: boolean;
