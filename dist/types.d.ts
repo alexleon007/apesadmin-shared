@@ -3595,6 +3595,116 @@ export interface ReceptionType {
     recepdetail: any[];
     selectedDocs: any[];
 }
+export type ReceptionLineFieldType = "code" | "name" | "unit" | "quantity" | "packing" | "packingParent" | "batch" | "expiration";
+export type ReceptionPdfTableType = {
+    headers: string[];
+    rows: string[][];
+    fields: (ReceptionLineFieldType | "")[];
+    declaredTotal: number;
+};
+export type ReceptionProductType = Pick<ProductType, "idprod" | "prodcode" | "prodname" | "produnit" | "produnitname" | "prodbatch"> & {
+    units: {
+        idunit: number;
+        unitname: string;
+        factor: number;
+    }[];
+};
+export type ReceptionDocLineType = {
+    code: string;
+    name: string;
+    unit: string;
+    quantity: number;
+    packing: string;
+    packingParent: string;
+    batch: string;
+    expiration: string;
+};
+export type ReceptionMatchType = {
+    doclink: string;
+    product: ReceptionProductType | null;
+    idunit: number;
+};
+export type ReceptionMatchLineType = ReceptionDocLineType & ReceptionMatchType;
+export type ReceptionColumnsConfigType = {
+    columns: Partial<Record<ReceptionLineFieldType, string>>;
+    defaults: Partial<Record<ReceptionLineFieldType, string>>;
+    fillDown: ReceptionLineFieldType[];
+};
+export type ReceptionPdfTemplateType = {
+    idtemplate: number;
+    name: string;
+    config: ReceptionColumnsConfigType;
+};
+export type ReceptionPreviewLineType = ReceptionMatchLineType & {
+    key: number;
+    manual: boolean;
+};
+export type ReceptionImportRowType = {
+    idprod: number;
+    prodcode: string;
+    prodname: string;
+    produnit: number;
+    produnitname: string;
+    factor: number;
+    prodbatch: number;
+    quantity: number;
+    batchName: string;
+    packingName: string;
+    packingParentName: string;
+    expirationDate: string;
+    doclink: string;
+};
+export type ReceptionPdfProgressType = {
+    done: number;
+    total: number;
+};
+export type ReceptionPageReadResultType = {
+    table?: ReceptionPdfTableType;
+    error?: string;
+    retry?: boolean;
+};
+export type ReceptionPdfReadOptionsType<F, S> = {
+    file: F;
+    maxPageBytes: number;
+    signal: S;
+    readPage: (page: F, headers: string[]) => Promise<ReceptionPageReadResultType>;
+    onProgress: (progress: ReceptionPdfProgressType) => void;
+};
+export type ReceptionImportStepType = "upload" | "reading" | "mapping" | "preview";
+export type ReceptionBulkFieldType = "product" | "unit" | "quantity" | "packing" | "packingParent" | "batch" | "expiration";
+export type ReceptionDocImportPropsType = {
+    show: boolean;
+    darkMode?: boolean;
+    idcmp: number;
+    party: number;
+    onHide: () => void;
+    onPartyChange: (party: number) => void;
+    onAdd: (rows: ReceptionImportRowType[]) => void;
+};
+export type ReceptionPdfMapperPropsType = {
+    darkMode?: boolean;
+    table: ReceptionPdfTableType;
+    initial: ReceptionColumnsConfigType;
+    templates: ReceptionPdfTemplateType[];
+    templateId: number;
+    onSave: (name: string, config: ReceptionColumnsConfigType) => Promise<void>;
+    onConfirm: (config: ReceptionColumnsConfigType, templateId: number) => void;
+    onCancel: () => void;
+};
+export type ReceptionDocPreviewPropsType = {
+    darkMode?: boolean;
+    idcmp: number;
+    party: number;
+    lines: ReceptionPreviewLineType[];
+    declaredTotal: number;
+    warnings: string[];
+    matching: boolean;
+    onPartyChange: (party: number) => void;
+    onLinesChange: (lines: ReceptionPreviewLineType[]) => void;
+    onChangeColumns?: () => void;
+    onCancel: () => void;
+    onConfirm: () => void;
+};
 export type InvOrderRow = {
     idassort: number;
     assortnumber: string;
