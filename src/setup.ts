@@ -4,6 +4,7 @@ export type SetupBusinessType =
   | "distribution"
   | "retail"
   | "restaurant"
+  | "gym"
   | "manufacturing"
   | "services"
   | "construction"
@@ -19,6 +20,7 @@ export type SetupHabitType =
   | "commissions"
   | "accounting"
   | "events"
+  | "memberships"
   | "website";
 
 export type SetupModuleType =
@@ -42,6 +44,7 @@ export type SetupModuleType =
   | "accounting"
   | "reports"
   | "events"
+  | "memberships"
   | "website";
 
 export type SetupAccessLevelType = "view" | "operate";
@@ -187,6 +190,7 @@ export const SETUP_BUSINESS_TYPES: SetupBusinessType[] = [
   "distribution",
   "retail",
   "restaurant",
+  "gym",
   "manufacturing",
   "services",
   "construction",
@@ -203,6 +207,7 @@ export const SETUP_HABITS: SetupHabitType[] = [
   "commissions",
   "accounting",
   "events",
+  "memberships",
   "website",
 ];
 
@@ -231,6 +236,7 @@ export const SETUP_MODULES: Record<SetupModuleType, number[]> = {
   accounting: [26, 28, 29, 33],
   reports: [7],
   events: [37],
+  memberships: [41],
   website: [36],
 };
 
@@ -248,6 +254,7 @@ const MODULES_BY_TYPE: Record<SetupBusinessType, SetupModuleType[]> = {
   distribution: ["inventory", "routes", "receivables", "suppliers", "purchasing", "commissions"],
   retail: ["pos", "inventory", "suppliers", "purchasing"],
   restaurant: ["restaurant", "pos", "inventory", "suppliers", "purchasing"],
+  gym: ["memberships", "pos"],
   manufacturing: ["manufacturing", "inventory", "suppliers", "purchasing", "payables"],
   services: ["projects", "receivables"],
   construction: ["projects", "suppliers", "purchasing", "payables"],
@@ -264,6 +271,7 @@ const MODULES_BY_HABIT: Record<SetupHabitType, SetupModuleType[]> = {
   commissions: ["hr", "commissions"],
   accounting: ["accounting", "treasury"],
   events: ["events"],
+  memberships: ["memberships"],
   website: ["website"],
 };
 
@@ -309,6 +317,11 @@ export const SETUP_PROFILES: SetupProfileTemplateType[] = [
     key: "waiter",
     requires: "restaurant",
     access: { restaurant: "operate", products: "view" },
+  },
+  {
+    key: "reception",
+    requires: "memberships",
+    access: { memberships: "operate", pos: "operate", clients: "operate", products: "view" },
   },
   {
     key: "delivery",

@@ -7564,5 +7564,103 @@ export type GoalSuggestType = {
     base: number;
     target: number;
 };
+export type MembershipDurationUnitType = "day" | "week" | "month" | "year";
+export type ProductMembershipType = {
+    enabled: boolean;
+    durationvalue: number;
+    durationunit: MembershipDurationUnitType;
+    visits: number;
+    allowgeneric: boolean;
+};
+export type MembershipDenyReasonType = "unpaid" | "frozen" | "novisits" | "notstarted" | "expired" | "nomembership";
+export type MembershipRowType = {
+    idms: number;
+    idparty: number;
+    partyname: string;
+    partycode: string;
+    partyphoto: string;
+    generic: boolean;
+    idprod: number;
+    prodname: string;
+    idcmp: number;
+    idor: number;
+    dueidor: number;
+    folio: string;
+    startdate: string;
+    enddate: string;
+    daysleft: number;
+    visits: number;
+    visitsused: number;
+    status: number;
+    statusname: string;
+    totaldue: number;
+    createdat: string;
+    createdbyname: string;
+    cancelledat: string | null;
+    cancelledbyname: string;
+    cancelobs: string;
+};
+export type MembershipAccessType = {
+    allowed: boolean;
+    reason: MembershipDenyReasonType | null;
+    membership: MembershipRowType | null;
+    enteredtoday: boolean;
+};
+export type MemberCardType = {
+    idparty: number;
+    name: string;
+    code: string;
+    photo: string;
+    phone: string;
+    email: string;
+    access: MembershipAccessType;
+    memberships: MembershipRowType[];
+    lastaccess: string | null;
+};
+export type AccessLogSourceType = "manual" | "qr" | "device" | "remote";
+export type AccessLogRowType = {
+    idalog: number;
+    idparty: number;
+    partyname: string;
+    partyphoto: string;
+    idms: number;
+    prodname: string;
+    status: number;
+    statusname: string;
+    reason: MembershipDenyReasonType | "";
+    source: AccessLogSourceType;
+    notes: string;
+    username: string;
+    createdat: string;
+};
+export type MembershipCheckinResultType = {
+    log: AccessLogRowType;
+    card: MemberCardType | null;
+};
+export type MembershipKpisType = {
+    active: number;
+    expiring: number;
+    expired: number;
+    withdue: number;
+    entriestoday: number;
+    deniedtoday: number;
+};
+export type MembershipPlanRowType = ProductMembershipType & {
+    idprod: number;
+    prodcode: string;
+    prodname: string;
+    active: number;
+};
+export type MembershipsStatusType = {
+    enabled: boolean;
+    access: boolean;
+    actions: Record<string, boolean>;
+    expiringdays: number;
+};
+export type MemberCredentialType = {
+    token: string;
+    code: string;
+    name: string;
+};
 export {};
 //# sourceMappingURL=types.d.ts.map
