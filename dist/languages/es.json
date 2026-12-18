@@ -6573,5 +6573,19 @@
     "setupModMemberships": "Membresías",
     "setupModMembershipsHint": "Planes, vigencias y control de entradas",
     "setupProfileReception": "Recepción",
-    "setupProfileReceptionHint": "Registra entradas, vende planes y cobra"
+    "setupProfileReceptionHint": "Registra entradas, vende planes y cobra",
+    "membershipsFullScan": "Escaneo completo",
+    "membershipsFullScanHelp": "La cámara se queda encendida y cada QR registra la entrada solo. Compara la foto con la persona antes de dejarla pasar. También funciona con un lector USB.",
+    "membershipsFullScanHint": "Acerca tu QR a la cámara",
+    "membershipsEntryNotSaved": "No se registró la entrada",
+    "membershipsUnknownCredential": "Credencial no reconocida",
+    "membershipsEnteredTodayAt": "Ya había entrado hoy a las {{time}}",
+    "membershipsNoPhoto": "Sin foto: pide una identificación",
+    "membershipsTakePhoto": "Tomar foto",
+    "membershipsRetakePhoto": "Repetir",
+    "membershipsSwitchCamera": "Cambiar cámara",
+    "membershipsCameraLost": "No encontramos la cámara. Revisa que esté conectada: lo seguimos intentando.",
+    "membershipsCameraDenied": "Sin permiso para usar la cámara. Actívalo en tu navegador y vuelve a abrir esta pantalla.",
+    "membershipsCameraUnavailable": "No se pudo abrir la cámara. Sube la foto desde la ficha del cliente.",
+    "membershipPhotoExists": "El socio ya tiene foto. Cámbiala desde su ficha de cliente."
 }

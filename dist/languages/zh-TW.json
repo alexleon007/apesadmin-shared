@@ -6573,5 +6573,19 @@
     "setupModMemberships": "會員資格",
     "setupModMembershipsHint": "方案、有效期限與入場管理",
     "setupProfileReception": "櫃檯",
-    "setupProfileReceptionHint": "登記入場、販售方案並收款"
+    "setupProfileReceptionHint": "登記入場、販售方案並收款",
+    "membershipsFullScan": "連續掃描",
+    "membershipsFullScanHelp": "相機會保持開啟，每次掃描 QR 碼都會自動登記入場。放行前請比對照片與本人。也可使用 USB 掃描器。",
+    "membershipsFullScanHint": "請將 QR 碼對準相機",
+    "membershipsEntryNotSaved": "未登記入場",
+    "membershipsUnknownCredential": "無法識別憑證",
+    "membershipsEnteredTodayAt": "今天 {{time}} 已入場",
+    "membershipsNoPhoto": "無照片：請查驗證件",
+    "membershipsTakePhoto": "拍照",
+    "membershipsRetakePhoto": "重拍",
+    "membershipsSwitchCamera": "切換相機",
+    "membershipsCameraLost": "找不到相機。請確認已連接，系統會持續重試。",
+    "membershipsCameraDenied": "沒有使用相機的權限。請在瀏覽器中允許，然後重新開啟此畫面。",
+    "membershipsCameraUnavailable": "無法開啟相機。請從客戶資料上傳照片。",
+    "membershipPhotoExists": "此會員已有照片。請從客戶資料更換。"
 }

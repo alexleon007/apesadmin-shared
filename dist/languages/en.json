@@ -6573,5 +6573,19 @@
     "setupModMemberships": "Memberships",
     "setupModMembershipsHint": "Plans, validity and entry control",
     "setupProfileReception": "Front desk",
-    "setupProfileReceptionHint": "Records entries, sells plans and collects payments"
+    "setupProfileReceptionHint": "Records entries, sells plans and collects payments",
+    "membershipsFullScan": "Full scan",
+    "membershipsFullScanHelp": "The camera stays on and each QR records the entry by itself. Compare the photo with the person before letting them in. A USB reader also works.",
+    "membershipsFullScanHint": "Hold your QR up to the camera",
+    "membershipsEntryNotSaved": "The entry was not recorded",
+    "membershipsUnknownCredential": "Credential not recognized",
+    "membershipsEnteredTodayAt": "Already entered today at {{time}}",
+    "membershipsNoPhoto": "No photo: ask for an ID",
+    "membershipsTakePhoto": "Take photo",
+    "membershipsRetakePhoto": "Retake",
+    "membershipsSwitchCamera": "Switch camera",
+    "membershipsCameraLost": "We can't find the camera. Check that it is connected: we keep trying.",
+    "membershipsCameraDenied": "No permission to use the camera. Allow it in your browser and open this screen again.",
+    "membershipsCameraUnavailable": "The camera could not be opened. Upload the photo from the customer record.",
+    "membershipPhotoExists": "This member already has a photo. Change it from the customer record."
 }
