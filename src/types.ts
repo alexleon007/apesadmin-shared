@@ -8769,7 +8769,11 @@ export type MemberCardType = {
   lastaccess: string | null;
 };
 
-export type AccessLogSourceType = "manual" | "qr" | "device" | "remote";
+export type AccessLogSourceType = "manual" | "qr" | "card" | "device" | "remote";
+
+export type AccessLogReasonType = MembershipDenyReasonType | "unknown" | "device";
+
+export type AccessDirectionType = "in" | "out";
 
 export type AccessLogRowType = {
   idalog: number;
@@ -8780,10 +8784,12 @@ export type AccessLogRowType = {
   prodname: string;
   status: number;
   statusname: string;
-  reason: MembershipDenyReasonType | "";
+  reason: AccessLogReasonType | "";
   source: AccessLogSourceType;
   notes: string;
   username: string;
+  devicename: string;
+  direction: AccessDirectionType;
   createdat: string;
 };
 
@@ -8813,6 +8819,94 @@ export type MembershipsStatusType = {
   access: boolean;
   actions: Record<string, boolean>;
   expiringdays: number;
+  doors: AccessDoorType[];
 };
 
 export type MemberCredentialType = { token: string; code: string; name: string };
+
+export type AccessDoorType = { iddev: number; name: string; online: boolean };
+
+export type AccessGatewayRowType = {
+  idgw: number;
+  name: string;
+  online: boolean;
+  paired: boolean;
+  version: string;
+  update: string;
+  platform: string;
+  hostname: string;
+  lastseen: string | null;
+  devices: number;
+};
+
+export type AccessGatewayKeyType = { idgw: number; code: string; minutes: number };
+
+export type AccessDeviceFormType = {
+  iddev?: number;
+  idgw: number;
+  name: string;
+  brand: string;
+  host: string;
+  port: number;
+  https: boolean;
+  username: string;
+  password: string;
+  door: number;
+  direction: AccessDirectionType;
+  autoopen: boolean;
+};
+
+export type AccessDeviceRowType = Omit<AccessDeviceFormType, "iddev" | "password"> & {
+  iddev: number;
+  gatewayname: string;
+  gatewayonline: boolean;
+  model: string;
+  serial: string;
+  firmware: string;
+  online: boolean;
+  error: string;
+  drift: number;
+  lastseen: string | null;
+  synced: number;
+  pending: number;
+  rejected: number;
+};
+
+export type AccessDeviceTestType = {
+  model: string;
+  serial: string;
+  firmware: string;
+  drift: number;
+};
+
+export type AccessFoundDeviceType = {
+  host: string;
+  port: number;
+  model: string;
+  serial: string;
+  mac: string;
+  activated: boolean;
+};
+
+export type AccessControlType = {
+  gateways: AccessGatewayRowType[];
+  devices: AccessDeviceRowType[];
+};
+
+export type AccessCredentialTypeType = "card" | "face" | "fingerprint";
+
+export type AccessCredentialRowType = {
+  idcred: number;
+  type: AccessCredentialTypeType;
+  code: string;
+  finger: number;
+  devicename: string;
+  createdat: string;
+  username: string;
+};
+
+export type AccessCredentialsType = {
+  rows: AccessCredentialRowType[];
+  devices: { iddev: number; name: string; status: number; error: string }[];
+  doors: AccessDoorType[];
+};
