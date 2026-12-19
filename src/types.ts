@@ -4966,7 +4966,8 @@ export type PublicServiceKeyType =
   | "chat"
   | "documents"
   | "forms"
-  | "events";
+  | "events"
+  | "membership";
 
 export type OpenMenuCodeType = Exclude<PublicServiceKeyType, "account">;
 
@@ -8712,6 +8713,8 @@ export type ProductMembershipType = {
   durationunit: MembershipDurationUnitType;
   visits: number;
   allowgeneric: boolean;
+  freezedays: number;
+  online: boolean;
 };
 
 export type MembershipDenyReasonType =
@@ -8734,6 +8737,7 @@ export type MembershipRowType = {
   idcmp: number;
   idor: number;
   dueidor: number;
+  dueidparty: number;
   folio: string;
   startdate: string;
   enddate: string;
@@ -8748,6 +8752,11 @@ export type MembershipRowType = {
   cancelledat: string | null;
   cancelledbyname: string;
   cancelobs: string;
+  enteredtoday: boolean;
+  frozenfrom: string | null;
+  frozento: string | null;
+  freezereason: string;
+  freezeleft: number | null;
 };
 
 export type MembershipAccessType = {
@@ -8823,6 +8832,130 @@ export type MembershipsStatusType = {
 };
 
 export type MemberCredentialType = { token: string; code: string; name: string };
+
+export type MemberInviteType = {
+  link: string;
+  expires: string;
+  name: string;
+  code: string;
+  phone: string;
+  email: string;
+  account: string;
+  panelactive: boolean;
+};
+
+export type MembershipPortalSettingsType = {
+  idcmp: number;
+  idwh: number;
+  series: string;
+  pricelist: number;
+  idaccount: number;
+  idmail: number;
+};
+
+export type MembershipPortalConfigType = {
+  settings: MembershipPortalSettingsType;
+  stripe: boolean;
+  panelactive: boolean;
+  onlineplans: number;
+  mailboxes: { id: number; label: string }[];
+};
+
+export type MembershipRecurringRowType = {
+  idmsr: number;
+  idparty: number;
+  partyname: string;
+  idprod: number;
+  prodname: string;
+  cardbrand: string;
+  cardlast4: string;
+  amount: number;
+  currency: string;
+  nextdate: string | null;
+  lasterror: string;
+  status: number;
+  statusname: string;
+  createdat: string;
+  cancelobs: string;
+};
+
+export type MembershipChargeRowType = {
+  idmsc: number;
+  idparty: number;
+  partyname: string;
+  prodname: string;
+  source: "checkout" | "recurring";
+  amount: number;
+  currency: string;
+  folio: string;
+  error: string;
+  status: number;
+  statusname: string;
+  createdat: string;
+};
+
+export type MemberPortalMembershipType = {
+  idms: number;
+  idprod: number;
+  plan: string;
+  startdate: string;
+  enddate: string;
+  daysleft: number;
+  visits: number;
+  visitsused: number;
+  status: number;
+  totaldue: number;
+  frozenfrom: string | null;
+  frozento: string | null;
+};
+
+export type MemberPortalPlanType = {
+  idprod: number;
+  name: string;
+  durationvalue: number;
+  durationunit: MembershipDurationUnitType;
+  visits: number;
+  amount: number;
+  currency: string;
+  current: boolean;
+  recurring: boolean;
+};
+
+export type MemberPortalRecurringType = {
+  idprod: number;
+  plan: string;
+  cardbrand: string;
+  cardlast4: string;
+  amount: number;
+  currency: string;
+  nextdate: string | null;
+  lasterror: string;
+  status: number;
+};
+
+export type MemberPortalType = {
+  linked: boolean;
+  name: string;
+  code: string;
+  allowed: boolean;
+  reason: MembershipDenyReasonType | null;
+  memberships: MemberPortalMembershipType[];
+  plans: MemberPortalPlanType[];
+  recurring: MemberPortalRecurringType | null;
+};
+
+export type MemberPortalVisitType = {
+  idalog: number;
+  createdat: string;
+  direction: AccessDirectionType;
+};
+
+export type MemberPortalQrType = { tokens: string[]; stepms: number; elapsedms: number };
+
+export type MemberPortalCheckoutType = {
+  status: "paid" | "pending" | "expired" | "saved";
+  url: string;
+};
 
 export type AccessDoorType = { iddev: number; name: string; online: boolean };
 
