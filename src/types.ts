@@ -7038,7 +7038,108 @@ export type CreditNoteType = {
   file: string;
   idcfdi: number;
   xmlurl: string;
+  stamppending: boolean;
+  stamperror: string;
   docs: CreditNoteDocType[];
+};
+
+export type AdvanceType = {
+  idadv: number;
+  folio: string;
+  idcmp: number;
+  cmpname: string;
+  idcmer: number;
+  cmercode: string;
+  cmername: string;
+  date: string;
+  createdat: string;
+  payform: string;
+  payformname: string;
+  currency: string;
+  exchangerate: number;
+  subtotal: number;
+  taxes: number;
+  total: number;
+  applied: number;
+  available: number;
+  cfdiuse: string;
+  obs: string;
+  stamped: boolean;
+  uuid: string;
+  xmlurl: string;
+  status: number;
+  statusname: string;
+  username: string;
+  opendocs: number;
+  opendue: number;
+  idpay: number;
+  accountname: string;
+  paynumber: string;
+  reference: string;
+  evidence: string;
+};
+
+export type AvailableAdvanceType = {
+  idadv: number;
+  folio: string;
+  date: string;
+  payform: string;
+  currency: string;
+  total: number;
+  available: number;
+  stamped: boolean;
+};
+
+export type AdvanceDocType = {
+  iddoc: number;
+  folio: string;
+  date: string;
+  duedate: string;
+  total: number;
+  totaldue: number;
+  paymethod: string;
+  stamped: boolean;
+};
+
+export type AdvanceApplicationType = {
+  idoradv: number;
+  idadv: number;
+  advfolio: string;
+  advdate: string;
+  idcmer: number;
+  cmername: string;
+  cmpname: string;
+  docs: string;
+  kind: "nc" | "payment";
+  idnc: number;
+  idpay: number;
+  creditfolio: string;
+  createdat: string;
+  currency: string;
+  amount: number;
+  active: boolean;
+  statusname: string;
+  username: string;
+  stamped: boolean;
+  pending: boolean;
+  stamperror: string;
+  canstamprep: boolean;
+  xmlurl: string;
+};
+
+export type AdvancesSummaryType = {
+  received: number;
+  available: number;
+  toapply: number;
+  applicable: number;
+  pendingcredits: number;
+  actionable: number;
+};
+
+export type AdvanceCreditsResultType = {
+  stamped: number;
+  failed: number;
+  error: string;
 };
 
 // ---------------------------------------------------------------------------
