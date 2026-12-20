@@ -2802,6 +2802,8 @@ export type OrderDetailType = {
     price: number;
     pricelist?: number;
     subtotal: number;
+    /** Descuento de la partida completa, en importe. */
+    discount?: number;
     total: number;
     obsRow?: string;
     section?: string;
@@ -6237,9 +6239,15 @@ export type CreditNoteType = {
     stamperror: string;
     docs: CreditNoteDocType[];
 };
+/** "payment" y "credit" son saldos a favor: de un pago de más o de una nota de crédito. */
+export type AdvanceKindType = "advance" | "payment" | "credit";
 export type AdvanceType = {
     idadv: number;
     folio: string;
+    kind: AdvanceKindType;
+    /** Folio del pago o de la nota de crédito que generó el saldo a favor. */
+    source: string;
+    idnc: number;
     idcmp: number;
     cmpname: string;
     idcmer: number;
@@ -6275,6 +6283,7 @@ export type AdvanceType = {
 export type AvailableAdvanceType = {
     idadv: number;
     folio: string;
+    kind: AdvanceKindType;
     date: string;
     payform: string;
     currency: string;
@@ -6301,7 +6310,7 @@ export type AdvanceApplicationType = {
     cmername: string;
     cmpname: string;
     docs: string;
-    kind: "nc" | "payment";
+    kind: "nc" | "payment" | "refund";
     idnc: number;
     idpay: number;
     creditfolio: string;
@@ -6318,10 +6327,11 @@ export type AdvanceApplicationType = {
     xmlurl: string;
 };
 export type AdvancesSummaryType = {
-    received: number;
     available: number;
+    balances: number;
     toapply: number;
     applicable: number;
+    applicablebalances: number;
     pendingcredits: number;
     actionable: number;
 };
@@ -6749,6 +6759,7 @@ export type CrmTimelineItemType = {
     outbound?: number;
     idor?: number;
     ortype?: number;
+    ortype2?: number;
     hascfdi?: boolean;
     idpay?: number;
     docnumber?: string;
