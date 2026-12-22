@@ -7050,6 +7050,11 @@ export declare const languages: {
         productionSendMode_off: string;
         productionSendMode_manual: string;
         productionSendMode_auto: string;
+        materialsUse: string;
+        materialsUseProduction: string;
+        materialsUseSale: string;
+        materialsUseHelp: string;
+        calculatedCost: string;
         productionSend: string;
         productionChip: string;
         productionChipReady: string;
@@ -14113,6 +14118,11 @@ export declare const languages: {
         productionSendMode_off: string;
         productionSendMode_manual: string;
         productionSendMode_auto: string;
+        materialsUse: string;
+        materialsUseProduction: string;
+        materialsUseSale: string;
+        materialsUseHelp: string;
+        calculatedCost: string;
         productionSend: string;
         productionChip: string;
         productionChipReady: string;
@@ -21176,6 +21186,11 @@ export declare const languages: {
         productionSendMode_off: string;
         productionSendMode_manual: string;
         productionSendMode_auto: string;
+        materialsUse: string;
+        materialsUseProduction: string;
+        materialsUseSale: string;
+        materialsUseHelp: string;
+        calculatedCost: string;
         productionSend: string;
         productionChip: string;
         productionChipReady: string;

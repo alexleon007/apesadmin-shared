@@ -4007,6 +4007,8 @@ export type ProductType = {
   /** Publicable en e-commerce (página web, Shopify...). */
   ecommercePublish?: boolean;
   pricePerUnit: boolean;
+  /** Pestaña Materiales: receta de producción o se descuentan al vender. */
+  prodmaterialsuse?: ProductMaterialsUseType;
   prodbarcodes: BarcodeType[];
   prodlocations: ProductLocationType[];
   /** Existencia total (solo cantidades positivas). La manda get-products. */
@@ -4014,6 +4016,8 @@ export type ProductType = {
   maxqty: number;
   minqty: number;
 };
+
+export type ProductMaterialsUseType = "production" | "sale";
 
 export type ProductLocationType = {
   idprodloc: number;
