@@ -7061,6 +7061,9 @@ export declare const languages: {
         cfdiRelatedKinship: string;
         satHelpRelationTypeTitle: string;
         satHelpRelationTypeBody: string;
+        orderInfoUpdated: string;
+        orderInfoEditTitle: string;
+        orderInfoEditBody: string;
     };
     readonly en: {
         aboveMax: string;
@@ -14121,6 +14124,9 @@ export declare const languages: {
         cfdiRelatedKinship: string;
         satHelpRelationTypeTitle: string;
         satHelpRelationTypeBody: string;
+        orderInfoUpdated: string;
+        orderInfoEditTitle: string;
+        orderInfoEditBody: string;
     };
     readonly "zh-TW": {
         aboveMax: string;
@@ -21181,6 +21187,9 @@ export declare const languages: {
         cfdiRelatedKinship: string;
         satHelpRelationTypeTitle: string;
         satHelpRelationTypeBody: string;
+        orderInfoUpdated: string;
+        orderInfoEditTitle: string;
+        orderInfoEditBody: string;
     };
 };
 export type LanguageKey = keyof typeof languages;

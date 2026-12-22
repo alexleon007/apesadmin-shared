@@ -7056,5 +7056,8 @@
   "cfdiRelationInvalidType": "無效的關聯類型：{{type}}",
   "cfdiRelatedKinship": "相關 CFDI（{{type}}）",
   "satHelpRelationTypeTitle": "該使用哪種關聯類型？",
-  "satHelpRelationTypeBody": "04 替代：此發票取代另一張之後以原因 01 作廢的發票。07 預付款應用：此發票扣除已開立發票的預付款。02 借項票據：此發票在另一張發票之上收取額外費用。06 先前轉移的發票：為以轉移 CFDI 出貨的商品開立發票。若銷售要蓋章，每份相關文件都必須有 CFDI；未蓋章時，關聯只會顯示在 PDF 與相關文件中。"
+  "satHelpRelationTypeBody": "04 替代：此發票取代另一張之後以原因 01 作廢的發票。07 預付款應用：此發票扣除已開立發票的預付款。02 借項票據：此發票在另一張發票之上收取額外費用。06 先前轉移的發票：為以轉移 CFDI 出貨的商品開立發票。若銷售要蓋章，每份相關文件都必須有 CFDI；未蓋章時，關聯只會顯示在 PDF 與相關文件中。",
+  "orderInfoUpdated": "文件資訊已更新",
+  "orderInfoEditTitle": "資訊編輯",
+  "orderInfoEditBody": "此文件已無法完整修改。您只能變更概念欄位、備註、圖例、狀況、標籤、專案與日期。明細、金額、客戶與稅務資料維持不變。"
 }

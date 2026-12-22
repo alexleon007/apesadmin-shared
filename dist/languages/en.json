@@ -7056,5 +7056,8 @@
     "cfdiRelationInvalidType": "Invalid relation type: {{type}}",
     "cfdiRelatedKinship": "Related CFDI ({{type}})",
     "satHelpRelationTypeTitle": "Which relation type should I use?",
-    "satHelpRelationTypeBody": "04 Substitution: this invoice replaces another one that is later cancelled with reason 01. 07 Advance application: this invoice deducts an advance that was already invoiced. 02 Debit note: this invoice charges an extra amount on top of another one. 06 Invoice for previous transfers: invoices goods that left with a transfer CFDI. If the sale is stamped, every related document must have a CFDI; unstamped, the relation only shows in the PDF and in Related documents."
+    "satHelpRelationTypeBody": "04 Substitution: this invoice replaces another one that is later cancelled with reason 01. 07 Advance application: this invoice deducts an advance that was already invoiced. 02 Debit note: this invoice charges an extra amount on top of another one. 06 Invoice for previous transfers: invoices goods that left with a transfer CFDI. If the sale is stamped, every related document must have a CFDI; unstamped, the relation only shows in the PDF and in Related documents.",
+    "orderInfoUpdated": "Document information updated",
+    "orderInfoEditTitle": "Information editing",
+    "orderInfoEditBody": "This document can no longer be fully modified. You can only change the concept fields, observations, legend, situation, tags, project and dates. Lines, amounts, customer and tax data stay the same."
 }

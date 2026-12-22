@@ -7056,5 +7056,8 @@
   "cfdiRelationInvalidType": "Tipo de relación no válido: {{type}}",
   "cfdiRelatedKinship": "CFDI relacionado ({{type}})",
   "satHelpRelationTypeTitle": "¿Qué tipo de relación uso?",
-  "satHelpRelationTypeBody": "04 Sustitución: esta factura reemplaza a otra que después se cancela con motivo 01. 07 Aplicación de anticipo: esta factura descuenta un anticipo que ya se facturó. 02 Nota de débito: esta factura cobra un cargo adicional sobre otra. 06 Factura de traslados previos: factura mercancía que salió con un CFDI de traslado. Si la venta se timbra, cada documento relacionado debe tener CFDI; sin timbrar, la relación solo aparece en el PDF y en Documentos relacionados."
+  "satHelpRelationTypeBody": "04 Sustitución: esta factura reemplaza a otra que después se cancela con motivo 01. 07 Aplicación de anticipo: esta factura descuenta un anticipo que ya se facturó. 02 Nota de débito: esta factura cobra un cargo adicional sobre otra. 06 Factura de traslados previos: factura mercancía que salió con un CFDI de traslado. Si la venta se timbra, cada documento relacionado debe tener CFDI; sin timbrar, la relación solo aparece en el PDF y en Documentos relacionados.",
+  "orderInfoUpdated": "Información del documento actualizada",
+  "orderInfoEditTitle": "Edición de información",
+  "orderInfoEditBody": "Este documento ya no se puede modificar por completo. Solo puedes cambiar los campos de concepto, observaciones, leyenda, situación, etiquetas, proyecto y fechas. Partidas, importes, cliente y datos fiscales se quedan igual."
 }
