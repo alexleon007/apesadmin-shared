@@ -2924,6 +2924,8 @@ export type OrderType = {
     orassortmoved?: number;
     /** 1 si alguna partida ya se vendió (total o parcialmente). */
     orhaspartial?: number;
+    /** 1 si trae despiece de Veta (pedido VET o ticket con cortes de caja). */
+    orhascutlist?: number;
     /** 1 si el CFDI se timbra como factura global (público en general). */
     orisglobal?: number;
     /** c_Periodicidad del SAT (01-05). Sólo con orisglobal = 1. */
@@ -3508,6 +3510,7 @@ export type ProductType = {
     prodlength?: number;
     prodwidth?: number;
     prodthickness?: number;
+    prodweight?: number;
     unitPrices: {
         idunit: number;
         unitname: string;
@@ -4154,6 +4157,8 @@ export type SystemSettingsType = {
     /** orders | sales | both. Falta = orders. */
     inventory_assortment_source?: "orders" | "sales" | "both";
     inventory_picking_scanner_only?: boolean;
+    /** Largo, ancho, espesor y peso en la ficha del producto. Falta = true. */
+    f_prod_field_show_measures?: boolean;
     f_order_field_value_date1: string;
     f_order_field_show_date1: boolean;
     f_order_field_value_datetype1: string;
@@ -5286,6 +5291,35 @@ export type VetaOrderCutlistType = {
     edges: VetaEdgeRefType[];
     /** El índice de cada pieza del plan apunta a las piezas sin módulo, en orden. */
     plan: VetaCutPlanType | null;
+};
+/** Cortes en caja: catálogo de Veta; ready = false si no hay conexión Veta. */
+export type PosVetaCatalogType = {
+    ready: boolean;
+    config: VetaConfigType | null;
+    materials: VetaMaterialType[];
+    edges: VetaEdgeType[];
+};
+/** Partida que sale de los cortes; la caja le pone el precio de su lista. */
+export type PosVetaQuoteLineType = {
+    kind: "board" | "edge" | "miter" | "cut";
+    idprod: number;
+    code: string;
+    name: string;
+    idunit: number;
+    unit: string;
+    /** Hojas, metros o cortes, en la unidad base del producto. */
+    quantity: number;
+};
+export type PosVetaQuoteType = {
+    plan: VetaCutPlanType;
+    /** Piezas con el cubrecanto de cada lado resuelto y su medida de corte. */
+    pieces: VetaPieceType[];
+    lines: PosVetaQuoteLineType[];
+};
+/** Lo que manda la caja con el ticket para guardar despiece y plan. */
+export type PosVetaCutsInputType = {
+    pieces: VetaPieceType[];
+    planKey: string;
 };
 export type VetaCheckoutType = {
     url: string;
