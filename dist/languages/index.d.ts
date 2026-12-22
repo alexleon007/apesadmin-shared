@@ -2334,8 +2334,10 @@ export declare const languages: {
         navThemeTopbarStyleHelp: string;
         ncDocsWithoutCfdi: string;
         ncOption01: string;
+        ncOption02: string;
         ncOption03: string;
         ncOption04: string;
+        ncOption06: string;
         ncOption07: string;
         ncPayFormUndefined: string;
         ncRelationTypeRequired: string;
@@ -7052,6 +7054,13 @@ export declare const languages: {
         productionChip: string;
         productionChipReady: string;
         productionChipDelivered: string;
+        cfdiRelations: string;
+        cfdiRelationWithoutUuid: string;
+        cfdiRelationInvalidDocs: string;
+        cfdiRelationInvalidType: string;
+        cfdiRelatedKinship: string;
+        satHelpRelationTypeTitle: string;
+        satHelpRelationTypeBody: string;
     };
     readonly en: {
         aboveMax: string;
@@ -9385,8 +9394,10 @@ export declare const languages: {
         navThemeTopbarStyleHelp: string;
         ncDocsWithoutCfdi: string;
         ncOption01: string;
+        ncOption02: string;
         ncOption03: string;
         ncOption04: string;
+        ncOption06: string;
         ncOption07: string;
         ncPayFormUndefined: string;
         ncRelationTypeRequired: string;
@@ -14103,6 +14114,13 @@ export declare const languages: {
         productionChip: string;
         productionChipReady: string;
         productionChipDelivered: string;
+        cfdiRelations: string;
+        cfdiRelationWithoutUuid: string;
+        cfdiRelationInvalidDocs: string;
+        cfdiRelationInvalidType: string;
+        cfdiRelatedKinship: string;
+        satHelpRelationTypeTitle: string;
+        satHelpRelationTypeBody: string;
     };
     readonly "zh-TW": {
         aboveMax: string;
@@ -16436,8 +16454,10 @@ export declare const languages: {
         navThemeTopbarStyleHelp: string;
         ncDocsWithoutCfdi: string;
         ncOption01: string;
+        ncOption02: string;
         ncOption03: string;
         ncOption04: string;
+        ncOption06: string;
         ncOption07: string;
         ncPayFormUndefined: string;
         ncRelationTypeRequired: string;
@@ -21154,6 +21174,13 @@ export declare const languages: {
         productionChip: string;
         productionChipReady: string;
         productionChipDelivered: string;
+        cfdiRelations: string;
+        cfdiRelationWithoutUuid: string;
+        cfdiRelationInvalidDocs: string;
+        cfdiRelationInvalidType: string;
+        cfdiRelatedKinship: string;
+        satHelpRelationTypeTitle: string;
+        satHelpRelationTypeBody: string;
     };
 };
 export type LanguageKey = keyof typeof languages;

@@ -2330,8 +2330,10 @@
   "navThemeTopbarStyleHelp": "Flotante deja los botones en burbujas sobre el contenido; fija los apoya en una franja sólida, como el carril de la derecha.",
   "ncDocsWithoutCfdi": "Los siguientes documentos no tienen un CFDI timbrado y no pueden relacionarse en una nota de crédito timbrada: {{docs}}",
   "ncOption01": "01 - Nota de crédito de los documentos relacionados",
+  "ncOption02": "02 - Nota de débito de los documentos relacionados",
   "ncOption03": "03 - Devolución de mercancía sobre facturas o traslados",
   "ncOption04": "04 - Sustitución de los CFDI previos",
+  "ncOption06": "06 - Factura generada por los traslados previos",
   "ncOption07": "07 - CFDI por aplicación de anticipo",
   "ncPayFormUndefined": "Una nota de crédito timbrada no puede usar la forma de pago 99 (Por definir)",
   "ncRelationTypeRequired": "Para timbrar la nota de crédito es necesario especificar el tipo de relación",
@@ -7047,5 +7049,12 @@
   "productionSend": "Enviar a producción",
   "productionChip": "Producción: {{stage}}",
   "productionChipReady": "Producción: lista para entregar",
-  "productionChipDelivered": "Producción: entregada"
+  "productionChipDelivered": "Producción: entregada",
+  "cfdiRelations": "CFDI relacionados",
+  "cfdiRelationWithoutUuid": "Para timbrar, todos los documentos relacionados deben tener CFDI. Sin CFDI: {{docs}}",
+  "cfdiRelationInvalidDocs": "Estos documentos no se pueden relacionar (no existen, son de otro cliente o empresa, o no son ventas): {{docs}}",
+  "cfdiRelationInvalidType": "Tipo de relación no válido: {{type}}",
+  "cfdiRelatedKinship": "CFDI relacionado ({{type}})",
+  "satHelpRelationTypeTitle": "¿Qué tipo de relación uso?",
+  "satHelpRelationTypeBody": "04 Sustitución: esta factura reemplaza a otra que después se cancela con motivo 01. 07 Aplicación de anticipo: esta factura descuenta un anticipo que ya se facturó. 02 Nota de débito: esta factura cobra un cargo adicional sobre otra. 06 Factura de traslados previos: factura mercancía que salió con un CFDI de traslado. Si la venta se timbra, cada documento relacionado debe tener CFDI; sin timbrar, la relación solo aparece en el PDF y en Documentos relacionados."
 }

@@ -1269,10 +1269,12 @@ export type CfdiDataType = {
       Importe: number;
     }>;
   };
-  relacionados?: { tipoRelacion: string; uuids: string[] };
+  relacionados?: CfdiRelacionadosType[];
   informacionGlobal?: { periodicidad: string; meses: string; anio: string };
   comercioExterior?: boolean;
 };
+
+export type CfdiRelacionadosType = { tipoRelacion: string; uuids: string[] };
 
 export type CFDIConceptoType = {
   ClaveProdServ: string;
@@ -3388,6 +3390,23 @@ export type RelatedDocType = {
   moneda: string | null;
   uuid: string | null;
 };
+
+export type CfdiRelationInputType = { iddoc: number; reltype: string };
+
+export type CfdiRelationDocType = {
+  iddoc: number;
+  folio: string;
+  doctype: number;
+  stamped: boolean;
+  date: string;
+  total: number;
+  currency: string;
+  status: number;
+  statusname: string;
+  uuid: string;
+};
+
+export type CfdiRelationType = CfdiRelationDocType & { reltype: string };
 
 export type PartyInboxType = {
   idinbox: number;

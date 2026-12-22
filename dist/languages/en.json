@@ -2330,8 +2330,10 @@
     "navThemeTopbarStyleHelp": "Floating keeps the buttons as bubbles over the content; fixed sets them on a solid strip, like the right rail.",
     "ncDocsWithoutCfdi": "The following documents have no stamped CFDI and cannot be related to a stamped credit note: {{docs}}",
     "ncOption01": "01 - Credit note for related documents",
+    "ncOption02": "02 - Debit note for related documents",
     "ncOption03": "03 - Merchandise return on invoices or transfers",
     "ncOption04": "04 - Substitution of previous CFDI",
+    "ncOption06": "06 - Invoice generated from previous transfers",
     "ncOption07": "07 - CFDI for advance payment application",
     "ncPayFormUndefined": "A stamped credit note cannot use payment form 99 (To be defined)",
     "ncRelationTypeRequired": "The relation type must be specified to stamp the credit note",
@@ -7047,5 +7049,12 @@
     "productionSend": "Send to production",
     "productionChip": "Production: {{stage}}",
     "productionChipReady": "Production: ready for delivery",
-    "productionChipDelivered": "Production: delivered"
+    "productionChipDelivered": "Production: delivered",
+    "cfdiRelations": "Related CFDIs",
+    "cfdiRelationWithoutUuid": "To stamp, every related document must have a CFDI. Without CFDI: {{docs}}",
+    "cfdiRelationInvalidDocs": "These documents can't be related (they don't exist, belong to another customer or company, or aren't sales): {{docs}}",
+    "cfdiRelationInvalidType": "Invalid relation type: {{type}}",
+    "cfdiRelatedKinship": "Related CFDI ({{type}})",
+    "satHelpRelationTypeTitle": "Which relation type should I use?",
+    "satHelpRelationTypeBody": "04 Substitution: this invoice replaces another one that is later cancelled with reason 01. 07 Advance application: this invoice deducts an advance that was already invoiced. 02 Debit note: this invoice charges an extra amount on top of another one. 06 Invoice for previous transfers: invoices goods that left with a transfer CFDI. If the sale is stamped, every related document must have a CFDI; unstamped, the relation only shows in the PDF and in Related documents."
 }

@@ -2330,8 +2330,10 @@
     "navThemeTopbarStyleHelp": "浮動樣式讓按鈕以氣泡形式浮在內容上方；固定樣式則將按鈕置於實心橫幅上，與右側欄一致。",
     "ncDocsWithoutCfdi": "下列文件沒有已蓋章的 CFDI，無法關聯至已蓋章的信用票據：{{docs}}",
     "ncOption01": "01 - 關於相關文件的信用票據",
+    "ncOption02": "02 - 關於相關文件的借項票據",
     "ncOption03": "03 - 關於發票或轉移的貨物退貨",
     "ncOption04": "04 - 以前 CFDI 的替代",
+    "ncOption06": "06 - 根據先前轉移產生的發票",
     "ncOption07": "07 - 關於預付款應用的 CFDI",
     "ncPayFormUndefined": "已蓋章的信用票據不能使用付款方式 99（待定）",
     "ncRelationTypeRequired": "信用票據蓋章需指定關聯類型",
@@ -7047,5 +7049,12 @@
     "productionSend": "送往生產",
     "productionChip": "生產：{{stage}}",
     "productionChipReady": "生產：可交貨",
-    "productionChipDelivered": "生產：已交貨"
+    "productionChipDelivered": "生產：已交貨",
+    "cfdiRelations": "相關 CFDI",
+    "cfdiRelationWithoutUuid": "若要蓋章，所有相關文件都必須有 CFDI。沒有 CFDI：{{docs}}",
+    "cfdiRelationInvalidDocs": "這些文件無法建立關聯（不存在、屬於其他客戶或公司，或不是銷售）：{{docs}}",
+    "cfdiRelationInvalidType": "無效的關聯類型：{{type}}",
+    "cfdiRelatedKinship": "相關 CFDI（{{type}}）",
+    "satHelpRelationTypeTitle": "該使用哪種關聯類型？",
+    "satHelpRelationTypeBody": "04 替代：此發票取代另一張之後以原因 01 作廢的發票。07 預付款應用：此發票扣除已開立發票的預付款。02 借項票據：此發票在另一張發票之上收取額外費用。06 先前轉移的發票：為以轉移 CFDI 出貨的商品開立發票。若銷售要蓋章，每份相關文件都必須有 CFDI；未蓋章時，關聯只會顯示在 PDF 與相關文件中。"
 }

@@ -156,6 +156,11 @@ export const CFDI_GLOBAL_PAYMETHOD = "PUE";
 // CP propios, pide su número de registro tributario y su país de residencia.
 export const CFDI_FOREIGN_RFC = "XEXX010101000";
 
+// Relación de una venta con otros CFDI (orders_relations.relationtype_orrel) y
+// las claves de c_TipoRelacion que aplican a un comprobante de ingreso.
+export const CFDI_RELATION = "cfdi";
+export const CFDI_INVOICE_RELATION_TYPES = ["02", "04", "06", "07"] as const;
+
 export const CFDI_GLOBAL_PERIODICITY_OPTIONS: {
   value: string;
   label: string;
