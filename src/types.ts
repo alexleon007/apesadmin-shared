@@ -6426,6 +6426,35 @@ export type WebsitePostType = {
   url: string | null;
 };
 
+export type WebsiteAnnouncementFormatType = "bar" | "banner" | "card";
+export type WebsiteAnnouncementToneType = "primary" | "accent" | "neutral";
+export type WebsiteAnnouncementPhaseType = "draft" | "scheduled" | "active" | "expired";
+
+export type WebsiteAnnouncementType = {
+  id: number;
+  idweb: number;
+  slug: string;
+  format: WebsiteAnnouncementFormatType;
+  title: string;
+  text: string;
+  tag: string;
+  bodyHtml: string;
+  image: WebsiteAssetRefType | null;
+  imageOnly: boolean;
+  buttonLabel: string;
+  buttonUrl: string;
+  tone: WebsiteAnnouncementToneType;
+  /** YYYY-MM-DD, en la zona horaria del sistema; endsOn cuenta completo. */
+  startsOn: string | null;
+  endsOn: string | null;
+  showValidity: boolean;
+  order: number;
+  state: WebsitePostStateType;
+  phase: WebsiteAnnouncementPhaseType;
+  updatedAt: string;
+  url: string | null;
+};
+
 /** Vacío = todas las familias / empresas. */
 export type WebsiteCatalogConfigType = { families: number[]; companies: number[] };
 
