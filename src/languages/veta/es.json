@@ -406,5 +406,7 @@
   "checkoutCancelled": "Cancelaste el pago. Tu pedido sigue aquí; envíalo cuando quieras.",
   "checkoutPending": "Stripe aún no confirma tu pago. En cuanto lo haga, tu pedido aparecerá en Mis pedidos.",
   "checkoutExpired": "La sesión de pago venció. Vuelve a pagar para enviar tu pedido.",
-  "orderCreatedPaidText": "Tu pago quedó registrado y la maderería ya tiene tu pedido."
+  "orderCreatedPaidText": "Tu pago quedó registrado y la maderería ya tiene tu pedido.",
+  "orderProgressTitle": "Avance",
+  "orderProductionCancelled": "Producción cancelada"
 }

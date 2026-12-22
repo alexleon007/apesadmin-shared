@@ -395,5 +395,7 @@
     "checkoutCancelled": "You canceled the payment. Your order is still here; send it whenever you're ready.",
     "checkoutPending": "Stripe hasn't confirmed your payment yet. As soon as it does, your order will show up in My orders.",
     "checkoutExpired": "The payment session expired. Pay again to send your order.",
-    "orderCreatedPaidText": "Your payment was recorded and the lumberyard has your order."
+    "orderCreatedPaidText": "Your payment was recorded and the lumberyard has your order.",
+    "orderProgressTitle": "Progress",
+    "orderProductionCancelled": "Production cancelled"
 }

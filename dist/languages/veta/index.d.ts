@@ -399,6 +399,8 @@ export declare const vetaLanguages: {
         checkoutPending: string;
         checkoutExpired: string;
         orderCreatedPaidText: string;
+        orderProgressTitle: string;
+        orderProductionCancelled: string;
     };
     readonly en: {
         loading: string;
@@ -798,6 +800,8 @@ export declare const vetaLanguages: {
         checkoutPending: string;
         checkoutExpired: string;
         orderCreatedPaidText: string;
+        orderProgressTitle: string;
+        orderProductionCancelled: string;
     };
 };
 export type VetaLanguageKey = keyof typeof vetaLanguages;

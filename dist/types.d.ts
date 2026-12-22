@@ -2734,6 +2734,9 @@ export type ManufactureDetType = {
     statusname: string;
     status2: number;
     status2name: string;
+    /** Etapa de producción del paso; 0 = sin etapa. */
+    idmst?: number;
+    iduser?: number;
 };
 export type ManufactureType = {
     idman: number;
@@ -2751,6 +2754,85 @@ export type ManufactureType = {
     manstatusname: string;
     createdat: string;
     detail: ManufactureDetType[];
+    /** Pedido o ticket de origen; 0 = OP para existencias. */
+    idor?: number;
+    orfolio?: string;
+    deliveredat?: string | null;
+};
+/** Cuándo entra una etapa a una OP que viene de una venta. */
+export type ProductionStageAppliesType = "always" | "cut" | "edge" | "miter" | "route";
+export type ProductionStageType = {
+    idmst: number;
+    name: string;
+    /** Nombre que ve el carpintero en Veta; vacío = el mismo nombre. */
+    publicname: string;
+    public: boolean;
+    applies: ProductionStageAppliesType;
+    color: string;
+    order: number;
+};
+/** off = no se envía nada; manual = lo decide el cajero o usuario; auto = todo se envía. */
+export type ProductionSendModeType = "off" | "manual" | "auto";
+export type ProductionCutSummaryType = {
+    pieces: number;
+    materials: {
+        idprod: number;
+        code: string;
+        name: string;
+        pieces: number;
+        sheets: number;
+    }[];
+    edges: {
+        idprod: number;
+        code: string;
+        name: string;
+        meters: number;
+    }[];
+    miterMeters: number;
+};
+export type ProductionBoardCardType = {
+    idman: number;
+    folio: string;
+    idor: number;
+    orfolio: string;
+    customer: string;
+    project: string;
+    notes: string;
+    whname: string;
+    /** Fecha del pedido de origen (YYYY-MM-DD). */
+    date: string;
+    /** Paso actual; null = ya terminó todos (lista para entregar). */
+    step: {
+        idmand: number;
+        idmst: number;
+        title: string;
+        since: string;
+    } | null;
+    /** Último paso terminado ('' = ninguno): se puede regresar a él. */
+    prevstep: string;
+    products: {
+        prodcode: string;
+        prodname: string;
+        unit: string;
+        quantity: number;
+    }[];
+    cuts: ProductionCutSummaryType | null;
+    /** Cuándo quedó lista para entregar. */
+    readyat?: string;
+};
+export type ProductionBoardType = {
+    now: string;
+    stages: ProductionStageType[];
+    cards: ProductionBoardCardType[];
+};
+/** Avance de producción de un pedido o ticket. */
+export type OrderProductionType = {
+    idman: number;
+    folio: string;
+    /** Etapa actual; vacío si ya está lista. */
+    stage: string;
+    ready: boolean;
+    delivered: boolean;
 };
 export type MenuItemType = {
     idmm: number;
@@ -2926,6 +3008,9 @@ export type OrderType = {
     orhaspartial?: number;
     /** 1 si trae despiece de Veta (pedido VET o ticket con cortes de caja). */
     orhascutlist?: number;
+    orproduction?: OrderProductionType | null;
+    /** Tiene algo que producir (despiece o productos con ruta) y aún no tiene OP. */
+    orproducible?: boolean;
     /** 1 si el CFDI se timbra como factura global (público en general). */
     orisglobal?: number;
     /** c_Periodicidad del SAT (01-05). Sólo con orisglobal = 1. */
@@ -3511,6 +3596,8 @@ export type ProductType = {
     prodwidth?: number;
     prodthickness?: number;
     prodweight?: number;
+    /** Tiene ruta de producción con alguna etapa. */
+    prodroute?: boolean;
     unitPrices: {
         idunit: number;
         unitname: string;
@@ -4159,6 +4246,7 @@ export type SystemSettingsType = {
     inventory_picking_scanner_only?: boolean;
     /** Largo, ancho, espesor y peso en la ficha del producto. Falta = true. */
     f_prod_field_show_measures?: boolean;
+    production_send_mode?: ProductionSendModeType;
     f_order_field_value_date1: string;
     f_order_field_show_date1: boolean;
     f_order_field_value_datetype1: string;
@@ -4825,6 +4913,8 @@ export type VetaConfigType = {
     miter: VetaPricedItemType | null;
     /** Servicio de corte por pasada (cortes del plan); null = la maderería no lo cobra. */
     cut?: VetaPricedItemType | null;
+    /** Etapas de producción visibles para el carpintero, en orden. */
+    stages?: string[];
 };
 /** Ajustes de corte de la maderería (conexión Veta). Medidas en mm. */
 export type VetaCutSettingsType = {
@@ -5251,6 +5341,18 @@ export type VetaOrderSummaryType = {
     currency: string;
     status: VetaOrderStatusType;
     payment: VetaPaymentStatusType;
+    /** null = el pedido no está en producción. */
+    production?: VetaProductionType | null;
+};
+/** paid, received, ready y delivered son hitos fijos; stage = etapa pública de la maderería. */
+export type VetaProductionStageKeyType = "paid" | "received" | "stage" | "ready" | "delivered";
+export type VetaProductionType = {
+    stages: {
+        key: VetaProductionStageKeyType;
+        name: string;
+        done: boolean;
+    }[];
+    cancelled: boolean;
 };
 /** Tablero usado en un pedido (detalle y despiece). Medidas en mm. */
 export type VetaOrderMaterialType = {
