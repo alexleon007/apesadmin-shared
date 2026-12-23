@@ -7708,5 +7708,9 @@
   "analystStatusCash": "Calculating your cash flow…",
   "analystStarterCash": "Will my cash last for the next 8 weeks?",
   "analystStarterRoutes": "Which routes earn me the most and which deliver best?",
-  "analystStarterCosts": "Which costs rose that I have not passed on to prices?"
+  "analystStarterCosts": "Which costs rose that I have not passed on to prices?",
+  "analystStatusQuotes": "Following your quotes…",
+  "analystStatusBreakEven": "Calculating your break-even point…",
+  "analystStarterQuotes": "What share of my quotes gets sold, and in how many days?",
+  "analystStarterBreakEven": "How much do I need to sell per month to avoid a loss?"
 }

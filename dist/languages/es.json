@@ -7708,5 +7708,9 @@
     "analystStatusCash": "Calculando tu flujo de efectivo…",
     "analystStarterCash": "¿Me alcanza el dinero para las próximas 8 semanas?",
     "analystStarterRoutes": "¿Qué rutas me dejan más y cuáles entregan mejor?",
-    "analystStarterCosts": "¿Qué costos subieron y no he pasado al precio?"
+    "analystStarterCosts": "¿Qué costos subieron y no he pasado al precio?",
+    "analystStatusQuotes": "Siguiendo tus cotizaciones…",
+    "analystStatusBreakEven": "Calculando tu punto de equilibrio…",
+    "analystStarterQuotes": "¿Qué parte de mis cotizaciones se vende y en cuántos días?",
+    "analystStarterBreakEven": "¿Cuánto tengo que vender al mes para no perder?"
 }

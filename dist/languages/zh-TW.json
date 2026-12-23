@@ -7708,5 +7708,9 @@
     "analystStatusCash": "正在計算您的現金流…",
     "analystStarterCash": "我的資金足夠支撐未來 8 週嗎？",
     "analystStarterRoutes": "哪些路線獲利最多？哪些配送最佳？",
-    "analystStarterCosts": "哪些成本上漲了，但我還沒反映在售價上？"
+    "analystStarterCosts": "哪些成本上漲了，但我還沒反映在售價上？",
+    "analystStatusQuotes": "正在追蹤您的報價單…",
+    "analystStatusBreakEven": "正在計算您的損益平衡點…",
+    "analystStarterQuotes": "我的報價單有多少成交？需要幾天？",
+    "analystStarterBreakEven": "我每月需要銷售多少才不會虧損？"
 }
