@@ -7702,5 +7702,11 @@
   "accExpensesHelp": "Each expense uses the account of its subclass. If there is none, it uses the one of its class; otherwise, the expense account in General information.",
   "accNoExpenseClasses": "There are no purchase classes yet. Create them when recording an expense.",
   "accOriginalBalance": "Balance in its currency",
-  "accEntryCurrencyHelp": "Debits and credits are entered in pesos. Choose another currency if the entry moves an account in dollars or another currency; the exchange rate stores the original amount."
+  "accEntryCurrencyHelp": "Debits and credits are entered in pesos. Choose another currency if the entry moves an account in dollars or another currency; the exchange rate stores the original amount.",
+  "analystStatusRoutes": "Reviewing your routes…",
+  "analystStatusCosts": "Comparing costs and prices…",
+  "analystStatusCash": "Calculating your cash flow…",
+  "analystStarterCash": "Will my cash last for the next 8 weeks?",
+  "analystStarterRoutes": "Which routes earn me the most and which deliver best?",
+  "analystStarterCosts": "Which costs rose that I have not passed on to prices?"
 }

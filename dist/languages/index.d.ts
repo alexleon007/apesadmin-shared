@@ -7707,6 +7707,12 @@ export declare const languages: {
         accNoExpenseClasses: string;
         accOriginalBalance: string;
         accEntryCurrencyHelp: string;
+        analystStatusRoutes: string;
+        analystStatusCosts: string;
+        analystStatusCash: string;
+        analystStarterCash: string;
+        analystStarterRoutes: string;
+        analystStarterCosts: string;
     };
     readonly en: {
         aboveMax: string;
@@ -15413,6 +15419,12 @@ export declare const languages: {
         accNoExpenseClasses: string;
         accOriginalBalance: string;
         accEntryCurrencyHelp: string;
+        analystStatusRoutes: string;
+        analystStatusCosts: string;
+        analystStatusCash: string;
+        analystStarterCash: string;
+        analystStarterRoutes: string;
+        analystStarterCosts: string;
     };
     readonly "zh-TW": {
         aboveMax: string;
@@ -23119,6 +23131,12 @@ export declare const languages: {
         accNoExpenseClasses: string;
         accOriginalBalance: string;
         accEntryCurrencyHelp: string;
+        analystStatusRoutes: string;
+        analystStatusCosts: string;
+        analystStatusCash: string;
+        analystStarterCash: string;
+        analystStarterRoutes: string;
+        analystStarterCosts: string;
     };
 };
 export type LanguageKey = keyof typeof languages;

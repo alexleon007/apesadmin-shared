@@ -7702,5 +7702,11 @@
   "accExpensesHelp": "Cada gasto usa la cuenta de su subclase. Si no tiene, usa la de su clase; si tampoco, la cuenta de gastos de Información general.",
   "accNoExpenseClasses": "Todavía no hay clases de compra. Créalas al capturar un gasto.",
   "accOriginalBalance": "Saldo en su moneda",
-  "accEntryCurrencyHelp": "Los cargos y abonos se capturan en pesos. Elige otra moneda si la póliza mueve una cuenta en dólares u otra divisa; el tipo de cambio guarda el importe original."
+  "accEntryCurrencyHelp": "Los cargos y abonos se capturan en pesos. Elige otra moneda si la póliza mueve una cuenta en dólares u otra divisa; el tipo de cambio guarda el importe original.",
+  "analystStatusRoutes": "Revisando tus rutas…",
+  "analystStatusCosts": "Comparando costos y precios…",
+  "analystStatusCash": "Calculando tu flujo de efectivo…",
+  "analystStarterCash": "¿Me alcanza el dinero para las próximas 8 semanas?",
+  "analystStarterRoutes": "¿Qué rutas me dejan más y cuáles entregan mejor?",
+  "analystStarterCosts": "¿Qué costos subieron y no he pasado al precio?"
 }
