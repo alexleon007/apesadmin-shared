@@ -9629,3 +9629,140 @@ export type PermissionChangeType = {
   access?: PermissionAccessType;
   actions?: Record<string, ActionUserValueType>;
 };
+
+export type TaxRegimeType =
+  | "resicoPf"
+  | "resicoPm"
+  | "general"
+  | "business"
+  | "other";
+
+export type TaxConceptType =
+  | "incomeCash"
+  | "incomeInvoiced"
+  | "creditNotes"
+  | "exemptIncome"
+  | "expensesPaid"
+  | "investments"
+  | "notDeductible"
+  | "vatCredit"
+  | "payroll"
+  | "withheldByClients"
+  | "withheldToOthers"
+  | "openExpenses"
+  | "openSales"
+  | "cancelledSuppliers";
+
+export type TaxLineType = {
+  key: string;
+  op: "base" | "add" | "sub" | "rate" | "subtotal" | "total" | "info";
+  amount: number;
+  format?: "percent" | "factor";
+  concept?: TaxConceptType;
+  /** Suma de enero al mes consultado. */
+  cumulative?: boolean;
+};
+
+export type TaxSettingsType = {
+  coefficient: number | null;
+  /** Coeficiente de enero y febrero; vacío = el mismo de todo el año. */
+  coefficientPrev: number | null;
+  losses: number;
+  prevIncome: number | null;
+  prevDeductions: number | null;
+  vatCredit: number;
+  vatFlat: boolean;
+  limitsExempt: boolean;
+};
+
+export type TaxPeriodType = {
+  otherIncome: number;
+  otherDeductions: number;
+  ptu: number;
+  otherVat: number;
+  otherIsr: number;
+  isrPaid: number | null;
+  vatPaid: number | null;
+  whPaid: number | null;
+  filedAt: string;
+  notes: string;
+};
+
+export type TaxMonthType = {
+  month: number;
+  partial: boolean;
+  cfdis: number;
+  dueDate: string;
+  isr: {
+    amount: number | null;
+    missing?: "coefficient";
+    lines: TaxLineType[];
+  };
+  vat: { amount: number; credit: number; lines: TaxLineType[] };
+  withholdings: { amount: number; lines: TaxLineType[] };
+  total: number | null;
+  period: TaxPeriodType;
+};
+
+export type TaxRecommendationType = {
+  key: string;
+  level: "danger" | "warning" | "info";
+  amount?: number;
+  count?: number;
+  params?: Record<string, string | number>;
+  /** CFDI que respaldan el aviso. */
+  concept?: TaxConceptType;
+  cumulative?: boolean;
+  docs?: { type: "order" | "payment"; id: number; folio: string; amount: number }[];
+};
+
+export type TaxSummaryType = {
+  idcmp: number;
+  cmpname: string;
+  cmprfc: string;
+  regimeCode: number;
+  regime: TaxRegimeType;
+  year: number;
+  month: number;
+  years: number[];
+  tariffYear: number;
+  vatFlatAvailable: boolean;
+  canEdit: boolean;
+  settings: TaxSettingsType;
+  months: TaxMonthType[];
+  recommendations: TaxRecommendationType[];
+  data: {
+    cfdis: number;
+    pending: number;
+    unreadable: number;
+    lastIssued: string;
+    lastReceived: string;
+    syncedTo: string;
+    autoDownload: boolean;
+    hasFiel: boolean;
+  };
+};
+
+export type TaxConceptRowType = {
+  idscf: number;
+  uuid: string;
+  cfditype: string;
+  folio: string;
+  date: string;
+  name: string;
+  rfc: string;
+  /** Factura que paga o corrige este CFDI. */
+  source: string;
+  base: number;
+  vat: number;
+  withheld: number;
+  reason: "" | "s01" | "personal" | "cash";
+};
+
+export type TaxImportResultType = {
+  files: number;
+  imported: number;
+  known: number;
+  otherRfc: number;
+  failed: number;
+};
