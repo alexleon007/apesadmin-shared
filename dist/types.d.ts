@@ -8386,5 +8386,58 @@ export type AnalystFindingsType = {
     email: boolean;
     mailReady: boolean;
 };
+export type PermissionTargetType = "user" | "profile";
+/** 0 según perfil (o sin acceso), 1 permitido, 2 bloqueado. */
+export type PermissionAccessType = 0 | 1 | 2;
+export type PermissionActionDefType = {
+    label: string;
+    fields?: ActionFieldType[];
+    danger?: boolean;
+};
+export type PermissionGrantType = {
+    access: PermissionAccessType;
+    actions: Record<string, ActionUserValueType>;
+};
+export type PermissionMenuType = {
+    idmm: number;
+    group: string;
+    idmm2: number;
+    name: string;
+    link: string;
+    actions: Record<string, PermissionActionDefType>;
+};
+export type PermissionMenuGrantType = PermissionMenuType & {
+    own: PermissionGrantType;
+    profile: PermissionGrantType | null;
+};
+export type PermissionTargetInfoType = {
+    target: PermissionTargetType;
+    id: number;
+    name: string;
+    username: string;
+    idprofile: number;
+    profileName: string;
+    /** Usuarios activos que tienen el perfil. */
+    users: number;
+};
+export type TargetPermissionsType = PermissionTargetInfoType & {
+    menus: PermissionMenuGrantType[];
+};
+export type MenuPermissionsEntryType = PermissionTargetInfoType & {
+    own: PermissionGrantType;
+    profile: PermissionGrantType | null;
+};
+export type MenuPermissionsType = {
+    menu: PermissionMenuType;
+    users: MenuPermissionsEntryType[];
+    profiles: MenuPermissionsEntryType[];
+};
+export type PermissionChangeType = {
+    target: PermissionTargetType;
+    id: number;
+    idmm2: number;
+    access?: PermissionAccessType;
+    actions?: Record<string, ActionUserValueType>;
+};
 export {};
 //# sourceMappingURL=types.d.ts.map
