@@ -9518,8 +9518,20 @@ export type AnalystCatalogMetricType = AnalystMetricInfoType & {
   snapshot: boolean;
 };
 
+export type AnalystCalculationType = {
+  key: string;
+  group: string;
+  label: string;
+  purpose: string;
+  method: string;
+  needs?: string;
+  technique?: string;
+  formulas?: string[];
+};
+
 export type AnalystCatalogType = {
   today: string;
+  calculations: AnalystCalculationType[];
   metrics: AnalystCatalogMetricType[];
   dimensions: { key: string; label: string }[];
   granularities: string[];
