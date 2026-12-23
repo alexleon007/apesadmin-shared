@@ -7160,6 +7160,15 @@ export declare const languages: {
         analystStarterExpenses: string;
         analystStarterPurchases: string;
         analystStarterInventory: string;
+        analystBetween: string;
+        analystStatusForecast: string;
+        analystStatusCustomers: string;
+        analystStatusCollections: string;
+        analystStarterForecast: string;
+        analystStarterRisk: string;
+        analystStarterCollections: string;
+        brvOutlookForecast: string;
+        brvOutlookError: string;
     };
     readonly en: {
         aboveMax: string;
@@ -14319,6 +14328,15 @@ export declare const languages: {
         analystStarterExpenses: string;
         analystStarterPurchases: string;
         analystStarterInventory: string;
+        analystBetween: string;
+        analystStatusForecast: string;
+        analystStatusCustomers: string;
+        analystStatusCollections: string;
+        analystStarterForecast: string;
+        analystStarterRisk: string;
+        analystStarterCollections: string;
+        brvOutlookForecast: string;
+        brvOutlookError: string;
     };
     readonly "zh-TW": {
         aboveMax: string;
@@ -21478,6 +21496,15 @@ export declare const languages: {
         analystStarterExpenses: string;
         analystStarterPurchases: string;
         analystStarterInventory: string;
+        analystBetween: string;
+        analystStatusForecast: string;
+        analystStatusCustomers: string;
+        analystStatusCollections: string;
+        analystStarterForecast: string;
+        analystStarterRisk: string;
+        analystStarterCollections: string;
+        brvOutlookForecast: string;
+        brvOutlookError: string;
     };
 };
 export type LanguageKey = keyof typeof languages;

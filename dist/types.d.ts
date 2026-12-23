@@ -5877,6 +5877,11 @@ export type ChartConfig = {
     layout?: "horizontal" | "vertical";
     stacked?: boolean;
     valueFormat?: ValueFormat;
+    band?: {
+        low: string;
+        high: string;
+        name: string;
+    };
 };
 export type ChartCustomGroup = {
     name: string;
@@ -6009,6 +6014,7 @@ export type LineConfig = {
     dataKey: string;
     stroke: string;
     name: string;
+    dashed?: boolean;
 };
 export type RadarConfig = {
     dataKey: string;
@@ -7325,7 +7331,10 @@ export type BusinessReviewOutlookType = {
     end: string;
     amount: number;
     changePct: number | null;
-    method: "seasonal" | "trend";
+    method: "seasonal" | "trend" | "forecast";
+    low?: number;
+    high?: number;
+    errorPct?: number | null;
     basisAmount: number;
     growthPct: number | null;
     months: number;
@@ -8234,7 +8243,13 @@ export type AnalystChartBlockType = AnalystBlockBase & {
     series: {
         key: string;
         label: string;
+        dashed?: boolean;
     }[];
+    band?: {
+        low: string;
+        high: string;
+        label: string;
+    };
     format?: ValueFormat;
     data: Record<string, string | number | null>[];
 };
@@ -8243,6 +8258,8 @@ export type AnalystKpiType = {
     label: string;
     value: number | null;
     format: ValueFormat;
+    low?: number;
+    high?: number;
     previous?: number | null;
     change?: number | null;
     changeUnit?: "percent" | "points";

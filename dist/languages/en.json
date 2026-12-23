@@ -7155,5 +7155,14 @@
     "analystStarterOverdue": "Who holds most of my overdue receivables?",
     "analystStarterExpenses": "Which expenses grew the most this year?",
     "analystStarterPurchases": "Which suppliers do I buy the most from this year?",
-    "analystStarterInventory": "Which families hold the value of my inventory?"
+    "analystStarterInventory": "Which families hold the value of my inventory?",
+    "analystBetween": "Between {{low}} and {{high}}",
+    "analystStatusForecast": "Forecasting {{metric}}…",
+    "analystStatusCustomers": "Reviewing your customers' behavior…",
+    "analystStatusCollections": "Estimating how much you will be paid…",
+    "analystStarterForecast": "How much will I sell over the next 3 months?",
+    "analystStarterRisk": "Which customers might stop buying from me?",
+    "analystStarterCollections": "How much will I be paid over the next 4 weeks?",
+    "brvOutlookForecast": "It will most likely land between {{low}} and {{high}}, based on your last {{months}} months.",
+    "brvOutlookError": "This estimate is usually off by {{error}} per month."
 }

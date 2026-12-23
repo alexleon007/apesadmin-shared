@@ -7155,5 +7155,14 @@
   "analystStarterOverdue": "我的逾期應收帳款集中在誰身上？",
   "analystStarterExpenses": "今年哪些費用增加最多？",
   "analystStarterPurchases": "今年我向哪些供應商採購最多？",
-  "analystStarterInventory": "我的庫存價值集中在哪些系列？"
+  "analystStarterInventory": "我的庫存價值集中在哪些系列？",
+  "analystBetween": "介於 {{low}} 與 {{high}} 之間",
+  "analystStatusForecast": "正在預測{{metric}}…",
+  "analystStatusCustomers": "正在檢視客戶行為…",
+  "analystStatusCollections": "正在估算收款金額…",
+  "analystStarterForecast": "未來 3 個月我會賣多少？",
+  "analystStarterRisk": "哪些客戶可能不再向我購買？",
+  "analystStarterCollections": "未來 4 週我會收到多少款項？",
+  "brvOutlookForecast": "依據最近 {{months}} 個月，最可能介於 {{low}} 與 {{high}} 之間。",
+  "brvOutlookError": "此估算每月通常誤差 {{error}}。"
 }

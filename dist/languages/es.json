@@ -7155,5 +7155,14 @@
     "analystStarterOverdue": "¿Quién concentra mi cartera vencida?",
     "analystStarterExpenses": "¿En qué gastos aumenté más este año?",
     "analystStarterPurchases": "¿A qué proveedores les compro más este año?",
-    "analystStarterInventory": "¿En qué familias está el valor de mi inventario?"
+    "analystStarterInventory": "¿En qué familias está el valor de mi inventario?",
+    "analystBetween": "Entre {{low}} y {{high}}",
+    "analystStatusForecast": "Calculando el pronóstico de {{metric}}…",
+    "analystStatusCustomers": "Revisando el comportamiento de tus clientes…",
+    "analystStatusCollections": "Calculando cuánto te van a pagar…",
+    "analystStarterForecast": "¿Cuánto voy a vender en los próximos 3 meses?",
+    "analystStarterRisk": "¿Qué clientes podrían dejar de comprarme?",
+    "analystStarterCollections": "¿Cuánto me van a pagar en las próximas 4 semanas?",
+    "brvOutlookForecast": "Lo más probable es que quede entre {{low}} y {{high}}, según tus últimos {{months}} meses.",
+    "brvOutlookError": "Este cálculo suele fallar {{error}} por mes."
 }
