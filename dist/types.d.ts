@@ -5882,6 +5882,7 @@ export type ChartConfig = {
         high: string;
         name: string;
     };
+    bridge?: boolean;
 };
 export type ChartCustomGroup = {
     name: string;
@@ -8239,6 +8240,7 @@ export type AnalystChartBlockType = AnalystBlockBase & {
     type: "chart";
     chart: "bar" | "line" | "area";
     layout?: "horizontal" | "vertical";
+    bridge?: boolean;
     xKey: string;
     series: {
         key: string;

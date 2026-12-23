@@ -6532,6 +6532,7 @@ export type ChartConfig = {
   stacked?: boolean;
   valueFormat?: ValueFormat;
   band?: { low: string; high: string; name: string };
+  bridge?: boolean;
 };
 
 export type ChartCustomGroup = {
@@ -9415,6 +9416,7 @@ export type AnalystChartBlockType = AnalystBlockBase & {
   type: "chart";
   chart: "bar" | "line" | "area";
   layout?: "horizontal" | "vertical";
+  bridge?: boolean;
   xKey: string;
   series: { key: string; label: string; dashed?: boolean }[];
   band?: { low: string; high: string; label: string };

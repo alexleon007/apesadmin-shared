@@ -7169,6 +7169,13 @@ export declare const languages: {
         analystStarterCollections: string;
         brvOutlookForecast: string;
         brvOutlookError: string;
+        analystStatusPrices: string;
+        analystStatusStock: string;
+        analystStatusTogether: string;
+        analystStarterReorder: string;
+        analystStarterIdle: string;
+        analystStarterPrices: string;
+        analystStarterTogether: string;
     };
     readonly en: {
         aboveMax: string;
@@ -14337,6 +14344,13 @@ export declare const languages: {
         analystStarterCollections: string;
         brvOutlookForecast: string;
         brvOutlookError: string;
+        analystStatusPrices: string;
+        analystStatusStock: string;
+        analystStatusTogether: string;
+        analystStarterReorder: string;
+        analystStarterIdle: string;
+        analystStarterPrices: string;
+        analystStarterTogether: string;
     };
     readonly "zh-TW": {
         aboveMax: string;
@@ -21505,6 +21519,13 @@ export declare const languages: {
         analystStarterCollections: string;
         brvOutlookForecast: string;
         brvOutlookError: string;
+        analystStatusPrices: string;
+        analystStatusStock: string;
+        analystStatusTogether: string;
+        analystStarterReorder: string;
+        analystStarterIdle: string;
+        analystStarterPrices: string;
+        analystStarterTogether: string;
     };
 };
 export type LanguageKey = keyof typeof languages;

@@ -7164,5 +7164,12 @@
   "analystStarterRisk": "¿Qué clientes podrían dejar de comprarme?",
   "analystStarterCollections": "¿Cuánto me van a pagar en las próximas 4 semanas?",
   "brvOutlookForecast": "Lo más probable es que quede entre {{low}} y {{high}}, según tus últimos {{months}} meses.",
-  "brvOutlookError": "Este cálculo suele fallar {{error}} por mes."
+  "brvOutlookError": "Este cálculo suele fallar {{error}} por mes.",
+  "analystStatusPrices": "Midiendo cómo responden tus ventas al precio…",
+  "analystStatusStock": "Revisando tu inventario…",
+  "analystStatusTogether": "Buscando qué se compra junto…",
+  "analystStarterReorder": "¿Qué productos me toca comprar y cuánto pido?",
+  "analystStarterIdle": "¿Cuánto dinero tengo detenido en inventario?",
+  "analystStarterPrices": "¿En qué productos puedo subir el precio?",
+  "analystStarterTogether": "¿Qué productos se compran juntos?"
 }

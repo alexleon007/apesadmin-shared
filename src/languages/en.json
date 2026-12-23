@@ -7164,5 +7164,12 @@
   "analystStarterRisk": "Which customers might stop buying from me?",
   "analystStarterCollections": "How much will I be paid over the next 4 weeks?",
   "brvOutlookForecast": "It will most likely land between {{low}} and {{high}}, based on your last {{months}} months.",
-  "brvOutlookError": "This estimate is usually off by {{error}} per month."
+  "brvOutlookError": "This estimate is usually off by {{error}} per month.",
+  "analystStatusPrices": "Measuring how your sales respond to price…",
+  "analystStatusStock": "Reviewing your inventory…",
+  "analystStatusTogether": "Finding what is bought together…",
+  "analystStarterReorder": "Which products should I reorder, and how much?",
+  "analystStarterIdle": "How much money is tied up in inventory?",
+  "analystStarterPrices": "Which products could take a price increase?",
+  "analystStarterTogether": "Which products are bought together?"
 }

@@ -7164,5 +7164,12 @@
     "analystStarterRisk": "哪些客戶可能不再向我購買？",
     "analystStarterCollections": "未來 4 週我會收到多少款項？",
     "brvOutlookForecast": "依據最近 {{months}} 個月，最可能介於 {{low}} 與 {{high}} 之間。",
-    "brvOutlookError": "此估算每月通常誤差 {{error}}。"
+    "brvOutlookError": "此估算每月通常誤差 {{error}}。",
+    "analystStatusPrices": "正在衡量銷售對價格的反應…",
+    "analystStatusStock": "正在檢視庫存…",
+    "analystStatusTogether": "正在尋找一起購買的產品…",
+    "analystStarterReorder": "我該補哪些產品？要訂多少？",
+    "analystStarterIdle": "我的庫存積壓了多少資金？",
+    "analystStarterPrices": "哪些產品可以調漲價格？",
+    "analystStarterTogether": "哪些產品會一起購買？"
 }
