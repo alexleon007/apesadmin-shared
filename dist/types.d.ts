@@ -2071,7 +2071,7 @@ export type DashboardConfigType = {
 export type DashboardWidgetType = {
     i: string;
     dbId?: number;
-    type: "welcome" | "quickActions" | "kpiGroup" | "report" | "attendance" | "myTickets" | "myActivities" | "myGoals" | "businessReview";
+    type: "welcome" | "quickActions" | "kpiGroup" | "report" | "attendance" | "myTickets" | "myActivities" | "myGoals" | "businessReview" | "analysis";
     title: string;
     x: number;
     y: number;
@@ -8329,6 +8329,62 @@ export type AnalystDocumentsType = {
     documents: AnalystDocumentType[];
     count: number;
     truncated: boolean;
+};
+export type AnalystCatalogMetricType = AnalystMetricInfoType & {
+    dimensions: string[];
+    snapshot: boolean;
+};
+export type AnalystCatalogType = {
+    today: string;
+    metrics: AnalystCatalogMetricType[];
+    dimensions: {
+        key: string;
+        label: string;
+    }[];
+    granularities: string[];
+};
+export type AnalystDimensionValueType = {
+    id: string | number;
+    name: string;
+};
+export type AnalystDrillType = {
+    name: string;
+    filters: (AnalystDimensionValueType & {
+        field: string;
+    })[];
+    range: AnalystRangeType;
+};
+export type AnalystExploreType = {
+    source: AnalystSourceType;
+    blocks: AnalystBlockType[];
+    drill: AnalystDrillType[];
+};
+export type AnalystFindingType = {
+    idafi: number;
+    week: string;
+    kind: "change" | "risk";
+    tone: "good" | "bad" | "neutral";
+    falling: boolean;
+    impact: number;
+    title: string;
+    detail: string;
+    question: string;
+    block?: AnalystBlockType;
+    explore?: {
+        metric: string;
+        range: AnalystRangeType;
+        filter?: AnalystDimensionValueType & {
+            field: string;
+        };
+    };
+};
+export type AnalystFindingsType = {
+    week: string;
+    reviewed: boolean;
+    findings: AnalystFindingType[];
+    notify: boolean;
+    email: boolean;
+    mailReady: boolean;
 };
 export {};
 //# sourceMappingURL=types.d.ts.map
