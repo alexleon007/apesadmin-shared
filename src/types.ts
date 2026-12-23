@@ -9358,3 +9358,146 @@ export type AccessCredentialsType = {
   devices: { iddev: number; name: string; status: number; error: string }[];
   doors: AccessDoorType[];
 };
+
+export type AnalystCellFormat = "text" | "date" | ValueFormat;
+export type AnalystRangeType = { from: string; to: string };
+
+export type AnalystFilterType = {
+  field: string;
+  values: (string | number)[];
+  exclude?: boolean;
+};
+
+export type AnalystMetricInfoType = {
+  key: string;
+  label: string;
+  unit: "money" | "count" | "quantity" | "percent";
+  definition: string;
+};
+
+export type AnalystSourceType = {
+  metrics: AnalystMetricInfoType[];
+  range: AnalystRangeType;
+  compare?: AnalystRangeType;
+  filters: AnalystFilterType[];
+  filterText: { label: string; values: string[]; exclude?: boolean }[];
+  notes: string[];
+  tool: string;
+  input: Record<string, unknown>;
+};
+
+export type AnalystShowType = {
+  kind: "kpis" | "chart" | "table";
+  title: string;
+  chart?: "bar" | "line" | "area";
+  metrics?: string[];
+  part?: string;
+};
+
+type AnalystBlockBase = {
+  title: string;
+  source?: AnalystSourceType;
+  show?: AnalystShowType;
+};
+
+export type AnalystTableBlockType = AnalystBlockBase & {
+  type: "table";
+  columns: { key: string; label: string; format?: AnalystCellFormat }[];
+  rows: Record<string, string | number | null>[];
+};
+
+export type AnalystChartBlockType = AnalystBlockBase & {
+  type: "chart";
+  chart: "bar" | "line" | "area";
+  layout?: "horizontal" | "vertical";
+  xKey: string;
+  series: { key: string; label: string }[];
+  format?: ValueFormat;
+  data: Record<string, string | number | null>[];
+};
+
+export type AnalystKpiType = {
+  key: string;
+  label: string;
+  value: number | null;
+  format: ValueFormat;
+  previous?: number | null;
+  change?: number | null;
+  changeUnit?: "percent" | "points";
+  goodWhen: "up" | "down" | "neutral";
+};
+
+export type AnalystKpisBlockType = AnalystBlockBase & {
+  type: "kpis";
+  items: AnalystKpiType[];
+};
+
+export type AnalystBlockType =
+  | AnalystTableBlockType
+  | AnalystChartBlockType
+  | AnalystKpisBlockType;
+
+export type AnalystPartType = { type: "text"; text: string } | AnalystBlockType;
+
+export type AnalystMessageStatusType = "streaming" | "done" | "stopped" | "error";
+
+export type AnalystMessageType = {
+  id: string;
+  role: "user" | "assistant";
+  createdAt: string;
+  parts: AnalystPartType[];
+  suggestions?: string[];
+  status?: AnalystMessageStatusType;
+  statusText?: string;
+  errorText?: string;
+  unverified?: string[];
+};
+
+export type AnalystThreadItemType = {
+  idath: number;
+  title: string;
+  createdat: string;
+  updatedat: string;
+  running: boolean;
+};
+
+export type AnalystThreadType = AnalystThreadItemType & {
+  messages: AnalystMessageType[];
+};
+
+export type AnalystEventType = {
+  type: "analyst_event";
+  idath: number;
+  status?: string;
+  finished?: boolean;
+};
+
+export type AnalystSavedType = {
+  idasv: number;
+  title: string;
+  createdat: string;
+};
+
+export type AnalystAccessType = {
+  allowed: boolean;
+  configured: boolean;
+  starters: string[];
+};
+
+export type AnalystDocumentType = {
+  id: number;
+  kind: string;
+  date: string;
+  folio: string;
+  party: string;
+  value: number;
+};
+
+export type AnalystDocumentsType = {
+  metric: AnalystMetricInfoType;
+  range: AnalystRangeType;
+  table: "orders" | "payments" | "purchaseorders";
+  documents: AnalystDocumentType[];
+  count: number;
+  truncated: boolean;
+};
