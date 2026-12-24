@@ -623,6 +623,7 @@ export declare const languages: {
         cfdiStampInternalError: string;
         cfdiStampMaybeIssued: string;
         cfdiStampUnreachable: string;
+        cfdiStampPending: string;
         cFDIUse: string;
         cfdiUseRequired: string;
         cfdiUUID: string;
@@ -5815,6 +5816,7 @@ export declare const languages: {
         vetaSkpViewHelp: string;
         vetaSkpViewNoPositions: string;
         mcpOAuthEnabled: string;
+        mcpStampEnabled: string;
         oauthConnectTitle: string;
         oauthConnectSubtitle: string;
         oauthApplication: string;
@@ -8389,6 +8391,7 @@ export declare const languages: {
         cfdiStampInternalError: string;
         cfdiStampMaybeIssued: string;
         cfdiStampUnreachable: string;
+        cfdiStampPending: string;
         cFDIUse: string;
         cfdiUseRequired: string;
         cfdiUUID: string;
@@ -13581,6 +13584,7 @@ export declare const languages: {
         vetaSkpViewHelp: string;
         vetaSkpViewNoPositions: string;
         mcpOAuthEnabled: string;
+        mcpStampEnabled: string;
         oauthConnectTitle: string;
         oauthConnectSubtitle: string;
         oauthApplication: string;
@@ -16155,6 +16159,7 @@ export declare const languages: {
         cfdiStampInternalError: string;
         cfdiStampMaybeIssued: string;
         cfdiStampUnreachable: string;
+        cfdiStampPending: string;
         cFDIUse: string;
         cfdiUseRequired: string;
         cfdiUUID: string;
@@ -21347,6 +21352,7 @@ export declare const languages: {
         vetaSkpViewHelp: string;
         vetaSkpViewNoPositions: string;
         mcpOAuthEnabled: string;
+        mcpStampEnabled: string;
         oauthConnectTitle: string;
         oauthConnectSubtitle: string;
         oauthApplication: string;
