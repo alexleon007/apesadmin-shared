@@ -3888,6 +3888,48 @@ export type ProductMediaType = {
     createdat: string;
     url: string;
 };
+export type ProductDocumentKindType = "drawing" | "datasheet" | "certificate" | "manual" | "other";
+export type ProductDocumentScopeType = "sales" | "purchases";
+export type ProductDocumentType = {
+    idpdoc: number;
+    idprod: number;
+    name: string;
+    type: ProductDocumentKindType;
+    insales: boolean;
+    inpurchases: boolean;
+    status: number;
+    version: number;
+    filename: string;
+    path: string;
+    size: number;
+    user: string;
+    versiondate: string;
+};
+export type ProductDocumentHistoryType = {
+    versions: {
+        idpdv: number;
+        number: number;
+        notes: string;
+        filename: string;
+        path: string;
+        size: number;
+        user: string;
+        createdat: string;
+    }[];
+    changes: {
+        idlog: number;
+        event: string;
+        detail: string;
+        user: string;
+        createdat: string;
+    }[];
+};
+export type ProductDocumentAttachmentType = {
+    url: string;
+    filename: string;
+    contentType: string;
+    size: number;
+};
 export type ProductVariableType = {
     variableid: number;
     variablename: string;
