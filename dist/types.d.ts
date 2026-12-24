@@ -1511,6 +1511,7 @@ export type AccountMovementType = {
     idaccount: number;
     accountname: string;
     accountbank: string;
+    idcmp?: number;
     type: string;
     doctype: string;
     concept: string;
@@ -6474,12 +6475,18 @@ export type CreditNoteType = {
     stamperror: string;
     docs: CreditNoteDocType[];
 };
-/** "payment" y "credit" son saldos a favor: de un pago de más o de una nota de crédito. */
-export type AdvanceKindType = "advance" | "payment" | "credit";
+/**
+ * "payment" y "credit" son saldos a favor: de un pago de más o de una nota de crédito.
+ * "deposit" es un depósito que todavía no tiene cliente.
+ */
+export type AdvanceKindType = "advance" | "payment" | "credit" | "deposit";
+/** Cómo entró un depósito no identificado: con su propio ingreso o desde Tesorería. */
+export type AdvanceOriginType = "" | "deposit" | "treasury";
 export type AdvanceType = {
     idadv: number;
     folio: string;
     kind: AdvanceKindType;
+    origin: AdvanceOriginType;
     /** Folio del pago o de la nota de crédito que generó el saldo a favor. */
     source: string;
     idnc: number;
@@ -6536,6 +6543,15 @@ export type AdvanceDocType = {
     paymethod: string;
     stamped: boolean;
 };
+export type DepositMatchType = {
+    iddoc: number;
+    folio: string;
+    idcmer: number;
+    cmername: string;
+    date: string;
+    duedate: string;
+    totaldue: number;
+};
 export type AdvanceApplicationType = {
     idoradv: number;
     idadv: number;
@@ -6568,6 +6584,8 @@ export type AdvancesSummaryType = {
     applicable: number;
     applicablebalances: number;
     pendingcredits: number;
+    deposits: number;
+    unidentified: number;
     actionable: number;
 };
 export type AdvanceCreditsResultType = {
