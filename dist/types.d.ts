@@ -8245,7 +8245,7 @@ export type AccessCredentialsType = {
     }[];
     doors: AccessDoorType[];
 };
-export type AnalystCellFormat = "text" | "date" | ValueFormat;
+export type AnalystCellFormat = "text" | "date" | "amount" | ValueFormat;
 export type AnalystRangeType = {
     from: string;
     to: string;
@@ -8294,6 +8294,7 @@ export type AnalystTableBlockType = AnalystBlockBase & {
         label: string;
         format?: AnalystCellFormat;
     }[];
+    total?: number;
     rows: Record<string, string | number | null>[];
 };
 export type AnalystChartBlockType = AnalystBlockBase & {
@@ -8320,6 +8321,7 @@ export type AnalystKpiType = {
     label: string;
     value: number | null;
     format: ValueFormat;
+    decimals?: number;
     low?: number;
     high?: number;
     previous?: number | null;
@@ -8359,10 +8361,59 @@ export type AnalystThreadType = AnalystThreadItemType & {
     messages: AnalystMessageType[];
 };
 export type AnalystEventType = {
-    type: "analyst_event";
+    type: "analyst_event" | "aura_event";
     idath: number;
     status?: string;
     finished?: boolean;
+};
+export type AuraFactType = {
+    label: string;
+    value: string | number | null;
+    format?: AnalystCellFormat;
+};
+export type AuraCustomerBlockType = {
+    type: "customer";
+    name: string;
+    subtitle: string;
+    facts: AuraFactType[];
+};
+export type AuraProposalKind = "sale" | "expense" | "customer" | "activity" | "log" | "email";
+export type AuraProposalStateType = {
+    status: "pending" | "running" | "done" | "cancelled" | "expired" | "changed" | "replaced" | "review";
+    expiresat: string;
+    folio?: string;
+    iddoc?: number;
+};
+export type AuraProposalBlockType = AuraProposalStateType & {
+    type: "proposal";
+    id: string;
+    ref: string;
+    replaces?: string;
+    kind: AuraProposalKind;
+    doctype?: number;
+    title: string;
+    name: string;
+    facts: AuraFactType[];
+    lines?: Pick<AnalystTableBlockType, "columns" | "rows">;
+    totals?: AuraFactType[];
+    body?: string;
+    notices?: string[];
+};
+export type AuraBlockType = AnalystBlockType | AuraCustomerBlockType;
+export type AuraMessageType = Omit<AnalystMessageType, "parts"> & {
+    parts: ({
+        type: "text";
+        text: string;
+    } | AuraBlockType | AuraProposalBlockType)[];
+    analyst?: string;
+};
+export type AuraThreadType = AnalystThreadItemType & {
+    messages: AuraMessageType[];
+};
+export type AuraAccessType = {
+    configured: boolean;
+    usedPercent: number;
+    starters: string[];
 };
 export type AnalystSavedType = {
     idasv: number;

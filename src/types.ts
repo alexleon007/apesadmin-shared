@@ -9557,21 +9557,66 @@ export type AnalystEventType = {
   finished?: boolean;
 };
 
+export type AuraFactType = {
+  label: string;
+  value: string | number | null;
+  format?: AnalystCellFormat;
+};
+
 export type AuraCustomerBlockType = {
   type: "customer";
   name: string;
   subtitle: string;
-  facts: {
-    label: string;
-    value: string | number | null;
-    format?: AnalystCellFormat;
-  }[];
+  facts: AuraFactType[];
+};
+
+export type AuraProposalKind =
+  | "sale"
+  | "expense"
+  | "customer"
+  | "activity"
+  | "log"
+  | "email";
+
+export type AuraProposalStateType = {
+  status:
+    | "pending"
+    | "running"
+    | "done"
+    | "cancelled"
+    | "expired"
+    | "changed"
+    | "replaced"
+    | "review";
+  expiresat: string;
+  folio?: string;
+  iddoc?: number;
+};
+
+export type AuraProposalBlockType = AuraProposalStateType & {
+  type: "proposal";
+  id: string;
+  ref: string;
+  replaces?: string;
+  kind: AuraProposalKind;
+  doctype?: number;
+  title: string;
+  name: string;
+  facts: AuraFactType[];
+  lines?: Pick<AnalystTableBlockType, "columns" | "rows">;
+  totals?: AuraFactType[];
+  body?: string;
+  notices?: string[];
 };
 
 export type AuraBlockType = AnalystBlockType | AuraCustomerBlockType;
 
 export type AuraMessageType = Omit<AnalystMessageType, "parts"> & {
-  parts: ({ type: "text"; text: string } | AuraBlockType)[];
+  parts: (
+    | { type: "text"; text: string }
+    | AuraBlockType
+    | AuraProposalBlockType
+  )[];
   analyst?: string;
 };
 
