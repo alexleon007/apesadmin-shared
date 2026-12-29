@@ -3941,6 +3941,8 @@
     "templateVariables": "Valores de la plantilla",
     "testConnection": "Probar Conexión",
     "testing": "Probando...",
+    "testStampBannerFull": "TIMBRADO DE PRUEBA: las facturas que timbres no tienen validez fiscal",
+    "testStampBannerShort": "TIMBRADO DE PRUEBA: sin validez fiscal",
     "testStampService": "Timbrado de prueba",
     "text": "Texto",
     "textColor": "Color de texto",

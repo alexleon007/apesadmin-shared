@@ -3945,6 +3945,8 @@ export declare const languages: {
         templateVariables: string;
         testConnection: string;
         testing: string;
+        testStampBannerFull: string;
+        testStampBannerShort: string;
         testStampService: string;
         text: string;
         textColor: string;
@@ -11903,6 +11905,8 @@ export declare const languages: {
         templateVariables: string;
         testConnection: string;
         testing: string;
+        testStampBannerFull: string;
+        testStampBannerShort: string;
         testStampService: string;
         text: string;
         textColor: string;
@@ -19861,6 +19865,8 @@ export declare const languages: {
         templateVariables: string;
         testConnection: string;
         testing: string;
+        testStampBannerFull: string;
+        testStampBannerShort: string;
         testStampService: string;
         text: string;
         textColor: string;

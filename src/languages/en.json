@@ -3941,6 +3941,8 @@
   "templateVariables": "Template values",
   "testConnection": "Test Connection",
   "testing": "Testing...",
+  "testStampBannerFull": "TEST STAMPING: the invoices you stamp have no fiscal validity",
+  "testStampBannerShort": "TEST STAMPING: no fiscal validity",
   "testStampService": "Test Stamp Service",
   "text": "Text",
   "textColor": "Text color",

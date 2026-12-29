@@ -3941,6 +3941,8 @@
   "templateVariables": "範本內容",
   "testConnection": "測試連接",
   "testing": "測試中...",
+  "testStampBannerFull": "測試用電子簽章：您開立的發票不具稅務效力",
+  "testStampBannerShort": "測試用電子簽章：不具稅務效力",
   "testStampService": "測試用電子簽章",
   "text": "文字",
   "textColor": "文字顏色",
