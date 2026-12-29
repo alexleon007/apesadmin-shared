@@ -7812,5 +7812,20 @@
   "prodDocLogVersion": "版本 {{number}}",
   "prodDocLogUpdated": "已編輯文件",
   "prodDocLogDeleted": "已刪除文件",
-  "mailAttachmentSkipped": "未附上 {{name}}：郵件最多可附 {{files}} 個檔案，總計 {{max}} MB"
+  "mailAttachmentSkipped": "未附上 {{name}}：郵件最多可附 {{files}} 個檔案，總計 {{max}} MB",
+  "previewCash": "付現",
+  "previewCreditDays": "{{days}} 天信用",
+  "previewSalePayment": "將在帳戶 {{account}} 登錄一筆 {{amount}} 的付款",
+  "previewSalePaymentNoAccount": "將登錄一筆 {{amount}} 的付款，不影響任何資金帳戶",
+  "previewFullPayment": "將在帳戶 {{account}} 登錄全額付款",
+  "previewFullPaymentNoAccount": "將登錄全額付款，不影響任何資金帳戶",
+  "previewExpensePayment": "將從帳戶 {{account}} 登錄 {{amount}} 的付款",
+  "previewExpensePaymentNoAccount": "將登錄 {{amount}} 的付款，不影響任何資金帳戶",
+  "previewListPricesAsIs": "價目表價格直接採用，不按匯率換算",
+  "previewNoSeries": "未指定序列。可用序列：{{series}}",
+  "previewNoAgents": "尚未指派業務員；請在單據畫面新增",
+  "previewNoTaxes": "未列明稅額",
+  "previewSimilarExpense": "已有相同日期、供應商與總額的費用（ID {{id}}）；請確認並非同一筆",
+  "previewSimilarCustomer": "已有客戶使用相同的 RFC、電子郵件或電話",
+  "recordNotVisible": "找不到記錄，或使用者無權檢視"
 }

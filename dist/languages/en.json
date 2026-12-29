@@ -7812,5 +7812,20 @@
     "prodDocLogVersion": "Version {{number}}",
     "prodDocLogUpdated": "Document edited",
     "prodDocLogDeleted": "Document deleted",
-    "mailAttachmentSkipped": "{{name}} was not attached: emails allow up to {{files}} files and {{max}} MB in total"
+    "mailAttachmentSkipped": "{{name}} was not attached: emails allow up to {{files}} files and {{max}} MB in total",
+    "previewCash": "cash",
+    "previewCreditDays": "{{days}}-day credit",
+    "previewSalePayment": "A payment of {{amount}} will be recorded in the account {{account}}",
+    "previewSalePaymentNoAccount": "A payment of {{amount}} will be recorded without moving any money account",
+    "previewFullPayment": "The full payment will be recorded in the account {{account}}",
+    "previewFullPaymentNoAccount": "The full payment will be recorded without moving any money account",
+    "previewExpensePayment": "The payment of {{amount}} will be recorded from the account {{account}}",
+    "previewExpensePaymentNoAccount": "The payment of {{amount}} will be recorded without moving any money account",
+    "previewListPricesAsIs": "List prices are used as they are, without converting them at the exchange rate",
+    "previewNoSeries": "No series. Available series: {{series}}",
+    "previewNoAgents": "No agents assigned; add them on the document screen",
+    "previewNoTaxes": "No itemized taxes",
+    "previewSimilarExpense": "There is already an expense with the same date, supplier and total (ID {{id}}); make sure it is not the same one",
+    "previewSimilarCustomer": "There is already a customer with that RFC, email or phone",
+    "recordNotVisible": "The record was not found or the user cannot see it"
 }

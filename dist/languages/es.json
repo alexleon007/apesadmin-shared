@@ -7812,5 +7812,20 @@
     "prodDocLogVersion": "Versión {{number}}",
     "prodDocLogUpdated": "Documento editado",
     "prodDocLogDeleted": "Documento eliminado",
-    "mailAttachmentSkipped": "{{name}} no se adjuntó: el correo admite hasta {{files}} archivos y {{max}} MB en total"
+    "mailAttachmentSkipped": "{{name}} no se adjuntó: el correo admite hasta {{files}} archivos y {{max}} MB en total",
+    "previewCash": "contado",
+    "previewCreditDays": "crédito a {{days}} días",
+    "previewSalePayment": "Se registrará un pago de {{amount}} en la cuenta {{account}}",
+    "previewSalePaymentNoAccount": "Se registrará un pago de {{amount}}, sin mover ninguna cuenta de dinero",
+    "previewFullPayment": "Se registrará el pago completo en la cuenta {{account}}",
+    "previewFullPaymentNoAccount": "Se registrará el pago completo, sin mover ninguna cuenta de dinero",
+    "previewExpensePayment": "Se registrará el pago de {{amount}} desde la cuenta {{account}}",
+    "previewExpensePaymentNoAccount": "Se registrará el pago de {{amount}}, sin mover ninguna cuenta de dinero",
+    "previewListPricesAsIs": "Los precios de lista se toman tal cual, sin convertirlos por tipo de cambio",
+    "previewNoSeries": "Sin serie. Series disponibles: {{series}}",
+    "previewNoAgents": "Sin agentes asignados; se agregan en la pantalla",
+    "previewNoTaxes": "Sin impuestos desglosados",
+    "previewSimilarExpense": "Ya hay un gasto con la misma fecha, proveedor y total (ID {{id}}); confirma que no sea el mismo",
+    "previewSimilarCustomer": "Ya hay un cliente con ese RFC, correo o teléfono",
+    "recordNotVisible": "No se encontró el registro o el usuario no lo ve"
 }
