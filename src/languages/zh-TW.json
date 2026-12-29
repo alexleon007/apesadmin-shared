@@ -7943,5 +7943,12 @@
   "bankPdfRereading": "讀取結果不符，正在重新讀取",
   "aiFeature_bank_statement": "PDF 對帳單",
   "bankPdfPages": "選擇包含交易與餘額的頁面",
-  "bankStatementFiles": "對帳單 (.xlsx, .xls, .csv, .pdf)"
+  "bankStatementFiles": "對帳單 (.xlsx, .xls, .csv, .pdf)",
+  "cfdiStampFromScreen": "{{folio}} 有相關 CFDI：請從銷售畫面開立",
+  "cfdiStampVerifying": "開立服務未確認回應。ApesAdmin 會自動查核，請勿重複開立。",
+  "uploadOrdersStampTitle": "開立發票",
+  "uploadOrdersStamping": "正在開立第 {{done}} 張，共 {{total}} 張。請勿關閉此視窗。",
+  "uploadOrdersStamped": "已開立發票：{{count}} / {{total}}",
+  "uploadOrdersNotStamped": "此清單中的銷售已儲存為銷貨憑單。請修正資料後開立，不要重新上傳檔案。",
+  "advanceComplementFailed": "已套用至 {{folio}}，但補充憑證尚未開立。請至「預收款與貸方餘額」的「套用紀錄」開立。原因：{{detail}}"
 }

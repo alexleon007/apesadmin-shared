@@ -7948,6 +7948,13 @@ export declare const languages: {
         aiFeature_bank_statement: string;
         bankPdfPages: string;
         bankStatementFiles: string;
+        cfdiStampFromScreen: string;
+        cfdiStampVerifying: string;
+        uploadOrdersStampTitle: string;
+        uploadOrdersStamping: string;
+        uploadOrdersStamped: string;
+        uploadOrdersNotStamped: string;
+        advanceComplementFailed: string;
     };
     readonly en: {
         aboveMax: string;
@@ -15895,6 +15902,13 @@ export declare const languages: {
         aiFeature_bank_statement: string;
         bankPdfPages: string;
         bankStatementFiles: string;
+        cfdiStampFromScreen: string;
+        cfdiStampVerifying: string;
+        uploadOrdersStampTitle: string;
+        uploadOrdersStamping: string;
+        uploadOrdersStamped: string;
+        uploadOrdersNotStamped: string;
+        advanceComplementFailed: string;
     };
     readonly "zh-TW": {
         aboveMax: string;
@@ -23842,6 +23856,13 @@ export declare const languages: {
         aiFeature_bank_statement: string;
         bankPdfPages: string;
         bankStatementFiles: string;
+        cfdiStampFromScreen: string;
+        cfdiStampVerifying: string;
+        uploadOrdersStampTitle: string;
+        uploadOrdersStamping: string;
+        uploadOrdersStamped: string;
+        uploadOrdersNotStamped: string;
+        advanceComplementFailed: string;
     };
 };
 export type LanguageKey = keyof typeof languages;

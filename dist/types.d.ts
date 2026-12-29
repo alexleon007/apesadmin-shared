@@ -6594,6 +6594,22 @@ export type AdvanceCreditsResultType = {
     failed: number;
     error: string;
 };
+export type AdvanceComplementsResultType = {
+    stamped: number;
+    errors: {
+        folio: string;
+        message: string;
+    }[];
+};
+export type SavedOrderToStampType = {
+    idor: number;
+    folio: string;
+};
+export type SavedOrderStampType = SavedOrderToStampType & {
+    state: "none" | "sending" | "uncertain" | "stamped" | "saved" | "rejected" | "notsent";
+    uuid: string;
+    detail: string;
+};
 export type DetailColumnDef = {
     key: string;
     title: string;

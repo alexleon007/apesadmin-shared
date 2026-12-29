@@ -7943,5 +7943,12 @@
     "bankPdfRereading": "La lectura no cuadró. Leyendo otra vez",
     "aiFeature_bank_statement": "Estado de cuenta en PDF",
     "bankPdfPages": "Elige las páginas con los movimientos y los saldos",
-    "bankStatementFiles": "Estado de cuenta (.xlsx, .xls, .csv, .pdf)"
+    "bankStatementFiles": "Estado de cuenta (.xlsx, .xls, .csv, .pdf)",
+    "cfdiStampFromScreen": "{{folio}} tiene CFDI relacionados: tímbrala desde la pantalla de la venta",
+    "cfdiStampVerifying": "El servicio de timbrado no confirmó la respuesta. ApesAdmin la verifica solo; no la timbres otra vez.",
+    "uploadOrdersStampTitle": "Timbrado de facturas",
+    "uploadOrdersStamping": "Timbrando {{done}} de {{total}}. No cierres esta ventana.",
+    "uploadOrdersStamped": "Facturas timbradas: {{count}} de {{total}}",
+    "uploadOrdersNotStamped": "Las ventas de esta lista ya están guardadas como notas. Corrige el dato y tímbralas; no vuelvas a subir el archivo.",
+    "advanceComplementFailed": "Se aplicó a {{folio}}, pero falta timbrar su complemento. Tímbralo en Anticipos y saldos a favor, Aplicaciones. Motivo: {{detail}}"
 }

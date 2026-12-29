@@ -7943,5 +7943,12 @@
   "bankPdfRereading": "The reading did not match. Reading again",
   "aiFeature_bank_statement": "Bank statement in PDF",
   "bankPdfPages": "Choose the pages with the transactions and balances",
-  "bankStatementFiles": "Bank statement (.xlsx, .xls, .csv, .pdf)"
+  "bankStatementFiles": "Bank statement (.xlsx, .xls, .csv, .pdf)",
+  "cfdiStampFromScreen": "{{folio}} has related CFDIs: stamp it from the sale screen",
+  "cfdiStampVerifying": "The stamping service didn't confirm the response. ApesAdmin checks it on its own; don't stamp it again.",
+  "uploadOrdersStampTitle": "Invoice stamping",
+  "uploadOrdersStamping": "Stamping {{done}} of {{total}}. Don't close this window.",
+  "uploadOrdersStamped": "Invoices stamped: {{count}} of {{total}}",
+  "uploadOrdersNotStamped": "The sales in this list are already saved as sales notes. Fix the data and stamp them; don't upload the file again.",
+  "advanceComplementFailed": "It was applied to {{folio}}, but its complement still needs to be stamped. Stamp it in Advances and credit balances, Applications. Reason: {{detail}}"
 }
