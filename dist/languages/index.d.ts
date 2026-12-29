@@ -7832,6 +7832,10 @@ export declare const languages: {
         previewSimilarExpense: string;
         previewSimilarCustomer: string;
         recordNotVisible: string;
+        notificationsDeleteAll: string;
+        notificationsDeleteConfirm_one: string;
+        notificationsDeleteConfirm: string;
+        notificationGoTo: string;
     };
     readonly en: {
         aboveMax: string;
@@ -15663,6 +15667,10 @@ export declare const languages: {
         previewSimilarExpense: string;
         previewSimilarCustomer: string;
         recordNotVisible: string;
+        notificationsDeleteAll: string;
+        notificationsDeleteConfirm_one: string;
+        notificationsDeleteConfirm: string;
+        notificationGoTo: string;
     };
     readonly "zh-TW": {
         aboveMax: string;
@@ -23494,6 +23502,10 @@ export declare const languages: {
         previewSimilarExpense: string;
         previewSimilarCustomer: string;
         recordNotVisible: string;
+        notificationsDeleteAll: string;
+        notificationsDeleteConfirm_one: string;
+        notificationsDeleteConfirm: string;
+        notificationGoTo: string;
     };
 };
 export type LanguageKey = keyof typeof languages;

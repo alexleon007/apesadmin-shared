@@ -7827,5 +7827,9 @@
   "previewNoTaxes": "No itemized taxes",
   "previewSimilarExpense": "There is already an expense with the same date, supplier and total (ID {{id}}); make sure it is not the same one",
   "previewSimilarCustomer": "There is already a customer with that RFC, email or phone",
-  "recordNotVisible": "The record was not found or the user cannot see it"
+  "recordNotVisible": "The record was not found or the user cannot see it",
+  "notificationsDeleteAll": "Delete all",
+  "notificationsDeleteConfirm_one": "1 notification will be moved to read.",
+  "notificationsDeleteConfirm": "{{count}} notifications will be moved to read.",
+  "notificationGoTo": "Go to screen"
 }

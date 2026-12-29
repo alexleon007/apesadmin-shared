@@ -7827,5 +7827,9 @@
   "previewNoTaxes": "未列明稅額",
   "previewSimilarExpense": "已有相同日期、供應商與總額的費用（ID {{id}}）；請確認並非同一筆",
   "previewSimilarCustomer": "已有客戶使用相同的 RFC、電子郵件或電話",
-  "recordNotVisible": "找不到記錄，或使用者無權檢視"
+  "recordNotVisible": "找不到記錄，或使用者無權檢視",
+  "notificationsDeleteAll": "全部刪除",
+  "notificationsDeleteConfirm_one": "1 則通知將移至已讀。",
+  "notificationsDeleteConfirm": "{{count}} 則通知將移至已讀。",
+  "notificationGoTo": "前往畫面"
 }

@@ -7827,5 +7827,9 @@
   "previewNoTaxes": "Sin impuestos desglosados",
   "previewSimilarExpense": "Ya hay un gasto con la misma fecha, proveedor y total (ID {{id}}); confirma que no sea el mismo",
   "previewSimilarCustomer": "Ya hay un cliente con ese RFC, correo o teléfono",
-  "recordNotVisible": "No se encontró el registro o el usuario no lo ve"
+  "recordNotVisible": "No se encontró el registro o el usuario no lo ve",
+  "notificationsDeleteAll": "Eliminar todas",
+  "notificationsDeleteConfirm_one": "Se moverá 1 notificación a las leídas.",
+  "notificationsDeleteConfirm": "Se moverán {{count}} notificaciones a las leídas.",
+  "notificationGoTo": "Ir a la pantalla"
 }

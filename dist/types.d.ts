@@ -2865,6 +2865,7 @@ export type NotificationType = {
     createdbyName: string;
     deletedat: string;
     createdat: string;
+    url: string;
 };
 export type OptionType = {
     label: string;
