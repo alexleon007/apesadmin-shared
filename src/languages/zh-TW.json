@@ -617,7 +617,7 @@
   "cfdiSeal": "CFD 簽章",
   "cfdiStampError": "CFDI 蓋章時發生錯誤：{{detail}}",
   "cfdiStampInternalError": "準備蓋章時發生內部錯誤。請聯絡客服。",
-  "cfdiStampMaybeIssued": "蓋章服務未及時回應，發票可能已經蓋章。重試前請先向客服確認。",
+  "cfdiStampMaybeIssued": "蓋章服務未確認 CFDI 是否已蓋章。請勿更改任何內容並重試：若已蓋章，將沿用同一份，不會重複。",
   "cfdiStampUnreachable": "無法連線至蓋章服務。",
   "cfdiStampPending": "{{folio}} 的電子發票開立正在進行或尚未確認；在處理完成前無法修改、取消或開立發票",
   "cFDIUse": "CFDI 用途",
@@ -7950,5 +7950,9 @@
   "uploadOrdersStamping": "正在開立第 {{done}} 張，共 {{total}} 張。請勿關閉此視窗。",
   "uploadOrdersStamped": "已開立發票：{{count}} / {{total}}",
   "uploadOrdersNotStamped": "此清單中的銷售已儲存為銷貨憑單。請修正資料後開立，不要重新上傳檔案。",
-  "advanceComplementFailed": "已套用至 {{folio}}，但補充憑證尚未開立。請至「預收款與貸方餘額」的「套用紀錄」開立。原因：{{detail}}"
+  "advanceComplementFailed": "已套用至 {{folio}}，但補充憑證尚未開立。請至「預收款與貸方餘額」的「套用紀錄」開立。原因：{{detail}}",
+  "cfdiUnlinkedTitle": "已蓋章但無對應單據的 CFDI",
+  "cfdiUnlinkedMessage": "已蓋章，但單據未儲存：{{items}}。請在 3 天內以相同內容重新輸入，系統會沿用同一份 CFDI。若交易不再成立，請至 SAT 網站取消。",
+  "cfdiUnconfirmedTitle": "未確認的 CFDI",
+  "cfdiUnconfirmedMessage": "蓋章服務未確認是否已蓋章，且單據未儲存：{{items}}。請在 3 天內以相同內容重新輸入：若已蓋章，將沿用同一份 CFDI。若交易不再成立，請至 SAT 網站確認是否存在並取消。"
 }

@@ -617,7 +617,7 @@
     "cfdiSeal": "Sello CFD",
     "cfdiStampError": "Error al timbrar CFDI: {{detail}}",
     "cfdiStampInternalError": "Ocurrió un error interno al preparar el timbrado. Contacta a soporte.",
-    "cfdiStampMaybeIssued": "El servicio de timbrado no respondió a tiempo y la factura pudo haberse timbrado. Verifica con soporte antes de reintentar.",
+    "cfdiStampMaybeIssued": "El servicio de timbrado no confirmó si el CFDI se timbró. Vuelve a intentarlo sin cambiar nada: si ya estaba timbrado, se usará ese mismo y no se duplicará.",
     "cfdiStampUnreachable": "No se pudo conectar con el servicio de timbrado.",
     "cfdiStampPending": "Un timbrado de {{folio}} está en curso o sin confirmar; no se puede modificar, cancelar ni facturar hasta que se resuelva",
     "cFDIUse": "Uso CFDI",
@@ -7950,5 +7950,9 @@
     "uploadOrdersStamping": "Timbrando {{done}} de {{total}}. No cierres esta ventana.",
     "uploadOrdersStamped": "Facturas timbradas: {{count}} de {{total}}",
     "uploadOrdersNotStamped": "Las ventas de esta lista ya están guardadas como notas. Corrige el dato y tímbralas; no vuelvas a subir el archivo.",
-    "advanceComplementFailed": "Se aplicó a {{folio}}, pero falta timbrar su complemento. Tímbralo en Anticipos y saldos a favor, Aplicaciones. Motivo: {{detail}}"
+    "advanceComplementFailed": "Se aplicó a {{folio}}, pero falta timbrar su complemento. Tímbralo en Anticipos y saldos a favor, Aplicaciones. Motivo: {{detail}}",
+    "cfdiUnlinkedTitle": "CFDI timbrado sin documento",
+    "cfdiUnlinkedMessage": "Se timbró, pero el documento no se guardó: {{items}}. Captúralo otra vez igual en los próximos 3 días y se usará ese mismo CFDI. Si la operación ya no procede, cancélalo en el portal del SAT.",
+    "cfdiUnconfirmedTitle": "CFDI sin confirmar",
+    "cfdiUnconfirmedMessage": "El servicio de timbrado no confirmó si se timbró y el documento no se guardó: {{items}}. Captúralo otra vez igual en los próximos 3 días: si ya estaba timbrado, se usará ese mismo CFDI. Si la operación ya no procede, revisa en el portal del SAT si existe y cancélalo."
 }

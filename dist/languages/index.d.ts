@@ -7955,6 +7955,10 @@ export declare const languages: {
         uploadOrdersStamped: string;
         uploadOrdersNotStamped: string;
         advanceComplementFailed: string;
+        cfdiUnlinkedTitle: string;
+        cfdiUnlinkedMessage: string;
+        cfdiUnconfirmedTitle: string;
+        cfdiUnconfirmedMessage: string;
     };
     readonly en: {
         aboveMax: string;
@@ -15909,6 +15913,10 @@ export declare const languages: {
         uploadOrdersStamped: string;
         uploadOrdersNotStamped: string;
         advanceComplementFailed: string;
+        cfdiUnlinkedTitle: string;
+        cfdiUnlinkedMessage: string;
+        cfdiUnconfirmedTitle: string;
+        cfdiUnconfirmedMessage: string;
     };
     readonly "zh-TW": {
         aboveMax: string;
@@ -23863,6 +23871,10 @@ export declare const languages: {
         uploadOrdersStamped: string;
         uploadOrdersNotStamped: string;
         advanceComplementFailed: string;
+        cfdiUnlinkedTitle: string;
+        cfdiUnlinkedMessage: string;
+        cfdiUnconfirmedTitle: string;
+        cfdiUnconfirmedMessage: string;
     };
 };
 export type LanguageKey = keyof typeof languages;

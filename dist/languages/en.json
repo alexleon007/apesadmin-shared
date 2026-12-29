@@ -617,7 +617,7 @@
     "cfdiSeal": "CFD seal",
     "cfdiStampError": "Error stamping the CFDI: {{detail}}",
     "cfdiStampInternalError": "An internal error occurred while preparing the stamp. Contact support.",
-    "cfdiStampMaybeIssued": "The stamping service did not respond in time and the invoice may have been stamped. Check with support before retrying.",
+    "cfdiStampMaybeIssued": "The stamping service did not confirm whether the CFDI was stamped. Try again without changing anything: if it was already stamped, that same one will be used and it will not be duplicated.",
     "cfdiStampUnreachable": "Could not connect to the stamping service.",
     "cfdiStampPending": "A stamping of {{folio}} is in progress or unconfirmed; it cannot be edited, cancelled or invoiced until it is resolved",
     "cFDIUse": "CFDI Use",
@@ -7950,5 +7950,9 @@
     "uploadOrdersStamping": "Stamping {{done}} of {{total}}. Don't close this window.",
     "uploadOrdersStamped": "Invoices stamped: {{count}} of {{total}}",
     "uploadOrdersNotStamped": "The sales in this list are already saved as sales notes. Fix the data and stamp them; don't upload the file again.",
-    "advanceComplementFailed": "It was applied to {{folio}}, but its complement still needs to be stamped. Stamp it in Advances and credit balances, Applications. Reason: {{detail}}"
+    "advanceComplementFailed": "It was applied to {{folio}}, but its complement still needs to be stamped. Stamp it in Advances and credit balances, Applications. Reason: {{detail}}",
+    "cfdiUnlinkedTitle": "Stamped CFDI without a document",
+    "cfdiUnlinkedMessage": "It was stamped, but the document was not saved: {{items}}. Enter it again exactly the same within the next 3 days and that same CFDI will be used. If the transaction no longer applies, cancel it on the SAT portal.",
+    "cfdiUnconfirmedTitle": "Unconfirmed CFDI",
+    "cfdiUnconfirmedMessage": "The stamping service did not confirm whether it was stamped and the document was not saved: {{items}}. Enter it again exactly the same within the next 3 days: if it was already stamped, that same CFDI will be used. If the transaction no longer applies, check on the SAT portal whether it exists and cancel it."
 }
