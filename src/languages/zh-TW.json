@@ -5883,9 +5883,9 @@
   "oauthReturnsTo": "將返回 {{host}}",
   "oauthReturnsLocal": "這台電腦上的應用程式",
   "oauthScopeRead": "查詢資訊",
-  "oauthScopeReadHint": "查看你在 ApesAdmin 已能看到的內容：客戶、產品、銷售、採購與應收帳款。",
+  "oauthScopeReadHint": "查看你在 ApesAdmin 已能看到的內容：客戶、產品、銷售、採購、應收帳款與銀行存款。",
   "oauthScopeWrite": "建立與修改紀錄",
-  "oauthScopeWriteHint": "以你的名義新增客戶、加入備註並寄送電子郵件。",
+  "oauthScopeWriteHint": "以你的名義新增客戶、登錄銷售、費用與收款、加入備註並寄送電子郵件。",
   "oauthScopeStamp": "向 SAT 開立發票",
   "oauthScopeStampHint": "開立具法律效力的 CFDI。你可以先不開啟，之後再授權。",
   "oauthConnectNote": "此應用程式會使用你在 ApesAdmin 的權限，存取範圍不會超過你本人。你可以隨時在「我的個人資料 > 連線」中撤銷。",
@@ -7936,5 +7936,12 @@
   "bankWithdrawal": "提款或借記",
   "bankSingleAmount": "單欄金額",
   "bankMovementSign": "類型：借記或貸記",
-  "bankOneOfHint": "請指定存款欄或單欄金額"
+  "bankOneOfHint": "請指定存款欄或單欄金額",
+  "bankPdfUnbalanced": "從 PDF 讀取的內容與其餘額不符：期初餘額 {{opening}} 加上交易 {{total}} 不等於期末餘額 {{closing}}（差額 {{gap}}）。未儲存任何資料。請確認 PDF 是否完整，或上傳銀行的 Excel 或 CSV 檔案。",
+  "bankPdfUnchecked": "PDF 未顯示期初餘額和期末餘額，因此無法核對讀取結果。未儲存任何資料。請上傳完整的對帳單，或銀行的 Excel 或 CSV 檔案。",
+  "bankPdfUnclear": "無法正確讀取某筆交易的日期或金額（{{value}}）。未儲存任何資料。請上傳銀行的 Excel 或 CSV 檔案。",
+  "bankPdfRereading": "讀取結果不符，正在重新讀取",
+  "aiFeature_bank_statement": "PDF 對帳單",
+  "bankPdfPages": "選擇包含交易與餘額的頁面",
+  "bankStatementFiles": "對帳單 (.xlsx, .xls, .csv, .pdf)"
 }

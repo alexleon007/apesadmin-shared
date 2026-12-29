@@ -5883,9 +5883,9 @@
     "oauthReturnsTo": "Regresará a {{host}}",
     "oauthReturnsLocal": "Aplicación en esta computadora",
     "oauthScopeRead": "Consultar información",
-    "oauthScopeReadHint": "Ver lo que ya puedes ver en ApesAdmin: clientes, productos, ventas, compras y cobranza.",
+    "oauthScopeReadHint": "Ver lo que ya puedes ver en ApesAdmin: clientes, productos, ventas, compras, cobranza y depósitos del banco.",
     "oauthScopeWrite": "Crear y modificar registros",
-    "oauthScopeWriteHint": "Dar de alta clientes, agregar notas y enviar correos a tu nombre.",
+    "oauthScopeWriteHint": "Dar de alta clientes, registrar ventas, gastos y cobros, agregar notas y enviar correos a tu nombre.",
     "oauthScopeStamp": "Timbrar facturas ante el SAT",
     "oauthScopeStampHint": "Emitir CFDI con validez fiscal. Puedes dejarlo apagado y autorizarlo después.",
     "oauthConnectNote": "La aplicación usará tus permisos de ApesAdmin y nunca tendrá más acceso que tú. Puedes revocarla cuando quieras en Mi Perfil > Conexiones.",
@@ -7936,5 +7936,12 @@
     "bankWithdrawal": "Retiro o cargo",
     "bankSingleAmount": "Importe en una sola columna",
     "bankMovementSign": "Tipo: cargo o abono",
-    "bankOneOfHint": "asigna la columna de depósito o la de importe en una sola columna"
+    "bankOneOfHint": "asigna la columna de depósito o la de importe en una sola columna",
+    "bankPdfUnbalanced": "Lo que se leyó del PDF no cuadra con sus saldos: saldo inicial {{opening}} más movimientos {{total}} no da el saldo final {{closing}} (diferencia {{gap}}). No se guardó nada. Revisa que el PDF esté completo o sube el Excel o CSV del banco.",
+    "bankPdfUnchecked": "El PDF no muestra el saldo inicial y el saldo final, así que no se puede comprobar la lectura. No se guardó nada. Sube el estado de cuenta completo o el Excel o CSV del banco.",
+    "bankPdfUnclear": "No se leyó bien la fecha o el importe de un movimiento ({{value}}). No se guardó nada. Sube el Excel o CSV del banco.",
+    "bankPdfRereading": "La lectura no cuadró. Leyendo otra vez",
+    "aiFeature_bank_statement": "Estado de cuenta en PDF",
+    "bankPdfPages": "Elige las páginas con los movimientos y los saldos",
+    "bankStatementFiles": "Estado de cuenta (.xlsx, .xls, .csv, .pdf)"
 }

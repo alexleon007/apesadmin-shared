@@ -10048,6 +10048,29 @@ export type BankStatementUploadType = {
   checked: boolean;
 };
 
+/** Un movimiento leído de un PDF, con los importes tal como están impresos. */
+export type BankPdfRowType = {
+  date: string;
+  concept: string;
+  reference: string;
+  payer: string;
+  payerrfc: string;
+  deposit: string;
+  withdrawal: string;
+  balance: string;
+};
+
+export type BankPdfPageType = {
+  from: string;
+  to: string;
+  opening: string;
+  closing: string;
+  headers: string[];
+  rows: BankPdfRowType[];
+  /** La página se leyó como imagen y no desde su texto. */
+  visual: boolean;
+};
+
 export type BankPayerAliasType = {
   idalias: number;
   alias: string;

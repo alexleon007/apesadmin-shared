@@ -5883,9 +5883,9 @@
     "oauthReturnsTo": "Returns to {{host}}",
     "oauthReturnsLocal": "App on this computer",
     "oauthScopeRead": "View information",
-    "oauthScopeReadHint": "See what you can already see in ApesAdmin: customers, products, sales, purchases and receivables.",
+    "oauthScopeReadHint": "See what you can already see in ApesAdmin: customers, products, sales, purchases, receivables and bank deposits.",
     "oauthScopeWrite": "Create and change records",
-    "oauthScopeWriteHint": "Add customers, add notes and send emails on your behalf.",
+    "oauthScopeWriteHint": "Add customers, record sales, expenses and payments received, add notes and send emails on your behalf.",
     "oauthScopeStamp": "Stamp invoices with the SAT",
     "oauthScopeStampHint": "Issue legally valid CFDI. You can leave it off and allow it later.",
     "oauthConnectNote": "The app will use your ApesAdmin permissions and will never have more access than you. You can revoke it anytime in My Profile > Connections.",
@@ -7936,5 +7936,12 @@
     "bankWithdrawal": "Withdrawal or debit",
     "bankSingleAmount": "Amount in a single column",
     "bankMovementSign": "Type: debit or credit",
-    "bankOneOfHint": "assign the deposit column or the single amount column"
+    "bankOneOfHint": "assign the deposit column or the single amount column",
+    "bankPdfUnbalanced": "What was read from the PDF does not match its balances: opening balance {{opening}} plus transactions {{total}} does not equal the closing balance {{closing}} (difference {{gap}}). Nothing was saved. Check that the PDF is complete, or upload the bank's Excel or CSV file.",
+    "bankPdfUnchecked": "The PDF does not show the opening and closing balances, so the reading cannot be checked. Nothing was saved. Upload the full bank statement, or the bank's Excel or CSV file.",
+    "bankPdfUnclear": "The date or amount of a transaction could not be read correctly ({{value}}). Nothing was saved. Upload the bank's Excel or CSV file.",
+    "bankPdfRereading": "The reading did not match. Reading again",
+    "aiFeature_bank_statement": "Bank statement in PDF",
+    "bankPdfPages": "Choose the pages with the transactions and balances",
+    "bankStatementFiles": "Bank statement (.xlsx, .xls, .csv, .pdf)"
 }

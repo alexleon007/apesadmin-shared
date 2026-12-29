@@ -7941,6 +7941,13 @@ export declare const languages: {
         bankSingleAmount: string;
         bankMovementSign: string;
         bankOneOfHint: string;
+        bankPdfUnbalanced: string;
+        bankPdfUnchecked: string;
+        bankPdfUnclear: string;
+        bankPdfRereading: string;
+        aiFeature_bank_statement: string;
+        bankPdfPages: string;
+        bankStatementFiles: string;
     };
     readonly en: {
         aboveMax: string;
@@ -15881,6 +15888,13 @@ export declare const languages: {
         bankSingleAmount: string;
         bankMovementSign: string;
         bankOneOfHint: string;
+        bankPdfUnbalanced: string;
+        bankPdfUnchecked: string;
+        bankPdfUnclear: string;
+        bankPdfRereading: string;
+        aiFeature_bank_statement: string;
+        bankPdfPages: string;
+        bankStatementFiles: string;
     };
     readonly "zh-TW": {
         aboveMax: string;
@@ -23821,6 +23835,13 @@ export declare const languages: {
         bankSingleAmount: string;
         bankMovementSign: string;
         bankOneOfHint: string;
+        bankPdfUnbalanced: string;
+        bankPdfUnchecked: string;
+        bankPdfUnclear: string;
+        bankPdfRereading: string;
+        aiFeature_bank_statement: string;
+        bankPdfPages: string;
+        bankStatementFiles: string;
     };
 };
 export type LanguageKey = keyof typeof languages;
