@@ -9438,7 +9438,7 @@ export type AccessCredentialsType = {
   doors: AccessDoorType[];
 };
 
-export type AnalystCellFormat = "text" | "date" | ValueFormat;
+export type AnalystCellFormat = "text" | "date" | "amount" | ValueFormat;
 export type AnalystRangeType = { from: string; to: string };
 
 export type AnalystFilterType = {
@@ -9482,6 +9482,7 @@ type AnalystBlockBase = {
 export type AnalystTableBlockType = AnalystBlockBase & {
   type: "table";
   columns: { key: string; label: string; format?: AnalystCellFormat }[];
+  total?: number;
   rows: Record<string, string | number | null>[];
 };
 
@@ -9502,6 +9503,7 @@ export type AnalystKpiType = {
   label: string;
   value: number | null;
   format: ValueFormat;
+  decimals?: number;
   low?: number;
   high?: number;
   previous?: number | null;
@@ -9549,10 +9551,38 @@ export type AnalystThreadType = AnalystThreadItemType & {
 };
 
 export type AnalystEventType = {
-  type: "analyst_event";
+  type: "analyst_event" | "aura_event";
   idath: number;
   status?: string;
   finished?: boolean;
+};
+
+export type AuraCustomerBlockType = {
+  type: "customer";
+  name: string;
+  subtitle: string;
+  facts: {
+    label: string;
+    value: string | number | null;
+    format?: AnalystCellFormat;
+  }[];
+};
+
+export type AuraBlockType = AnalystBlockType | AuraCustomerBlockType;
+
+export type AuraMessageType = Omit<AnalystMessageType, "parts"> & {
+  parts: ({ type: "text"; text: string } | AuraBlockType)[];
+  analyst?: string;
+};
+
+export type AuraThreadType = AnalystThreadItemType & {
+  messages: AuraMessageType[];
+};
+
+export type AuraAccessType = {
+  configured: boolean;
+  usedPercent: number;
+  starters: string[];
 };
 
 export type AnalystSavedType = {
