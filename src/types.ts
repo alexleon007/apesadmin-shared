@@ -9946,3 +9946,136 @@ export type TaxImportResultType = {
   otherRfc: number;
   failed: number;
 };
+
+export type BankLineMatchType =
+  | "registered"
+  | "exact"
+  | "probable"
+  | "ambiguous"
+  | "none";
+
+export type BankLineReasonType =
+  | "registered"
+  | "otheraccount"
+  | "folio"
+  | "uuid"
+  | "number"
+  | "rfc"
+  | "alias"
+  | "name"
+  | "amount";
+
+export type BankLineViewType = "pending" | "done" | "withdrawals" | "discarded";
+
+export type BankLineDocType = {
+  iddoc: number;
+  folio: string;
+  date: string;
+  duedate: string;
+  totaldue: number;
+  amount: number;
+  /** Factura PPD timbrada: al cobrarla toca complemento de pago. */
+  complement: boolean;
+};
+
+export type BankLineOptionType = {
+  kind: "link" | "payment";
+  reason: BankLineReasonType;
+  idpay: number;
+  idaccmov: number;
+  idparty: number;
+  partyname: string;
+  folio: string;
+  date: string;
+  detail: string;
+  docs: BankLineDocType[];
+};
+
+export type BankLineType = {
+  idline: number;
+  idstatement: number;
+  row: number;
+  date: string;
+  concept: string;
+  reference: string;
+  payer: string;
+  payerrfc: string;
+  amount: number;
+  balance: number | null;
+  payform: string;
+  status: number;
+  action: "" | "link" | "payment" | "deposit";
+  /** Se parece a un movimiento de otro archivo con el mismo importe y fecha. */
+  similar: boolean;
+  match: BankLineMatchType | "";
+  options: BankLineOptionType[];
+  idparty: number;
+  partyname: string;
+  idpay: number;
+  payfolio: string;
+  docs: string;
+  username: string;
+  updatedat: string;
+};
+
+export type BankStatementType = {
+  idstatement: number;
+  filename: string;
+  template: string;
+  from: string;
+  to: string;
+  opening: number | null;
+  closing: number | null;
+  repeated: number;
+  skipped: { row: number; text: string }[];
+  lines: number;
+  deposits: number;
+  withdrawals: number;
+  pending: number;
+  done: number;
+  username: string;
+  createdat: string;
+};
+
+export type BankStatementUploadType = {
+  idstatement: number;
+  added: number;
+  repeated: number;
+  similar: number;
+  deposits: number;
+  withdrawals: number;
+  skipped: { row: number; text: string }[];
+  checked: boolean;
+};
+
+export type BankPayerAliasType = {
+  idalias: number;
+  alias: string;
+  idparty: number;
+  partyname: string;
+  username: string;
+};
+
+export type BankLineApplyType = {
+  idline: number;
+  action: "link" | "payment" | "deposit";
+  idpay?: number;
+  idaccmov?: number;
+  docs?: { iddoc: number; amount: number }[];
+  payform?: string;
+  stamp?: boolean;
+  remember?: string;
+  /** Se cobra aunque ya haya un ingreso igual registrado. */
+  confirmed?: boolean;
+};
+
+export type BankApplyResultType = {
+  applied: number;
+  linked: number;
+  payments: number;
+  deposits: number;
+  total: number;
+  stamped: number;
+  stampErrors: { payment: string; message: string }[];
+  failed: { idline: number; message: string; code: string }[];
+};
