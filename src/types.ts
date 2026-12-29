@@ -9573,11 +9573,18 @@ export type AuraCustomerBlockType = {
 
 export type AuraProposalKind =
   | "sale"
+  | "invoice"
   | "expense"
   | "customer"
   | "activity"
   | "log"
   | "email";
+
+export type AuraStampType = {
+  state: "stamped" | "stamping" | "review" | "failed" | "cancelled";
+  uuid?: string;
+  reason?: string;
+};
 
 export type AuraProposalStateType = {
   status:
@@ -9592,6 +9599,7 @@ export type AuraProposalStateType = {
   expiresat: string;
   folio?: string;
   iddoc?: number;
+  stamp?: AuraStampType;
 };
 
 export type AuraProposalBlockType = AuraProposalStateType & {
@@ -9612,6 +9620,16 @@ export type AuraProposalBlockType = AuraProposalStateType & {
 
 export type AuraBlockType = AnalystBlockType | AuraCustomerBlockType;
 
+export type AuraAttachmentType = {
+  name: string;
+  size: number;
+  mime: string;
+  path: string;
+  pages?: number;
+  rows?: number;
+  totalrows?: number;
+};
+
 export type AuraMessageType = Omit<AnalystMessageType, "parts"> & {
   parts: (
     | { type: "text"; text: string }
@@ -9619,6 +9637,8 @@ export type AuraMessageType = Omit<AnalystMessageType, "parts"> & {
     | AuraProposalBlockType
   )[];
   analyst?: string;
+  attachments?: AuraAttachmentType[];
+  filefigures?: string[];
 };
 
 export type AuraThreadType = AnalystThreadItemType & {

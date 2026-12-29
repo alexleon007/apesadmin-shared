@@ -8378,12 +8378,18 @@ export type AuraCustomerBlockType = {
     subtitle: string;
     facts: AuraFactType[];
 };
-export type AuraProposalKind = "sale" | "expense" | "customer" | "activity" | "log" | "email";
+export type AuraProposalKind = "sale" | "invoice" | "expense" | "customer" | "activity" | "log" | "email";
+export type AuraStampType = {
+    state: "stamped" | "stamping" | "review" | "failed" | "cancelled";
+    uuid?: string;
+    reason?: string;
+};
 export type AuraProposalStateType = {
     status: "pending" | "running" | "done" | "cancelled" | "expired" | "changed" | "replaced" | "review";
     expiresat: string;
     folio?: string;
     iddoc?: number;
+    stamp?: AuraStampType;
 };
 export type AuraProposalBlockType = AuraProposalStateType & {
     type: "proposal";
@@ -8401,12 +8407,23 @@ export type AuraProposalBlockType = AuraProposalStateType & {
     notices?: string[];
 };
 export type AuraBlockType = AnalystBlockType | AuraCustomerBlockType;
+export type AuraAttachmentType = {
+    name: string;
+    size: number;
+    mime: string;
+    path: string;
+    pages?: number;
+    rows?: number;
+    totalrows?: number;
+};
 export type AuraMessageType = Omit<AnalystMessageType, "parts"> & {
     parts: ({
         type: "text";
         text: string;
     } | AuraBlockType | AuraProposalBlockType)[];
     analyst?: string;
+    attachments?: AuraAttachmentType[];
+    filefigures?: string[];
 };
 export type AuraThreadType = AnalystThreadItemType & {
     messages: AuraMessageType[];
