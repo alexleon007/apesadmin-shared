@@ -3207,6 +3207,7 @@ export type CutJobType = {
   /** Piezas que no caben en el tablero o quedaron fuera del acomodo. */
   unplaced: { piece: number; quantity: number }[];
   edging: CutJobEdgeType[];
+  parts: VetaOrderPartType[];
   /** Partidas del pedido, para surtir también hojas completas y cubrecanto suelto. */
   lines: {
     code: string;
@@ -5757,6 +5758,8 @@ export type VetaOrderInputType = {
   edgeMeters?: VetaOrderEdgeInputType[];
   /** Llave del plan optimizado que vio el carpintero. */
   planKey?: string;
+  /** Cocinas del planificador de las que salieron los módulos. */
+  kitchenIds?: number[];
 };
 
 /** Módulo del catálogo de Veta. Medidas comerciales en mm. */
@@ -5780,6 +5783,8 @@ export type VetaModuleType = {
   params?: VetaModulePublicParamType[];
   /** "render" = se muestra el render 3D en lugar de las fotos. */
   view?: VetaModuleViewType;
+  /** Qué mueble es en el planificador de cocina; ausente = no se ofrece ahí. */
+  role?: VetaKitchenRoleType;
 };
 
 /** Pieza o herraje del render 3D: caja de size (mm) en sus ejes, colocada con matrix. */
@@ -5813,6 +5818,10 @@ export type VetaModulePublicParamType = {
   max: number | null;
   /** Solo las opciones que permite la maderería. */
   options?: { label: string; value: string }[];
+  /** Medida del módulo que cambia este parámetro. */
+  dim?: "width" | "height" | "depth";
+  /** Acabado: las opciones son colores ligados a un tablero. */
+  finish?: boolean;
 };
 
 export type VetaModuleQuoteInputType = {
@@ -5835,6 +5844,143 @@ export type VetaModuleQuoteType = {
   note: string;
 };
 
+/* Planificador de cocina de Veta. Medidas en mm; los muros van de izquierda a derecha vistos desde adentro. */
+
+export type VetaKitchenRoleType =
+  | "base"
+  | "base_sink"
+  | "base_stove"
+  | "corner_base"
+  | "filler_base"
+  | "wall"
+  | "wall_hood"
+  | "corner_wall"
+  | "filler_wall"
+  | "tower";
+
+export type VetaKitchenRowType = "base" | "wall" | "tower";
+
+/** stove = estufa de piso (deja su hueco); cooktop = parrilla sobre un mueble. */
+export type VetaKitchenOpeningKindType =
+  | "door"
+  | "window"
+  | "column"
+  | "sink"
+  | "stove"
+  | "cooktop"
+  | "fridge"
+  | "dishwasher";
+
+export type VetaKitchenWallType = {
+  id: string;
+  length: number;
+  height: number;
+  /** false = "Acomodar" no le pone alacenas. */
+  upper: boolean;
+};
+
+export type VetaKitchenOpeningType = {
+  id: string;
+  wallId: string;
+  kind: VetaKitchenOpeningKindType;
+  /** Desde el inicio del muro. */
+  from: number;
+  width: number;
+  height: number;
+  /** Altura del piso a su orilla de abajo. */
+  sill: number;
+};
+
+export type VetaKitchenPlacementType = {
+  id: string;
+  wallId: string;
+  moduleId: number;
+  params?: VetaModuleParamValuesType;
+  from: number;
+  /** Lo puso el carpintero: "Acomodar" no lo mueve. */
+  locked: boolean;
+};
+
+export type VetaKitchenType = {
+  id: number;
+  name: string;
+  /** 1 = lineal, 2 = en L, 3 = en U: cada muro empieza en la esquina donde termina el anterior. */
+  walls: VetaKitchenWallType[];
+  openings: VetaKitchenOpeningType[];
+  placements: VetaKitchenPlacementType[];
+  /** Altura del piso a la que van las alacenas. */
+  wallBottom: number;
+  /** Holgura contra los muros de los extremos. */
+  sideGap: number;
+  /** Acabado de toda la cocina: título del acabado → color. */
+  finishes: Record<string, string>;
+};
+
+/** Módulo ya resuelto por el servidor en su lugar. */
+export type VetaKitchenItemType = VetaKitchenPlacementType & {
+  role: VetaKitchenRoleType;
+  row: VetaKitchenRowType;
+  bottom: number;
+  width: number;
+  height: number;
+  depth: number;
+  /** Por módulo con impuestos. */
+  price: number;
+  /** false = ya no se ofrece o sus medidas no se pueden fabricar. */
+  ready: boolean;
+  note: string;
+};
+
+/**
+ * gap = hueco sin mueble; uncovered = la tarja o parrilla quedó sin mueble; missingRole = la maderería no
+ * ofrece ese mueble; corner = esquina sin mueble; narrow = el mueble es más angosto que la tarja o parrilla.
+ */
+export type VetaKitchenIssueCodeType =
+  | "outside"
+  | "overlap"
+  | "blocked"
+  | "tooTall"
+  | "unavailable"
+  | "gap"
+  | "uncovered"
+  | "missingRole"
+  | "corner"
+  | "cornerDoor"
+  | "narrow";
+
+export type VetaKitchenIssueType = {
+  code: VetaKitchenIssueCodeType;
+  /** error = así no se puede instalar; warning = conviene revisarlo. */
+  level: "error" | "warning";
+  wallId: string;
+  row: VetaKitchenRowType;
+  from: number;
+  width: number;
+  placementId?: string;
+  openingId?: string;
+  role?: VetaKitchenRoleType;
+};
+
+export type VetaKitchenPlanType = {
+  /** Como quedan guardados: con "Acomodar" son los nuevos. */
+  placements: VetaKitchenPlacementType[];
+  /** Mismo orden que `placements`, con el acabado de la cocina ya aplicado en `params`. */
+  items: VetaKitchenItemType[];
+  issues: VetaKitchenIssueType[];
+  /** Con impuestos. */
+  total: number;
+};
+
+export type VetaKitchenSummaryType = {
+  id: number;
+  name: string;
+  walls: number;
+  modules: number;
+  updatedat: string;
+  /** Pedido que salió de esta cocina. */
+  order: { id: number; folio: string } | null;
+};
+
 /**
  * Pieza de la receta de un módulo (ERP). Largo y ancho son fórmulas en mm con
  * A (ancho), H (alto), P (fondo) del módulo y T (espesor del tablero).
@@ -5854,6 +6000,8 @@ export type VetaModuleEngineType = "manual" | "sketchup";
 
 export type VetaModuleRecipeType = {
   category: string;
+  /** Función en el planificador de cocina; "" = no se ofrece ahí. */
+  kitchenRole?: VetaKitchenRoleType | "";
   width: number;
   height: number;
   depth: number;
@@ -6168,12 +6316,25 @@ export type VetaOrderDetailType = VetaOrderSummaryType & {
 /** Módulo del despiece en el ERP (código para la columna Módulo). */
 export type VetaOrderModuleRefType = VetaProductRefType;
 
+/** Herraje o accesorio que lleva un módulo del pedido, para surtirlo en el taller. */
+export type VetaOrderPartType = {
+  moduleId: number;
+  moduleNote: string;
+  id: number;
+  code: string;
+  name: string;
+  unit: string;
+  /** De todos los módulos iguales del pedido. */
+  quantity: number;
+};
+
 export type VetaOrderCutlistType = {
   materials: VetaOrderMaterialType[];
   pieces: VetaPieceType[];
   modules: VetaOrderModuleRefType[];
   /** Cubrecantos que aparecen en `pieces[].edgeIds`. */
   edges: VetaEdgeRefType[];
+  parts: VetaOrderPartType[];
   /** El índice de cada pieza del plan apunta a las piezas sin módulo, en orden. */
   plan: VetaCutPlanType | null;
 };

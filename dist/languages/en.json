@@ -8025,5 +8025,21 @@
     "pieceEdge_a2": "Edge band A2",
     "pieceMiter_a2": "45° on A2",
     "productionStagesHelpGeneral": "Each stage is a step a job goes through in the shop, in this order. “Applies” decides when the stage is added to an order that comes from a sale: always, or only when a product route asks for it.",
-    "productionViewPieces": "View pieces"
+    "productionViewPieces": "View pieces",
+    "vetaModuleParts": "Hardware and accessories",
+    "vetaKitchenRole": "Role in the kitchen",
+    "vetaKitchenRoleHint": "Tells what this unit is so carpenters can use it in the Veta kitchen planner. The planner shows up once there is at least one base unit. To fill walls without gaps, let the carpenter change the module width and set a minimum and a maximum.",
+    "vetaKitchenRole_none": "Not used in kitchens",
+    "vetaKitchenRole_base": "Base unit",
+    "vetaKitchenRole_base_sink": "Sink base unit",
+    "vetaKitchenRole_base_stove": "Cooktop base unit",
+    "vetaKitchenRole_corner_base": "Corner base unit",
+    "vetaKitchenRole_filler_base": "Base filler",
+    "vetaKitchenRole_wall": "Wall unit",
+    "vetaKitchenRole_wall_hood": "Hood wall unit",
+    "vetaKitchenRole_corner_wall": "Corner wall unit",
+    "vetaKitchenRole_filler_wall": "Wall filler",
+    "vetaKitchenRole_tower": "Tall unit",
+    "vetaKitchenNotFound": "We could not find that kitchen.",
+    "vetaKitchensLimit": "You can save up to {{max}} kitchens. Delete one you no longer use."
 }

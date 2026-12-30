@@ -8025,5 +8025,21 @@
   "pieceEdge_a2": "封邊條 A2",
   "pieceMiter_a2": "A2 45°",
   "productionStagesHelpGeneral": "每個階段是工作在工廠中依序經過的步驟。「適用」決定階段何時加入來自銷售的訂單：一律，或僅在產品路線要求時。",
-  "productionViewPieces": "查看板件"
+  "productionViewPieces": "查看板件",
+  "vetaModuleParts": "五金與配件",
+  "vetaKitchenRole": "廚房用途",
+  "vetaKitchenRoleHint": "說明此模組的類型，讓木工能在 Veta 廚房規劃器中使用。至少有一個下櫃時才會顯示規劃器。若要填滿牆面不留空隙，請允許木工調整模組寬度，並設定最小值與最大值。",
+  "vetaKitchenRole_none": "不用於廚房",
+  "vetaKitchenRole_base": "下櫃",
+  "vetaKitchenRole_base_sink": "水槽下櫃",
+  "vetaKitchenRole_base_stove": "爐台下櫃",
+  "vetaKitchenRole_corner_base": "轉角下櫃",
+  "vetaKitchenRole_filler_base": "下櫃填縫板",
+  "vetaKitchenRole_wall": "吊櫃",
+  "vetaKitchenRole_wall_hood": "抽油煙機吊櫃",
+  "vetaKitchenRole_corner_wall": "轉角吊櫃",
+  "vetaKitchenRole_filler_wall": "吊櫃填縫板",
+  "vetaKitchenRole_tower": "高櫃",
+  "vetaKitchenNotFound": "找不到該廚房。",
+  "vetaKitchensLimit": "最多可儲存 {{max}} 個廚房。請刪除不再使用的廚房。"
 }

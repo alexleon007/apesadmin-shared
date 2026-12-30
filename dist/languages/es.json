@@ -8025,5 +8025,21 @@
     "pieceEdge_a2": "Cubrecanto A2",
     "pieceMiter_a2": "45° en A2",
     "productionStagesHelpGeneral": "Cada etapa es un paso por el que pasa un trabajo en el taller, en este orden. «Aplica» decide cuándo entra la etapa a una orden que viene de una venta: siempre, o solo cuando la ruta de un producto la pide.",
-    "productionViewPieces": "Ver piezas"
+    "productionViewPieces": "Ver piezas",
+    "vetaModuleParts": "Herrajes y accesorios",
+    "vetaKitchenRole": "Función en cocina",
+    "vetaKitchenRoleHint": "Dice qué mueble es para que el carpintero lo use en el planificador de cocina de Veta. El planificador aparece cuando hay al menos un mueble bajo. Para que llene los muros sin huecos, deja que el carpintero cambie el ancho del módulo y ponle un mínimo y un máximo.",
+    "vetaKitchenRole_none": "No se usa en cocinas",
+    "vetaKitchenRole_base": "Mueble bajo",
+    "vetaKitchenRole_base_sink": "Mueble bajo para tarja",
+    "vetaKitchenRole_base_stove": "Mueble bajo para parrilla",
+    "vetaKitchenRole_corner_base": "Esquinero bajo",
+    "vetaKitchenRole_filler_base": "Relleno bajo",
+    "vetaKitchenRole_wall": "Alacena",
+    "vetaKitchenRole_wall_hood": "Alacena para campana",
+    "vetaKitchenRole_corner_wall": "Alacena esquinera",
+    "vetaKitchenRole_filler_wall": "Relleno de alacena",
+    "vetaKitchenRole_tower": "Torre",
+    "vetaKitchenNotFound": "No encontramos esa cocina.",
+    "vetaKitchensLimit": "Puedes guardar hasta {{max}} cocinas. Elimina una que ya no uses."
 }
