@@ -2791,6 +2791,16 @@ export type ProductionCutSummaryType = {
         meters: number;
     }[];
     miterMeters: number;
+    /** Avance de la etapa de corte: hojas cortadas de la orden. */
+    cutSheets?: {
+        done: number;
+        total: number;
+    };
+    /** Avance de la etapa de enchapado: piezas por cubrecanto ya pegadas. */
+    edged?: {
+        done: number;
+        total: number;
+    };
 };
 export type ProductionBoardCardType = {
     idman: number;
@@ -2826,6 +2836,98 @@ export type ProductionBoardType = {
     now: string;
     stages: ProductionStageType[];
     cards: ProductionBoardCardType[];
+};
+/** pieces = plan que pagó el cliente (el sobrante es suyo); modules = piezas de módulos (el sobrante es del taller). */
+export type CutSheetSourceType = "pieces" | "modules";
+/** Hoja por cortar. `placements[].piece` y `steps[].piece` apuntan a `CutJobType.pieces`. */
+export type CutJobSheetType = VetaCutSheetType & {
+    id: number;
+    materialId: number;
+    source: CutSheetSourceType;
+    /** Número de la primera hoja del grupo dentro de su tablero. */
+    number: number;
+    /** Cuántas de las `count` hojas ya se cortaron. */
+    done: number;
+    length: number;
+    width: number;
+    settings: VetaCutSettingsType;
+};
+/** Piezas iguales que llevan el mismo cubrecanto. */
+export type CutJobEdgeType = {
+    id: number;
+    /** Posición en `CutJobType.pieces`. */
+    piece: number;
+    edgeId: number;
+    quantity: number;
+    done: number;
+};
+export type ProductionStepRefType = {
+    idmand: number;
+    idmst: number;
+    title: string;
+    applies: ProductionStageAppliesType;
+    since: string;
+};
+export type CutJobType = {
+    idman: number;
+    folio: string;
+    idor: number;
+    orfolio: string;
+    customer: string;
+    project: string;
+    /** Fecha del pedido (YYYY-MM-DD). */
+    date: string;
+    step: ProductionStepRefType | null;
+    materials: VetaOrderMaterialType[];
+    edges: VetaEdgeRefType[];
+    modules: VetaOrderModuleRefType[];
+    /** Despiece completo; el número de pieza es su posición + 1. */
+    pieces: VetaPieceType[];
+    sheets: CutJobSheetType[];
+    /** Piezas que no caben en el tablero o quedaron fuera del acomodo. */
+    unplaced: {
+        piece: number;
+        quantity: number;
+    }[];
+    edging: CutJobEdgeType[];
+    /** Partidas del pedido, para surtir también hojas completas y cubrecanto suelto. */
+    lines: {
+        code: string;
+        name: string;
+        unit: string;
+        quantity: number;
+        note: string;
+    }[];
+};
+export type CutQueueSheetType = {
+    id: number;
+    materialId: number;
+    source: CutSheetSourceType;
+    number: number;
+    count: number;
+    done: number;
+    pieces: number;
+    cuts?: number;
+};
+export type CutQueueOrderType = {
+    idman: number;
+    folio: string;
+    orfolio: string;
+    customer: string;
+    project: string;
+    step: ProductionStepRefType;
+    sheets: CutQueueSheetType[];
+    /** Piezas por cubrecanto: hechas y totales. */
+    edged: {
+        done: number;
+        total: number;
+    };
+};
+/** Pedidos en etapa de corte, enchapado o 45°, del más antiguo al más nuevo. */
+export type CutQueueType = {
+    now: string;
+    materials: VetaOrderMaterialType[];
+    orders: CutQueueOrderType[];
 };
 /** Avance de producción de un pedido o ticket. */
 export type OrderProductionType = {
@@ -5009,6 +5111,18 @@ export type VetaCutRectType = {
     w: number;
     h: number;
 };
+/** Un corte de la seccionadora, en orden de trabajo. Medidas en mm sobre la hoja. */
+export type VetaCutStepType = {
+    /** x = transversal (atraviesa el ancho); y = longitudinal (sigue el largo). */
+    axis: "x" | "y";
+    /** Dónde queda la orilla de la pieza; el disco come de ahí en adelante. */
+    at: number;
+    from: number;
+    to: number;
+    /** Medida del tope: lo que mide la tira o pieza que se separa. */
+    size: number;
+    piece: number;
+};
 export type VetaCutSheetType = {
     /** Hojas con este mismo acomodo. */
     count: number;
@@ -5021,6 +5135,8 @@ export type VetaCutSheetType = {
     cuts?: number;
     placements: VetaCutPlacementType[];
     remainders: VetaCutRectType[];
+    /** Solo seccionadora; planes anteriores no lo traen. */
+    steps?: VetaCutStepType[];
 };
 export type VetaCutMaterialPlanType = {
     materialId: number;
@@ -5055,6 +5171,8 @@ export type VetaPieceType = {
     grain: boolean;
     /** Módulo (idprod) del que sale la pieza; 0 o ausente = pieza capturada a mano. */
     moduleId?: number;
+    /** Medidas y opciones del módulo: distingue dos módulos iguales de distinto tamaño. */
+    moduleNote?: string;
     /** Medida de corte; solo en el despiece de un pedido ya creado. */
     cut?: VetaCutSizeType;
 };
@@ -6153,6 +6271,8 @@ export type TextElementType = BaseElementType & TextStyleType & {
     width?: number;
     align?: "left" | "center" | "right" | "justify";
     lineBreak?: boolean;
+    /** Una sola línea: lo que no cabe en `width` termina en «…». */
+    ellipsis?: boolean;
 };
 export type LineElementType = BaseElementType & {
     type: "line";
@@ -6269,6 +6389,7 @@ export type EditorTextType = Base & {
     align?: "left" | "center" | "right" | "justify";
     width?: number;
     lineBreak?: boolean;
+    ellipsis?: boolean;
 };
 export type EditorImageType = Base & {
     type: "image";
