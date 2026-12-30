@@ -10401,3 +10401,23 @@ export type BankApplyResultType = {
   stampErrors: { payment: string; message: string }[];
   failed: { idline: number; message: string; code: string }[];
 };
+
+/** Datos con los que el SAT identifica un CFDI: los mismos del código QR. */
+export type SatCheckRequestItem = {
+  uuid: string;
+  re: string;
+  rr: string;
+  tt: string;
+  fe: string;
+};
+
+export type SatCheckState = "valid" | "cancelled" | "notfound" | "error";
+
+export type SatCheckResult = {
+  uuid: string;
+  state: SatCheckState;
+  cancelable: string;
+  cancelStatus: string;
+  /** Lista 69-B del SAT (EFOS). Vacío si el SAT no lo informó. */
+  blacklist: "listed" | "clear" | "";
+};

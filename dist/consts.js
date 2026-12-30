@@ -181,6 +181,7 @@ export const MAILMENU_IDMM = 10;
 export const MAILMENU_IDMM2 = 25;
 export const TOOLS_IDMM = 11;
 export const OCR_IDMM2 = 38;
+export const SATCHECK_IDMM2 = 43;
 export const RESTAURANT_IDMM = 12;
 export const RESTAURANT_ORDERS_IDMM2 = 39;
 export const KITCHEN_IDMM2 = 40;
