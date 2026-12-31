@@ -1862,9 +1862,27 @@ export type CicleCountingType = {
     statusname: string;
     createdat: string;
 };
+export type BusinessType = {
+    idbus: number;
+    busname: string;
+    buscolor: string;
+    /** Submenús (idmm2) que no se muestran al ver este negocio. */
+    hiddenmenus: number[];
+    companies: {
+        idcmp: number;
+        cmpname: string;
+    }[];
+};
+/** Conexión que agrega pantallas propias y la empresa y negocio a los que pertenece. */
+export type SystemExtensionType = {
+    code: string;
+    idcmp: number;
+    idbus: number;
+};
 export type CompanyType = {
     idcmp: number;
     cmpname: string;
+    cmpidbus?: number;
     cmptruename: string;
     cmprfc: string;
     cmpaddress: string;
@@ -3252,6 +3270,8 @@ export type PartyType = {
     partydepartment?: number;
     partydepartmentname?: string;
     partyidcmp?: number;
+    /** Negocio; 0 = todos. */
+    partyidbus?: number;
     partycmpname?: string;
     partyphoto?: string;
     partypipelines?: {
@@ -3682,6 +3702,8 @@ export type ProcessType = {
 export type ProductType = {
     idprod: number;
     idcmp: number;
+    /** Negocio; 0 = todos. */
+    idbus?: number;
     cmpname: string;
     prodtypecode: string;
     prodtype: string;
@@ -4576,6 +4598,7 @@ export type UserType = {
     rol: string;
     type: number[];
     companies: number[];
+    businesses?: number[];
     warehouses: number[];
     teammembers: number[];
     signedurl: string;
@@ -4607,6 +4630,8 @@ export type WarehouseType = {
     idwh: number;
     whcode: string;
     whname: string;
+    /** Negocio; 0 = todos. */
+    whidbus?: number;
     whtype: string;
     whclas: string;
     whsubclas: string;
