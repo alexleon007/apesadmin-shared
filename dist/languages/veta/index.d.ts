@@ -473,6 +473,7 @@ export declare const vetaLanguages: {
         rollErrorMeters: string;
         edgeBrush: string;
         edgeDefaultTag: string;
+        edgesNoResults: string;
         edgeMiter: string;
         edgeMiterHint: string;
         edgeMiterOpposite: string;
@@ -990,6 +991,7 @@ export declare const vetaLanguages: {
         rollErrorMeters: string;
         edgeBrush: string;
         edgeDefaultTag: string;
+        edgesNoResults: string;
         edgeMiter: string;
         edgeMiterHint: string;
         edgeMiterOpposite: string;

@@ -470,6 +470,7 @@
     "rollErrorMeters": "Enter the meters: more than 0 and up to {{max}}.",
     "edgeBrush": "Edge banding for the sides you tap",
     "edgeDefaultTag": "board's default",
+    "edgesNoResults": "No edge banding matches your search.",
     "edgeMiter": "45° edge banding",
     "edgeMiterHint": "For mitered joints. Costs {{price}} per meter.",
     "edgeMiterOpposite": "45° can only go on opposite sides: L1 and L2, or A1 and A2.",

@@ -470,6 +470,7 @@
     "rollErrorMeters": "Escribe los metros: más de 0 y hasta {{max}}.",
     "edgeBrush": "Cubrecanto para los lados que toques",
     "edgeDefaultTag": "del tablero",
+    "edgesNoResults": "Ningún cubrecanto coincide con tu búsqueda.",
     "edgeMiter": "Enchapado a 45°",
     "edgeMiterHint": "Para uniones en inglete. Cuesta {{price}} por metro.",
     "edgeMiterOpposite": "El 45° solo puede ir en lados opuestos: L1 y L2, o A1 y A2.",
