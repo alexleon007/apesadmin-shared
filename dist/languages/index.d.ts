@@ -5827,6 +5827,7 @@ export declare const languages: {
         sessionCompanies: string;
         vetaEdgeNotAllowed: string;
         vetaMiterUnavailable: string;
+        vetaMiterCornerNotAllowed: string;
         vetaEdgeCatalogUnavailable: string;
         vetaInvalidSheet: string;
         vetaInvalidEdgeMeters: string;
@@ -5836,7 +5837,9 @@ export declare const languages: {
         vetaCheckoutQuoteItem: string;
         vetaPaymentRequired: string;
         vetaBandingHint: string;
+        vetaEdgingProduct: string;
         vetaMiterProduct: string;
+        vetaMiterCorner: string;
         vetaCutProduct: string;
         vetaEdgeCsv: string;
         vetaMiterCsv: string;
@@ -7449,6 +7452,7 @@ export declare const languages: {
         posCutsEdgeBrush: string;
         posCutsEdgeDefault: string;
         posCutsMiter: string;
+        posCutsMiterOpposite: string;
         posCutsEdgesHint: string;
         posCutsEdgesUnavailable: string;
         posCutsCutHint: string;
@@ -7468,6 +7472,7 @@ export declare const languages: {
         posCutsLines: string;
         posCutsLineKind_board: string;
         posCutsLineKind_edge: string;
+        posCutsLineKind_edging: string;
         posCutsLineKind_miter: string;
         posCutsLineKind_cut: string;
         posCutsNoPrice: string;
@@ -14065,6 +14070,7 @@ export declare const languages: {
         sessionCompanies: string;
         vetaEdgeNotAllowed: string;
         vetaMiterUnavailable: string;
+        vetaMiterCornerNotAllowed: string;
         vetaEdgeCatalogUnavailable: string;
         vetaInvalidSheet: string;
         vetaInvalidEdgeMeters: string;
@@ -14074,7 +14080,9 @@ export declare const languages: {
         vetaCheckoutQuoteItem: string;
         vetaPaymentRequired: string;
         vetaBandingHint: string;
+        vetaEdgingProduct: string;
         vetaMiterProduct: string;
+        vetaMiterCorner: string;
         vetaCutProduct: string;
         vetaEdgeCsv: string;
         vetaMiterCsv: string;
@@ -15687,6 +15695,7 @@ export declare const languages: {
         posCutsEdgeBrush: string;
         posCutsEdgeDefault: string;
         posCutsMiter: string;
+        posCutsMiterOpposite: string;
         posCutsEdgesHint: string;
         posCutsEdgesUnavailable: string;
         posCutsCutHint: string;
@@ -15706,6 +15715,7 @@ export declare const languages: {
         posCutsLines: string;
         posCutsLineKind_board: string;
         posCutsLineKind_edge: string;
+        posCutsLineKind_edging: string;
         posCutsLineKind_miter: string;
         posCutsLineKind_cut: string;
         posCutsNoPrice: string;
@@ -22303,6 +22313,7 @@ export declare const languages: {
         sessionCompanies: string;
         vetaEdgeNotAllowed: string;
         vetaMiterUnavailable: string;
+        vetaMiterCornerNotAllowed: string;
         vetaEdgeCatalogUnavailable: string;
         vetaInvalidSheet: string;
         vetaInvalidEdgeMeters: string;
@@ -22312,7 +22323,9 @@ export declare const languages: {
         vetaCheckoutQuoteItem: string;
         vetaPaymentRequired: string;
         vetaBandingHint: string;
+        vetaEdgingProduct: string;
         vetaMiterProduct: string;
+        vetaMiterCorner: string;
         vetaCutProduct: string;
         vetaEdgeCsv: string;
         vetaMiterCsv: string;
@@ -23925,6 +23938,7 @@ export declare const languages: {
         posCutsEdgeBrush: string;
         posCutsEdgeDefault: string;
         posCutsMiter: string;
+        posCutsMiterOpposite: string;
         posCutsEdgesHint: string;
         posCutsEdgesUnavailable: string;
         posCutsCutHint: string;
@@ -23944,6 +23958,7 @@ export declare const languages: {
         posCutsLines: string;
         posCutsLineKind_board: string;
         posCutsLineKind_edge: string;
+        posCutsLineKind_edging: string;
         posCutsLineKind_miter: string;
         posCutsLineKind_cut: string;
         posCutsNoPrice: string;

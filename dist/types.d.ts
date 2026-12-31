@@ -5079,8 +5079,12 @@ export type VetaConfigType = {
     /** Aprovechamiento del tablero con que se estiman las hojas (0.85 = 85 %). */
     boardUsage: number;
     cutting: VetaCutSettingsType;
+    /** Servicio de enchapado por metro, en los lados sin 45°; null = la maderería no lo cobra. */
+    edging?: VetaPricedItemType | null;
     /** Servicio de enchapado a 45° por metro; null = la maderería no lo ofrece. */
     miter: VetaPricedItemType | null;
+    /** Permite 45° en un largo y un ancho de la misma pieza; si no, solo en lados opuestos. */
+    miterCorner?: boolean;
     /** Servicio de corte por pasada (cortes del plan); null = la maderería no lo cobra. */
     cut?: VetaPricedItemType | null;
     /** Etapas de producción visibles para el carpintero, en orden. */
@@ -5130,13 +5134,13 @@ export type VetaCutSheetType = {
     /** Área de piezas ÷ área de la hoja (0–1). */
     usage: number;
     /**
-     * Pasadas de corte de una hoja, sin refilado: seccionadora = cortes de lado a
-     * lado; CNC = tramos rectos. Planes anteriores no lo traen.
+     * Pasadas de corte de una hoja: seccionadora = cortes de lado a lado; CNC =
+     * tramos rectos. Con perfilado suma sus 2 cortes. Planes anteriores no lo traen.
      */
     cuts?: number;
     placements: VetaCutPlacementType[];
     remainders: VetaCutRectType[];
-    /** Solo seccionadora; planes anteriores no lo traen. */
+    /** Solo seccionadora y sin los del perfilado; planes anteriores no lo traen. */
     steps?: VetaCutStepType[];
 };
 export type VetaCutMaterialPlanType = {
@@ -5708,7 +5712,7 @@ export type PosVetaCatalogType = {
 };
 /** Partida que sale de los cortes; la caja le pone el precio de su lista. */
 export type PosVetaQuoteLineType = {
-    kind: "board" | "edge" | "miter" | "cut";
+    kind: "board" | "edge" | "edging" | "miter" | "cut";
     idprod: number;
     code: string;
     name: string;
