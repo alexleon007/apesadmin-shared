@@ -8257,5 +8257,7 @@
     "businessMenus": "使用的選單",
     "businessMenusHelp": "檢視此事業時，您移除的選單不會顯示。這只是隱藏：權限仍在各使用者的設定檔中設定。",
     "businessesHelp": "事業用來將同一行業的公司分組，可區分使用者、客戶、產品與倉庫，並可從上方列選擇要檢視的事業。",
-    "userBusinessesHelp": "可存取該事業的所有公司，包括日後新增的公司。"
+    "userBusinessesHelp": "可存取該事業的所有公司，包括日後新增的公司。",
+    "reportNotByCompany": "此報表不區分公司，只有可存取所有公司的使用者才能查看。",
+    "reportAllBusinesses": "包含所有事業"
 }

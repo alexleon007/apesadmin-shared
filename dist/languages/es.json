@@ -8257,5 +8257,7 @@
     "businessMenus": "Menús que usa",
     "businessMenusHelp": "Los menús que quites no aparecen al ver este negocio. Solo se ocultan: los permisos se dan en el perfil de cada usuario.",
     "businessesHelp": "Un negocio agrupa las empresas del mismo giro. Sirve para separar usuarios, clientes, productos y almacenes, y para elegir desde la barra superior cuál ver.",
-    "userBusinessesHelp": "Da acceso a todas las empresas del negocio, también a las que se agreguen después."
+    "userBusinessesHelp": "Da acceso a todas las empresas del negocio, también a las que se agreguen después.",
+    "reportNotByCompany": "Este reporte no distingue empresas y solo lo puede ver quien tiene acceso a todas.",
+    "reportAllBusinesses": "Incluye todos los negocios"
 }

@@ -8257,5 +8257,7 @@
   "businessMenus": "Menus it uses",
   "businessMenusHelp": "Menus you remove don't appear when viewing this business. They are only hidden: permissions are set in each user's profile.",
   "businessesHelp": "A business groups companies in the same line of work. Use it to separate users, customers, products and warehouses, and to choose which one to view from the top bar.",
-  "userBusinessesHelp": "Gives access to every company in the business, including ones added later."
+  "userBusinessesHelp": "Gives access to every company in the business, including ones added later.",
+  "reportNotByCompany": "This report does not separate companies, so only people with access to all of them can see it.",
+  "reportAllBusinesses": "Includes all businesses"
 }
