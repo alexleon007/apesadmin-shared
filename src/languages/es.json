@@ -8259,5 +8259,7 @@
   "businessesHelp": "Un negocio agrupa las empresas del mismo giro. Sirve para separar usuarios, clientes, productos y almacenes, y para elegir desde la barra superior cuál ver.",
   "userBusinessesHelp": "Da acceso a todas las empresas del negocio, también a las que se agreguen después.",
   "reportNotByCompany": "Este reporte no distingue empresas y solo lo puede ver quien tiene acceso a todas.",
-  "reportAllBusinesses": "Incluye todos los negocios"
+  "reportAllBusinesses": "Incluye todos los negocios",
+  "cardMinimumPayment": "El mínimo para pagar con tarjeta es de ${{min}} MXN. Puedes pagar por transferencia.",
+  "cardMinimumShort": "Mínimo con tarjeta: ${{min}}"
 }

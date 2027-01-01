@@ -8264,6 +8264,8 @@ export declare const languages: {
         userBusinessesHelp: string;
         reportNotByCompany: string;
         reportAllBusinesses: string;
+        cardMinimumPayment: string;
+        cardMinimumShort: string;
     };
     readonly en: {
         aboveMax: string;
@@ -16527,6 +16529,8 @@ export declare const languages: {
         userBusinessesHelp: string;
         reportNotByCompany: string;
         reportAllBusinesses: string;
+        cardMinimumPayment: string;
+        cardMinimumShort: string;
     };
     readonly "zh-TW": {
         aboveMax: string;
@@ -24790,6 +24794,8 @@ export declare const languages: {
         userBusinessesHelp: string;
         reportNotByCompany: string;
         reportAllBusinesses: string;
+        cardMinimumPayment: string;
+        cardMinimumShort: string;
     };
 };
 export type LanguageKey = keyof typeof languages;

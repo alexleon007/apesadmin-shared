@@ -8259,5 +8259,7 @@
     "businessesHelp": "事業用來將同一行業的公司分組，可區分使用者、客戶、產品與倉庫，並可從上方列選擇要檢視的事業。",
     "userBusinessesHelp": "可存取該事業的所有公司，包括日後新增的公司。",
     "reportNotByCompany": "此報表不區分公司，只有可存取所有公司的使用者才能查看。",
-    "reportAllBusinesses": "包含所有事業"
+    "reportAllBusinesses": "包含所有事業",
+    "cardMinimumPayment": "信用卡付款最低金額為 ${{min}} MXN，您可以改用轉帳付款。",
+    "cardMinimumShort": "信用卡最低金額：${{min}}"
 }

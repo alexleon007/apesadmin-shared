@@ -8259,5 +8259,7 @@
   "businessesHelp": "A business groups companies in the same line of work. Use it to separate users, customers, products and warehouses, and to choose which one to view from the top bar.",
   "userBusinessesHelp": "Gives access to every company in the business, including ones added later.",
   "reportNotByCompany": "This report does not separate companies, so only people with access to all of them can see it.",
-  "reportAllBusinesses": "Includes all businesses"
+  "reportAllBusinesses": "Includes all businesses",
+  "cardMinimumPayment": "The minimum card payment is ${{min}} MXN. You can pay by bank transfer.",
+  "cardMinimumShort": "Card minimum: ${{min}}"
 }
