@@ -5326,6 +5326,21 @@ export type VetaKitchenWallType = {
     /** false = "Acomodar" no le pone alacenas. */
     upper: boolean;
 };
+/** Isla: una línea a la que se pegan los muebles por un lado o por los dos, como si fuera un muro. */
+export type VetaKitchenIslandType = {
+    /** Lado del frente: sus muebles lo llevan en wallId. */
+    id: string;
+    /** Lado de atrás; ausente = solo lleva muebles por el frente. */
+    backId?: string;
+    /** Inicio de la línea en planta: x a lo largo del muro A, z hacia adentro. */
+    x: number;
+    z: number;
+    length: number;
+    /** Cuartos de vuelta a la derecha; 0 = el frente ve hacia donde ve el muro A. */
+    turn: number;
+    /** Lo que sale la cubierta por atrás, para usarla de barra. */
+    overhang: number;
+};
 export type VetaKitchenOpeningType = {
     id: string;
     wallId: string;
@@ -5351,6 +5366,7 @@ export type VetaKitchenType = {
     name: string;
     /** 1 = lineal, 2 = en L, 3 = en U: cada muro empieza en la esquina donde termina el anterior. */
     walls: VetaKitchenWallType[];
+    island?: VetaKitchenIslandType;
     openings: VetaKitchenOpeningType[];
     placements: VetaKitchenPlacementType[];
     /** Altura del piso a la que van las alacenas. */
@@ -5376,9 +5392,10 @@ export type VetaKitchenItemType = VetaKitchenPlacementType & {
 };
 /**
  * gap = hueco sin mueble; uncovered = la tarja o parrilla quedó sin mueble; missingRole = la maderería no
- * ofrece ese mueble; corner = esquina sin mueble; narrow = el mueble es más angosto que la tarja o parrilla.
+ * ofrece ese mueble; corner = esquina sin mueble; narrow = el mueble es más angosto que la tarja o parrilla;
+ * islandClash = la isla se encima con muebles o muros; aisle = queda poco paso (width = lo que queda).
  */
-export type VetaKitchenIssueCodeType = "outside" | "overlap" | "blocked" | "tooTall" | "unavailable" | "gap" | "uncovered" | "missingRole" | "corner" | "cornerDoor" | "narrow";
+export type VetaKitchenIssueCodeType = "outside" | "overlap" | "blocked" | "tooTall" | "unavailable" | "gap" | "uncovered" | "missingRole" | "corner" | "cornerDoor" | "narrow" | "islandClash" | "aisle";
 export type VetaKitchenIssueType = {
     code: VetaKitchenIssueCodeType;
     /** error = así no se puede instalar; warning = conviene revisarlo. */
@@ -5404,6 +5421,7 @@ export type VetaKitchenSummaryType = {
     id: number;
     name: string;
     walls: number;
+    island: boolean;
     modules: number;
     updatedat: string;
     /** Pedido que salió de esta cocina. */
